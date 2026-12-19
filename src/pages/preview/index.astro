@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head
+    ><meta charset="UTF-8" /><meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    /><meta name="robots" content="noindex,nofollow" /><title>
+      EKÜP · Responsive review
+    </title><style>
+      body {
+        margin: 0;
+        background: #dcd5ca;
+        font: 10px Arial;
+        color: #33281f;
+        overflow-x: auto;
+      }
+      header {
+        min-height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding: 8px;
+        box-sizing: border-box;
+      }
+      button {
+        font: inherit;
+        background: none;
+        border: 1px solid #9c8a74;
+        padding: 7px 10px;
+        cursor: pointer;
+      }
+      button[aria-pressed="true"] {
+        background: #443b2c;
+        color: #f9f0e2;
+      }
+      #device {
+        margin: auto;
+        position: relative;
+      }
+      iframe {
+        display: block;
+        border: 0;
+        background: #f6f1e7;
+        width: 390px;
+        height: 750px;
+        transform-origin: top left;
+        box-shadow: 0 10px 35px #37220e22;
+      }
+      a {
+        color: inherit;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+    </style></head
+  ><body
+    ><header>
+      <button data-width="390" aria-pressed="true">Phone</button><button
+        data-width="768"
+        aria-pressed="false">Tablet</button
+      ><button data-width="1280" aria-pressed="false">Desktop</button><label
+        ><input id="fit" type="checkbox" checked />Fit</label
+      ><a href="/">Full site ↗</a>
+    </header><div id="device">
+      <iframe src="/" title="EKÜP responsive preview"></iframe>
+    </div><script>
+      let size = 390;
+      const frame = document.querySelector("iframe")!;
+      const shell = document.querySelector("#device") as HTMLElement;
+      const fit = document.querySelector("#fit") as HTMLInputElement;
+      function resize() {
+        const height = size >= 1000 ? 720 : 750;
+        const scale = fit.checked ? Math.min(1, (innerWidth - 24) / size) : 1;
+        frame.style.width = size + "px";
+        frame.style.height = height + "px";
+        frame.style.transform = `scale(${scale})`;
+        shell.style.width = size * scale + "px";
+        shell.style.height = height * scale + "px";
+      }
+      document
+        .querySelectorAll<HTMLButtonElement>("[data-width]")
+        .forEach((b) =>
+          b.addEventListener("click", () => {
+            size = Number(b.dataset.width);
+            document
+              .querySelectorAll("[data-width]")
+              .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+            resize();
+          }),
+        );
+      fit.addEventListener("change", resize);
+      addEventListener("resize", resize);
+      resize();
+    </script></body
+  >
+</html>

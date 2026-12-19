@@ -1,0 +1,93 @@
+---
+import { products } from "../scripts/products.js";
+import { isDemoCheckout } from "../config/store.config.js";
+const { full } = Astro.props;
+const Heading = full ? "h1" : "h2";
+const stock = products;
+---
+
+<section class:list={["range", { full }]} id="collection">
+  <img
+    class="blossom"
+    src="/assets/botanical/coffee-blossom-corner.webp"
+    alt=""
+    loading="lazy"
+  />
+  <div class="micro">The EKÜP collection</div>
+  <Heading
+    >{full ? "Our" : "How do you"}{" "}<em>{full ? "coffees." : "brew?"}</em
+    ></Heading
+  >
+  {
+    (
+      <div class="filters" role="group" aria-label="Coffee type">
+        {["All", "Espresso", "Filter", "Turkish"].map((type, i) => (
+          <button
+            data-filter={type.toLowerCase()}
+            aria-pressed={i === 0 ? "true" : "false"}
+          >
+            {type === "All" ? "All coffee" : type}
+          </button>
+        ))}
+      </div>
+    )
+  }
+  <div class="shelf">
+    {
+      stock.map((p) => (
+        <article data-category={p.ritual}>
+          <button
+            class="display"
+            data-product={p.id}
+            aria-label={"Explore " + p.category + " " + p.format}
+          >
+            <>
+              <img
+                loading="lazy"
+                src={p.image}
+                alt={p.name}
+                width="400"
+                height="600"
+              />
+              <span class="glass circle">↗</span>
+            </>
+          </button>
+          <div class="details">
+            <small>
+              <>
+                <span>{p.format.split(" ·")[0]}</span>
+                <span>{p.weight.split(" /")[0]}</span>
+              </>
+            </small>
+            <div class="coffee-label">
+              <>
+                <h3>
+                  <button data-product={p.id}>{p.name}</button>
+                </h3>
+                <span data-price={p.id}>${p.price.toFixed(2)}</span>
+              </>
+            </div>
+            <p>{p.notes}</p>
+            <button
+              class="buy"
+              data-add={p.id}
+              aria-label={"Add " + p.name + " " + p.format + " to bag"}
+            >
+              <>
+                <span>Add to bag</span>
+                <span aria-hidden="true">＋</span>
+              </>
+            </button>
+          </div>
+        </article>
+      ))
+    }
+  </div>
+  {
+    isDemoCheckout() && (
+      <small class="sample">
+        Store preview · Sample prices in USD. No payments are taken.
+      </small>
+    )
+  }
+</section>

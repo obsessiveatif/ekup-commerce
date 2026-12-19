@@ -1,0 +1,461 @@
+---
+import PremiumPoints from "./PremiumPoints.astro";
+import StoreCTA from "./StoreCTA.astro";
+import Welcome from "./Welcome.astro";
+import "../styles/fonts.css";
+import "../styles/site.css";
+import "../styles/film.css";
+import "../styles/glass.css";
+import "../styles/finale.css";
+import VideoStory from "./VideoStory.astro";
+import Brew from "./Brew.astro";
+import Coffees from "./Coffees.astro";
+import About from "./About.astro";
+import Gizlilik from "./Gizlilik.astro";
+import Canta from "./cart/Canta.astro";
+import { legalPages, legalBySlug } from "../data/legal.js";
+import {
+  site,
+  company,
+  commerce,
+  features,
+  isDemoCheckout,
+} from "../config/store.config.js";
+const {
+  catalogOnly = false,
+  storyEntry = false,
+  legal,
+  title,
+  description,
+} = Astro.props;
+const home = !catalogOnly && !storyEntry && !legal;
+const page = legalBySlug[legal];
+const demo = isDemoCheckout();
+const name =
+  title ??
+  (catalogOnly
+    ? "Shop coffee"
+    : storyEntry
+      ? "Our story"
+      : "Espresso, filter & Turkish coffee") + " — EKÜP";
+const summary =
+  description ??
+  "Discover EKÜP espresso, South America filter and MİRAS Turkish coffee. Roasted and packed in Turkey.";
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const nav = [
+  ["/#collection", "Shop Coffee"],
+  ["/products/", "Our Products"],
+  ["/story/", "Our Story"],
+  ["/#ritual", "Brew Guide"],
+];
+const faq = [
+  [
+    "Which coffee works with my brewer?",
+    "For an espresso machine, choose Espresso whole beans. For pour-over or a drip machine, choose South America. For a cezve, choose MİRAS.",
+  ],
+  [
+    "Do I need a grinder?",
+    "Espresso and South America whole beans need grinding. South America ground for drip and MİRAS are ready to brew.",
+  ],
+  [
+    "What are tasting notes?",
+    "Dark chocolate, dried fruit and vanilla describe flavors you may notice in the cup. They refer to the taste of the coffee.",
+  ],
+  ["Where is EKÜP roasted?", "We roast and pack all four coffees in Turkey."],
+  ...(demo
+    ? [
+        [
+          "Can I order here?",
+          "This is a preview of our US store. You can build a bag and review it. Payments and shipping are switched off.",
+        ],
+      ]
+    : []),
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>{name}</title><meta name="description" content={summary} />
+    <meta name="theme-color" content={home ? "#3e0d08" : "#faf3e7"} />
+    <meta
+      name="robots"
+      content={site.indexable ? "index,follow" : "noindex,nofollow"}
+    />
+    <link rel="canonical" href={canonical} /><meta
+      property="og:url"
+      content={canonical}
+    /><meta property="og:type" content="website" />
+    <meta property="og:title" content={name} /><meta
+      property="og:description"
+      content={summary}
+    /><meta property="og:image" content={site.url + "/assets/og-image.jpg"} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/assets/mark.svg" type="image/svg+xml" /><link
+      rel="apple-touch-icon"
+      href="/apple-touch-icon.png"
+    /><link rel="manifest" href="/site.webmanifest" />
+    {home && <link rel="preload" as="image" href="/assets/film/0.webp" />}
+    <link
+      rel="preload"
+      as="font"
+      href="/assets/fonts/cormorant-garamond-normal-latin.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body class:list={{ home }}>
+    {home && <Welcome />}
+    <a class="skip" href={home ? "#collection" : "#main"}>Skip to content</a>
+    <header class="nav">
+      <a class="brand" href="/" aria-label="EKÜP home"
+        ><img src="/assets/mark.svg" alt="" /><img
+          src="/assets/wordmark.svg"
+          alt="EKÜP"
+        /></a
+      >
+      <nav id="menu" aria-label="Main">
+        {
+          nav.map(([url, text]) => (
+            <a
+              href={url}
+              aria-current={Astro.url.pathname === url ? "page" : undefined}
+            >
+              {text}
+            </a>
+          ))
+        }
+      </nav>
+      <div class="tools">
+        <button id="market">US / EN</button>
+        <button class="bagButton glass" data-cart-open
+          ><svg
+            viewBox="0 0 22 24"
+            width="17"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.3"
+            aria-hidden="true"
+            ><path d="M4 8h14l2 13H2Z M7 10V6a4 4 0 0 1 8 0v4"></path></svg
+          >Bag <b id="count">0</b></button
+        >
+        <button
+          id="toggle"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Menu"><i></i><i></i></button
+        >
+      </div>
+    </header>
+    <main id="main">
+      {home && <VideoStory />}
+      {
+        legal === "missing" && (
+          <section class="paper">
+            <>
+              <div class="micro">404</div>
+              <h1>Page not found.</h1>
+              <a class="under" href="/">
+                Back to EKÜP ↗
+              </a>
+            </>
+          </section>
+        )
+      }
+      {storyEntry && <About />}
+      {!legal && !storyEntry && <Coffees full={catalogOnly} />}
+      {home && <PremiumPoints />}
+      {home && <Brew />}
+      {home && <StoreCTA />}
+      {
+        page && (
+          <article class="paper">
+            <>
+              <nav class="policy-nav" aria-label="Store policies">
+                {legalPages.map((item) => (
+                  <a
+                    href={"/legal/" + item.slug + "/"}
+                    aria-current={page.slug === item.slug ? "page" : undefined}
+                  >
+                    {item.nav}
+                  </a>
+                ))}
+              </nav>
+              <div class="micro">
+                {demo ? "US store preview" : company.legalName}
+                {company.policyEffectiveDate
+                  ? " · " + company.policyEffectiveDate
+                  : ""}
+              </div>
+              <h1>{page.title}</h1>
+              <p>{page.intro}</p>
+            </>
+            {page.sections.map(([h, t]) => (
+              <section>
+                <h2>{h}</h2>
+                <p>{t}</p>
+              </section>
+            ))}
+            <div class="policy-tools">
+              <>
+                <button class="under" data-settings>
+                  Privacy choices
+                </button>
+                <a href="/contact/" class="under">
+                  Contact EKÜP ↗
+                </a>
+              </>
+            </div>
+          </article>
+        )
+      }
+      {
+        legal === "contact" && (
+          <section class="paper">
+            <>
+              <div class="micro">US store</div>
+              <h1>{company.supportEmail ? "Write to us." : "Contact EKÜP"}</h1>
+            </>
+            {company.supportEmail ? (
+              <>
+                <a class="under" href={"mailto:" + company.supportEmail}>
+                  {company.supportEmail}
+                </a>
+                <form id="contact" method="post">
+                  <label>
+                    Name
+                    <input
+                      required
+                      autocomplete="name"
+                      name="name"
+                      maxlength="80"
+                    />
+                  </label>
+                  <label>
+                    Email
+                    <input
+                      required
+                      type="email"
+                      autocomplete="email"
+                      name="email"
+                      maxlength="160"
+                    />
+                  </label>
+                  <label>
+                    Message
+                    <textarea
+                      required
+                      name="message"
+                      rows="5"
+                      maxlength="2000"
+                    />
+                  </label>
+                  <input
+                    name="company"
+                    hidden
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                  <p>
+                    We use your details to answer your message. Please leave
+                    payment information out.{" "}
+                    <a href="/legal/privacy/">Privacy policy</a>
+                  </p>
+                  <button class="buy">
+                    {commerce.endpoints.contact
+                      ? "Send message"
+                      : "Open in email app"}{" "}
+                    ↗
+                  </button>
+                  <p role="status">
+                    {!commerce.endpoints.contact &&
+                      "Your email app will open a draft for you to send."}
+                  </p>
+                </form>
+              </>
+            ) : (
+              <>
+                <p>
+                  Our US store is in preview. Orders and customer support are
+                  not open yet. You can explore the coffees and brewing methods
+                  below.
+                </p>
+                <div class="policy-tools">
+                  <a href="/products/" class="under">
+                    Shop coffee ↗
+                  </a>
+                  <a href="/#ritual" class="under">
+                    Brew guide ↗
+                  </a>
+                  <button class="under" data-settings>
+                    Privacy choices
+                  </button>
+                </div>
+              </>
+            )}
+          </section>
+        )
+      }
+      {
+        (home || catalogOnly || legal === "contact") && (
+          <section class="faq" data-store-faq>
+            <div>
+              <>
+                <div class="micro">Coffee & orders</div>
+                <h2>Questions?</h2>
+                {company.supportEmail && legal !== "contact" && (
+                  <a href="/contact/" class="under">
+                    Write to us ↗
+                  </a>
+                )}
+              </>
+            </div>
+            <div>
+              {faq.map(([q, a]) => (
+                <details class="store-faq-item" name="faq">
+                  <summary>{q}</summary>
+                  <p>{a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        )
+      }
+      {storyEntry && <Brew />}
+    </main>
+    <Gizlilik />
+    <footer>
+      <div>
+        <a class="brand" href="/"
+          ><img src="/assets/mark.svg" alt="" /><img
+            src="/assets/wordmark.svg"
+            alt="EKÜP"
+          /></a
+        >
+        {
+          commerce.endpoints.newsletter && (
+            <form id="newsletter" method="post">
+              <>
+                <label>
+                  Get coffee news by email
+                  <input
+                    type="email"
+                    name="email"
+                    required
+                    maxlength="160"
+                    autocomplete="email"
+                  />
+                </label>
+                <>
+                  <p>
+                    Get offers and product news by email. Unsubscribe at any
+                    time. <a href="/legal/privacy/">Privacy</a>
+                  </p>
+                  <input type="hidden" name="consent" value="newsletter" />
+                  <button class="under">Subscribe ↗</button>
+                </>
+                <p role="status" />
+              </>
+            </form>
+          )
+        }
+      </div>
+      <nav aria-label="Explore">
+        {nav.map(([url, text]) => <a href={url}>{text}</a>)}<a href="/contact/"
+          >Contact</a
+        >
+      </nav>
+      <nav aria-label="Policies">
+        <button data-settings>Privacy choices</button>
+        {legalPages.map((p) => <a href={"/legal/" + p.slug + "/"}>{p.nav}</a>)}
+      </nav>
+      <div class="baseline">
+        © {new Date().getFullYear()}
+        {company.legalName || "EKÜP Coffee"}
+        {demo && <span>US store preview</span>}
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </footer>
+    <dialog id="product" aria-labelledby="product-name" class="sheet">
+      <button class="close" aria-label="Close details" data-close>×</button>
+      <div class="product-media"><img id="package" alt="" /></div><div
+        class="product-body"
+      >
+        <div id="category" class="micro"></div><h2 id="product-name">
+        </h2><strong id="notes"></strong><p id="description"></p>
+        <div class="filters" id="formats">
+          <button data-product="filter-whole">Whole bean</button><button
+            data-product="filter-ground">Ground for drip</button
+          >
+        </div>
+        <p id="weight"></p>
+        <button class="buy" id="add"
+          ><span>Add to bag</span><span></span></button
+        >
+        {demo && <small>Preview · Sample price</small>}
+      </div>
+    </dialog>
+    <dialog id="cart-dialog" class="drawer" aria-labelledby="bag-title">
+      <button class="close" aria-label="Close bag" data-close>×</button><h2
+        id="bag-title"
+      >
+        Your bag
+      </h2>
+      <Canta />
+      <div id="lines"></div><p id="empty">
+        Your bag is empty. <a class="under" href="/products/"
+          >Find a coffee ↗</a
+        >
+      </p>
+      <div id="totals">
+        {
+          !demo && (
+            <p class="checkout-tip">
+              Shipping and tax are calculated at checkout.{" "}
+              <a href="/legal/terms/">Terms</a> ·{" "}
+              <a href="/legal/returns/">Returns</a> ·{" "}
+              <a href="/legal/privacy/">Privacy</a>
+            </p>
+          )
+        }
+        {
+          features.installments && (
+            <p class="checkout-tip">
+              If eligible, you can choose Shop Pay Installments and review the
+              terms at checkout.
+            </p>
+          )
+        }
+        <div class="total">Subtotal <strong id="amount"></strong></div>
+        <button id="checkout" class="buy"
+          >{demo ? "Review bag" : "Checkout"} <span>→</span></button
+        >
+        {demo && <small>Preview · Sample prices. No payment or order.</small>}
+      </div>
+      <p role="status" id="cart-status"></p><button class="under" data-close
+        >Continue browsing</button
+      >
+    </dialog>
+    <dialog id="info" aria-labelledby="info-title">
+      <button class="close" aria-label="Close window" data-close>×</button><h2
+        id="info-title"
+      >
+      </h2><div id="info-body"></div><button data-close class="under"
+        >Done</button
+      >
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script>
+      import "../scripts/store.js";
+      import { initMotion } from "../scripts/motion.js";
+      import { initStoreSections } from "../scripts/store-sections.js";
+      initMotion();
+      initStoreSections();
+    </script>
+  </body>
+</html>

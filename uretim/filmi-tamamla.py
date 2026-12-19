@@ -1,6 +1,4 @@
-"""Track the three print faces through the original Seedance shot.
-Run in repo root. Requires ffmpeg, opencv-python and numpy. Output goes to a new file.
-"""
+"""Üç ambalajın baskısını hareket boyunca izler. Depo kökünden çalıştırılır. FFmpeg, OpenCV ve NumPy gerektirir."""
 
 import cv2 as cv, numpy as np, os, subprocess as sp, sys
 from pathlib import Path
@@ -9,7 +7,7 @@ cv.setNumThreads(3)
 ff = os.environ.get("FFMPEG", "ffmpeg")
 
 
-# Front panels in 720-wide working coordinates, clockwise from top left.
+# Ön yüzler 720 piksel genişliğinde, sol üstten saat yönüne doğru tanımlanır.
 def q(*xy):
     return np.float32(xy).reshape(4, 2)
 
@@ -230,8 +228,7 @@ def apply(frame, i):
         overlay(frame, j, quad, i, amount)
 
 
-# Rack focus from the falling products to the approved shot. Keep the last
-# frames identical to the anchor used by the interactive storefront.
+# Odak düşen ürünlerden etkileşimli finalin referans karesine geçer.
 def lens(frame, n, anchor):
     if n < 662:
         return frame

@@ -1,0 +1,75 @@
+---
+const rows = [
+  [
+    "01",
+    "On the branch",
+    "A single branch can carry green and ripe fruit at once. We look for the cherries ready to pick and leave the others to ripen.",
+    "origin",
+  ],
+  [
+    "02",
+    "At the roaster",
+    "We roast and pack our coffee in Turkey. A sample roast tells us where the fruit gives way to sweetness, and how far to take the next batch.",
+    "roast",
+  ],
+  [
+    "03",
+    "At your table",
+    "Espresso goes into the bag whole. South America comes whole or ground for a filter. For MİRAS we grind fine enough for the grounds to settle in the cup.",
+    "rituals",
+  ],
+];
+---
+
+<section id="about">
+  <div class="journey">
+    <div>
+      <div class="micro">Our story</div><h1>Roasted <em>in Turkey.</em></h1><p>
+        At our table there’s a place for a cezve, a filter and a little cup of
+        espresso.
+      </p><a class="under" href="/#story">Watch the film ↗</a>
+    </div><div class="earth">
+      <canvas
+        id="globe"
+        width="480"
+        height="480"
+        aria-label="The route to Turkey"></canvas>
+    </div>
+  </div>
+  {
+    rows.map(([n, title, text, image]) => (
+      <article>
+        <>
+          <img src={"/assets/" + image + ".webp"} alt="" />
+          <div>
+            <>
+              <div class="micro">EKÜP / {n}</div>
+              <h2>{title}</h2>
+              <p>{text}</p>
+            </>
+          </div>
+        </>
+      </article>
+    ))
+  }
+</section>
+<script>
+  import { visitorOrigin } from "../scripts/visitor-origin.js";
+  const globe = document.querySelector("#globe");
+  if (globe && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    Promise.all([import("../scripts/globe/earth.js"), visitorOrigin()])
+      .then(([m, origin]) => {
+        const intro = m.playGeographicIntro(
+          globe,
+          (status) => {
+            if (status === "completed") globe.classList.add("ready");
+          },
+          origin,
+        );
+        window.addEventListener("pagehide", () => intro.dispose(), {
+          once: true,
+        });
+      })
+      .catch(() => {});
+  }
+</script>

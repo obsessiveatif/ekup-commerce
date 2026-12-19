@@ -1,0 +1,138 @@
+---
+import { scenes } from "../scripts/film-copy.js";
+import { products } from "../scripts/products.js";
+const trio = [products[3], products[2], products[0]];
+---
+
+<section
+  id="story"
+  class="stage"
+  aria-label="From coffee cherry to cup"
+  data-scene="0"
+>
+  <div class="screen">
+    <video
+      id="film"
+      aria-hidden="true"
+      muted
+      playsinline
+      preload="none"
+      disablepictureinpicture
+      poster="/assets/film/0.webp"
+    >
+      <source
+        src="/assets/film/ekup-720.mp4"
+        type="video/mp4"
+        media="(max-width: 760px)"
+      />
+      <source src="/assets/film/ekup-1080.mp4" type="video/mp4" />
+    </video>
+    <img
+      id="still"
+      src="/assets/film/0.webp"
+      fetchpriority="high"
+      alt="A ripe coffee cherry hangs above a copper engraving of the hills."
+    />
+  </div>
+  <div class="finale" hidden>
+    <img
+      class="plate"
+      src="/assets/film/table.png"
+      alt="Turkish coffee in a hammered copper cup"
+      fetchpriority="low"
+    />
+    <svg class="plate cutout" viewBox="0 0 1672 941" aria-hidden="true">
+      <defs
+        ><clipPath id="cup-rim"
+          ><path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M753 500 C756 465 939 459 954 500 L947 544 C958 514 980 504 1008 514 Q1020 521 1027 509 L1028 518 C1058 566 1023 596 972 630 Q1035 641 1017 665 Q988 708 923 718 Q784 736 697 657 Q683 629 761 618 L757 560 Z M971 544 C974 520 1024 523 1021 559 C1019 587 974 611 948 633 L946 575 L961 564 C975 574 982 560 971 544 Z"
+          ></path></clipPath
+        ></defs
+      >
+      <image
+        href="/assets/film/table.png"
+        width="1672"
+        height="941"
+        clip-path="url(#cup-rim)"
+      />
+    </svg>
+    {
+      trio.map((p, i) => (
+        <div class="jewel" data-item={i}>
+          <button
+            class="vessel"
+            data-product={p.id}
+            aria-label={"Explore " + p.name}
+          >
+            <span class="facet" aria-hidden="true" />
+            <img draggable="false" src={p.image} alt="" />
+          </button>
+        </div>
+      ))
+    }
+  </div>
+  <div class="caption" aria-live="polite">
+    <div class="micro" id="chapter">{scenes[0].name}</div>
+    <h1><span>{scenes[0].title}</span> <em>{scenes[0].em}</em></h1>
+    <p>{scenes[0].note}</p>
+    <a class="to-coffees glass-pill" href="#collection"
+      >Shop coffee <span>↗</span></a
+    >
+  </div>
+  <div class="film-row">
+    <button id="next" class="cue"
+      ><span class="circle glass"
+        ><svg
+          width="18"
+          height="20"
+          viewBox="0 0 18 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.3"><path d="M9 1v17m-7-7 7 7 7-7"></path></svg
+        ></span
+      ><span id="nextText">Scroll to begin</span></button
+    >
+    <div class="track" aria-label="Film chapters">
+      {
+        scenes.map((s, i) => (
+          <button
+            data-stop={i}
+            aria-current={i === 0 ? "step" : undefined}
+            aria-label={s.name}
+          >
+            <i />
+          </button>
+        ))
+      }
+    </div>
+    <a href="#collection" class="shop-now">Shop coffee <span>↗</span></a>
+  </div>
+  <div class="film-status" role="status"></div>
+  <div class="pick" hidden>
+    {
+      trio.map((p) => (
+        <div class="coffee-choice glass">
+          <button data-product={p.id}>
+            {p.ritual === "filter" ? "Filter" : p.name}
+          </button>
+          <button data-add={p.id} aria-label={"Add " + p.name + " to bag"}>
+            <span data-price={p.id}>${p.price}</span> ＋
+          </button>
+        </div>
+      ))
+    }
+  </div>
+  <div class="spin-controls glass" hidden>
+    <button data-turn="-1" aria-label="Previous coffee">←</button>
+    <button class="skip-motion" aria-label="Pause rotation"
+      ><span></span></button
+    >
+    <button data-turn="1" aria-label="Next coffee">→</button>
+  </div>
+</section>
+<script>
+  import { startFilm } from "../scripts/video-story.js";
+  startFilm();
+</script>

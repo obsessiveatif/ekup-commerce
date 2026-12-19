@@ -1,0 +1,15 @@
+---
+import Experience from "../../components/Experience.astro";
+import { legalPages, legalBySlug } from "../../data/legal.js";
+export function getStaticPaths() {
+  return legalPages.map((p) => ({ params: { slug: p.slug } }));
+}
+const { slug } = Astro.params;
+const page = legalBySlug[slug];
+---
+
+<Experience
+  legal={slug}
+  title={`${page.title} — EKÜP Coffee`}
+  description={page.intro}
+/>

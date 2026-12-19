@@ -1,0 +1,53 @@
+---
+import { brewGuides } from "../scripts/brew-guides.js";
+const items = Object.entries(brewGuides);
+---
+
+<section id="ritual">
+  <picture
+    ><source
+      media="(max-width: 760px)"
+      srcset="/assets/brew-wallpaper-left-compact.webp"
+    /><img
+      loading="lazy"
+      src="/assets/brew-wallpaper-left.webp"
+      alt="Espresso, filter coffee and a copper cezve on a sunlit stone counter."
+    /></picture
+  >
+  <div class="lesson">
+    <div class="micro">Brew guide</div>
+    <h2>Bring its character <em>to the cup.</em></h2>
+    <div class="filters" role="group" aria-label="Brewing method">
+      {
+        items.map(([id], i) => (
+          <button
+            data-method={id}
+            aria-controls={id}
+            aria-pressed={i === 0 ? "true" : "false"}
+          >
+            {id.charAt(0).toUpperCase() + id.slice(1)}
+          </button>
+        ))
+      }
+    </div>
+    {
+      items.map(([id, g], i) => (
+        <article id={id} hidden={i !== 0}>
+          <h3>{g.heading}</h3>
+          <p>{g.description}</p>
+          <dl>
+            {g.steps.map(([l, v]) => (
+              <div>
+                <dt>{l}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+          <button class="under" data-product={g.product}>
+            {g.label} ↗
+          </button>
+        </article>
+      ))
+    }
+  </div>
+</section>

@@ -1,0 +1,286 @@
+<div id="pocket">
+  <div class="tote">
+    <div class="tote-back" aria-hidden="true"></div>
+    <div id="bag-items"></div>
+    <button
+      type="button"
+      id="lift"
+      aria-label="Open bag to see coffees"
+      aria-expanded="false"
+      aria-controls="bag-items"
+    >
+      <span class="tote-wall">
+        <span class="gold-foil"></span>
+      </span>
+      <svg viewBox="0 0 320 264" aria-hidden="true">
+        <defs>
+          <linearGradient id="rivet" x2="0.85" y2="1">
+            <stop stop-color="#ffefbb"></stop><stop
+              offset=".27"
+              stop-color="#a95726"></stop>
+            <stop offset=".53" stop-color="#ffe7aa"></stop><stop
+              offset="1"
+              stop-color="#9c4a1f"></stop>
+          </linearGradient>
+          <linearGradient id="leather" x2=".93" y2=".24">
+            <stop stop-color="#512213"></stop><stop
+              offset=".19"
+              stop-color="#a4572a"></stop>
+            <stop offset=".47" stop-color="#59250e"></stop><stop
+              offset=".87"
+              stop-color="#be6f37"></stop><stop offset="1" stop-color="#632911"
+            ></stop>
+          </linearGradient>
+        </defs>
+        <g class="loop">
+          {
+            [101, 219].map((x) => (
+              <g>
+                <>
+                  <circle
+                    cx={x}
+                    cy="135"
+                    r="9"
+                    fill="#321009"
+                    stroke="#602d12"
+                    stroke-width="3"
+                  />
+                  <circle
+                    cx={x}
+                    cy="135"
+                    r="7.3"
+                    fill="#2d110b"
+                    stroke="url(#rivet)"
+                    stroke-width="3.7"
+                  />
+                </>
+              </g>
+            ))
+          }
+          <path
+            d="M101 135C101 80 102 20 160 20S219 80 219 135"
+            fill="none"
+            stroke="#351108"
+            stroke-width="10"
+            stroke-linecap="round"></path>
+          <path
+            d="M101 135C101 80 102 20 160 20S219 80 219 135"
+            fill="none"
+            stroke="url(#leather)"
+            stroke-width="8"
+            stroke-linecap="round"></path>
+          <path
+            d="M99 135C99 79 101 18 160 18S217 81 217 135"
+            fill="none"
+            stroke="#f5c289"
+            opacity=".84"
+            stroke-width="1"
+            stroke-dasharray="2 2"></path>
+        </g>
+      </svg>
+    </button>
+  </div>
+  <div class="bag-util">
+    <button
+      id="view-bag"
+      type="button"
+      aria-expanded="false"
+      aria-controls="bag-items">View coffees</button
+    ><span id="items-label" aria-live="polite"></span><button
+      id="clear-bag"
+      type="button">Empty bag</button>
+  </div>
+</div>
+<style is:global>
+  .drawer #pocket {
+    margin: 0 0 14px;
+    transform: none;
+  }
+  .tote {
+    margin: 0 auto 9px;
+    width: min(91%, 328px, 41svh);
+    aspect-ratio: 320/264;
+    position: relative;
+    isolation: isolate;
+    filter: drop-shadow(0 13px 10px #58230e32);
+  }
+  .tote:before {
+    content: "";
+    position: absolute;
+    inset: 92% 11% 0;
+    background: #3513096c;
+    border-radius: 50%;
+    filter: blur(8px);
+  }
+  .tote-back {
+    position: absolute;
+    inset: 33% 9% 8%;
+    background: linear-gradient(
+      96deg,
+      #99523a,
+      #3e1109 10%,
+      #7d3e25 77%,
+      #964c2c 91%,
+      #56200f
+    );
+    clip-path: polygon(5% 0, 95% 0, 100% 96%, 0% 96%);
+  }
+  .tote-back:before {
+    content: "";
+    position: absolute;
+    inset: 1%;
+    border-top: 1px solid #ffe6ae96;
+  }
+  #bag-items {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  #bag-items button {
+    position: absolute;
+    bottom: 26%;
+    left: 50%;
+    height: 56%;
+    width: 31%;
+    transform-origin: 50% 88%;
+    transform: translateX(calc(-50% + var(--shift) * 47%))
+      rotate(calc(var(--shift) * 7deg + 3deg));
+    transition: transform 0.64s cubic-bezier(0.2, 0.82, 0.26, 1.12);
+  }
+  #bag-items img {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(3px 6px 3px #40150465);
+  }
+  #lift {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.24, 1);
+    transform-origin: 50% 100%;
+  }
+  #lift svg {
+    position: absolute;
+    inset: 0;
+    overflow: visible;
+    pointer-events: none;
+  }
+  #lift .loop {
+    filter: drop-shadow(2px 3px 2px #3512084d);
+    transition: transform 0.55s;
+    transform-origin: 50% 51%;
+  }
+  #lift:hover .loop {
+    transform: rotate(-3deg);
+  }
+  .tote-wall {
+    display: block;
+    position: absolute;
+    inset: 40% 6% 4%;
+    background:
+      linear-gradient(
+        107deg,
+        #ffc7879e,
+        #ffbb7721 16%,
+        transparent 52%,
+        #ffa7631a 78%,
+        #ed995553
+      ),
+      linear-gradient(175deg, #94432df8, #58150b 48%, #310b06 100%);
+    clip-path: polygon(4.8% 0, 95.2% 0, 100% 97%, 98% 100%, 2% 100%, 0 97%);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    box-shadow:
+      inset 0 2px 2px #ffe6b0,
+      inset 0 -4px 4px #391004;
+  }
+  .tote-wall:after,
+  .tote-wall:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 9%;
+    height: 100%;
+    background: linear-gradient(89deg, #371007, #ffa15d8a);
+    clip-path: polygon(49% 0, 88% 95%, 100% 100%, 0 100%);
+  }
+  .tote-wall:after {
+    right: 0;
+    transform: scaleX(-1);
+  }
+  .tote-wall:before {
+    left: 0;
+  }
+  .gold-foil {
+    position: absolute;
+    inset: 26% 0 9%;
+    transition: transform 0.55s;
+    background: linear-gradient(
+      115deg,
+      #b97738 5%,
+      #ffe6b4 35%,
+      #e09550 54%,
+      #fff0cf 72%,
+      #bd7837
+    );
+    mask:
+      url(/assets/mark.svg) 50% 10% / auto 39% no-repeat,
+      url(/assets/wordmark.svg) 50% 82% / 42% auto no-repeat;
+  }
+  .tote.expanded #lift {
+    transform: translateY(2%) scaleY(0.76);
+    pointer-events: none;
+  }
+  .tote.expanded .gold-foil {
+    transform: scaleX(0.76);
+  }
+  .tote.expanded .loop {
+    transform: scaleY(0.28);
+  }
+  .tote.expanded .tote-back {
+    opacity: 0.25;
+  }
+  .tote.expanded #bag-items button {
+    transform: translate(calc(-50% + var(--shift) * var(--gap)), -34%)
+      rotate(calc(var(--shift) * 5deg));
+    pointer-events: auto;
+  }
+  .tote.expanded #bag-items button:is(:hover, :focus-visible) {
+    translate: 0 -6%;
+    z-index: 2;
+  }
+  .bag-util {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 600;
+    color: #70412d;
+  }
+  .bag-util button {
+    padding: 10px 3px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .bag-util button:hover {
+    color: #36120b;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .drawer[open] .tote:not(.expanded) #bag-items img {
+      animation: pack-away 0.76s cubic-bezier(0.22, 0.86, 0.33, 1.13) both;
+    }
+    @keyframes pack-away {
+      from {
+        translate: 0 -20%;
+        opacity: 0;
+      }
+      to {
+        translate: 0 0;
+        opacity: 1;
+      }
+    }
+  }
+</style>

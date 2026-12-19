@@ -1,0 +1,150 @@
+<section id="choices" aria-label="Privacy choices" hidden>
+  <div>
+    <h2>Your privacy</h2>
+    <p>
+      We save your bag on this device. The globe uses your browser’s time zone
+      unless you allow an approximate region based on your network. No ad
+      trackers. <a href="/legal/cookies/">Details</a>
+    </p>
+  </div>
+  <div class="choice-actions">
+    <button data-region="no">Essentials only</button>
+    <button data-region="yes">Allow region</button>
+  </div>
+</section>
+<dialog id="privacy-settings" aria-labelledby="settings-title">
+  <button class="close" aria-label="Close privacy choices" data-close>×</button>
+  <span class="micro">EKÜP</span>
+  <h2 id="settings-title">Privacy choices</h2>
+  <p>
+    We remember the coffees in your bag for up to seven days after a change. We
+    do not use advertising or analytics cookies.
+  </p>
+  <p>
+    The opening globe can use an approximate location supplied by our host.
+    Otherwise, it starts from your browser’s time zone. Your choice applies on
+    the next visit and lasts up to 180 days.
+  </p>
+  <p id="region-state" role="status"></p>
+  <div class="choice-actions">
+    <button data-region="no">Essentials only</button>
+    <button data-region="yes">Allow region</button>
+  </div>
+  <button class="under" id="erase-local">Clear bag and preferences</button>
+  <p>
+    <a href="/legal/privacy/">Privacy policy</a> · <a href="/legal/cookies/"
+      >Cookies & storage</a>
+  </p>
+</dialog>
+<style is:global>
+  #choices {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 30px var(--edge);
+    background: linear-gradient(115deg, #f9e7d6, #ecc9a9);
+    color: #381a13;
+    border-block: 1px solid #fff3e7;
+  }
+  #choices h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  #choices p,
+  #privacy-settings p,
+  .checkout-tip {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  #choices p {
+    max-width: 68ch;
+  }
+  #choices a,
+  #privacy-settings a,
+  .checkout-tip a,
+  .paper a:not(.under) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  #privacy-settings .under {
+    margin-top: 19px;
+  }
+  #privacy-settings .choice-actions {
+    margin-top: 16px;
+  }
+  #privacy-settings h2 {
+    font-size: 40px;
+  }
+  #privacy-settings #region-state {
+    color: #79200f;
+    font-weight: 600;
+  }
+  .choice-actions {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+  .choice-actions button {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 19px;
+    background: #fffcf55c;
+    border: 1px solid #97501f74;
+    border-radius: 50px;
+  }
+  .choice-actions button:hover {
+    color: white;
+    background: #571a0a;
+  }
+  footer button[data-settings] {
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .paper .policy-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+  }
+  .paper .policy-nav {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin: 0 0 38px;
+  }
+  .paper .policy-nav a {
+    padding: 7px 13px;
+    border: 1px solid #793c2038;
+    border-radius: 24px;
+    text-decoration: none;
+    font-size: 13px;
+  }
+  .paper .policy-nav a[aria-current],
+  .paper .policy-nav a:hover {
+    background: #431610;
+    color: white;
+  }
+  #toast {
+    max-width: min(360px, 90vw);
+    border-radius: 18px;
+    box-shadow: var(--shine);
+    background: #ffeed8f2;
+    border: 1px solid #fffae6e3;
+    animation: rise 0.45s ease;
+    font-size: 14px;
+  }
+  @media (max-width: 900px) {
+    #choices {
+      flex-direction: column;
+      align-items: start;
+      gap: 15px;
+    }
+    .choice-actions {
+      flex-wrap: wrap;
+    }
+    .choice-actions button {
+      padding-inline: 14px;
+    }
+  }
+</style>

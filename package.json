@@ -1,0 +1,35 @@
+{
+  "name": "ekup-commerce",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4321",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "test": "node --test tests/*.test.mjs",
+    "prebuild": "node araclar/satis-denetimi.mjs",
+    "postbuild": "node araclar/basliklar.mjs",
+    "satis:kontrol": "node araclar/satis-denetimi.mjs --satis",
+    "arsiv:kontrol": "python3 araclar/arsiv-kontrol.py",
+    "test:canli": "node tests/live.mjs",
+    "test:tarayici": "node tests/canta.cjs && node tests/magaza.cjs && node tests/kadraj.cjs && node tests/etkilesim.cjs && node tests/film.cjs"
+  },
+  "dependencies": {
+    "@paper-design/shaders": "^0.0.82",
+    "astro": "^7.5.2",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "devDependencies": {
+    "playwright-core": "1.62.1",
+    "prettier": "^3.6.2",
+    "prettier-plugin-astro": "^0.14.1",
+    "vite": "^8.4.4"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
+  }
+}

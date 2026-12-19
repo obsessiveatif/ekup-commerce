@@ -1,0 +1,403 @@
+.store-cta,
+.store-faq {
+  --store-paper: #eee7d8;
+  --store-red: #9d2028;
+  --store-ink: #1a1512;
+  color: var(--store-ink);
+  font-family: var(--sans, "Manrope", Helvetica, Arial, sans-serif);
+}
+
+.store-cta {
+  padding: 48px max(24px, 5.2vw);
+}
+
+.store-cta-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: 600px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 64px 32px;
+  overflow: hidden;
+  border: 1px solid #ffffff1a;
+  border-radius: 48px;
+  background: #171717;
+  color: #fff8ec;
+  box-shadow: 0 2px 5px #1a15120a;
+}
+
+.store-cta-art,
+.store-cta-art [data-store-dither],
+.store-cta-art canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.store-cta-art {
+  z-index: 0;
+  opacity: 0.3;
+  mix-blend-mode: screen;
+}
+
+.store-cta-art canvas {
+  display: block;
+}
+
+.store-cta-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 896px;
+  text-align: center;
+}
+
+.store-cta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 32px;
+  padding: 6px 16px;
+  border: 1px solid #ffffff1a;
+  border-radius: 999px;
+  background: #ffffff0d;
+  color: #fff8ec;
+  font: 500 14px/1.5 var(--sans, "Manrope", Helvetica, Arial, sans-serif);
+  backdrop-filter: blur(4px);
+}
+
+.store-cta-status {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #fff8ec;
+}
+
+.store-cta-status::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #fff8ec;
+  animation: store-cta-pulse 2.4s ease-out infinite;
+  animation-play-state: paused;
+}
+
+.store-cta-card[data-in-view="true"] .store-cta-status::after {
+  animation-play-state: running;
+}
+
+@keyframes store-cta-pulse {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  65%,
+  100% {
+    opacity: 0;
+    transform: scale(2.4);
+  }
+}
+
+.store-section-kicker {
+  margin: 0 0 24px;
+  color: var(--store-red);
+  font: 600 10px/1.6 var(--sans, "Manrope", Helvetica, Arial, sans-serif);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.store-cta .store-cta-content h2 {
+  margin: 0 0 32px;
+  color: #fff8ec;
+  font:
+    500 clamp(48px, 7.5vw, 96px) / 1.05 "Cormorant Garamond",
+    Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.store-cta .store-cta-content h2 > span {
+  color: #fff8eccc;
+}
+
+.store-cta-description {
+  max-width: 672px;
+  margin: 0 auto 48px;
+  color: #fff8ec99;
+  font-size: clamp(18px, 1.65vw, 20px);
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.store-cta-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 15px 48px;
+  border: 1px solid #fff8ec;
+  border-radius: 999px;
+  background: #fff8ec;
+  color: #171717;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    background-color 300ms ease,
+    box-shadow 300ms ease,
+    transform 300ms ease;
+}
+
+.store-cta-link svg {
+  flex: 0 0 auto;
+  transition: transform 300ms ease;
+}
+
+.store-cta-link:hover {
+  background: #fffdf7;
+  box-shadow: 0 0 0 4px #fff8ec26;
+  transform: scale(1.05);
+}
+
+.store-cta-link:hover svg {
+  transform: translateX(4px);
+}
+
+.store-cta-link:active {
+  transform: scale(0.95);
+}
+
+.store-cta .store-cta-link:focus-visible {
+  outline: 2px solid #fff8ec;
+  outline-offset: 6px;
+}
+
+.store-faq {
+  --store-red: #87343c;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 86px max(24px, 5.2vw) 100px;
+}
+
+.store-faq-heading {
+  max-width: 760px;
+  margin: 0 auto 47px;
+  text-align: center;
+}
+
+.store-faq-heading .store-section-kicker {
+  margin-bottom: 17px;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+}
+
+.store-faq-heading h2 {
+  margin: 0 0 17px;
+  font:
+    500 clamp(36px, 4.2vw, 52px) / 1.1 "Cormorant Garamond",
+    Georgia,
+    serif;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.store-faq-heading > p:last-child {
+  color: #6e625a;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.store-faq-list {
+  max-width: 768px;
+  margin: 0 auto;
+  border-top: 1px solid #1a15121c;
+}
+
+.store-faq-item {
+  border-bottom: 1px solid #1a15121c;
+}
+
+.store-faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 77px;
+  padding: 23px 0;
+  color: var(--store-ink);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  list-style: none;
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.store-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.store-faq-item summary::marker {
+  content: "";
+}
+
+.store-faq-item summary > span,
+.store-faq-item[open] summary > span {
+  font: inherit;
+  transform: none;
+  transition: none;
+}
+
+.store-faq-item summary:hover,
+.store-faq-item[open] summary {
+  color: var(--store-red);
+}
+
+.store-faq-item summary svg {
+  flex: 0 0 auto;
+  transition: transform 200ms ease;
+}
+
+.store-faq-item[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.store-faq-answer {
+  max-width: 680px;
+  padding: 0 42px 25px 0;
+}
+
+.store-faq-answer p {
+  margin: 0;
+  padding: 0;
+  color: #6e625a;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.store-faq-contact {
+  margin: 31px 0 0;
+  color: #6e625a;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.store-faq-contact button {
+  min-height: 32px;
+  padding: 4px 3px;
+  color: var(--store-red);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.store-cta-link:focus-visible,
+.store-faq summary:focus-visible,
+.store-faq button:focus-visible {
+  outline: 2px solid var(--store-red);
+  outline-offset: 5px;
+}
+
+.store-faq:not([data-in-view="true"]) summary,
+.store-faq:not([data-in-view="true"]) summary svg {
+  transition: none;
+}
+
+@media (max-width: 760px) {
+  .store-cta {
+    padding: 48px 16px;
+  }
+
+  .store-cta-card {
+    min-height: 600px;
+    padding: 56px 24px;
+    border-radius: 32px;
+  }
+
+  .store-section-kicker {
+    font-size: 9px;
+    margin-bottom: 22px;
+  }
+
+  .store-cta .store-cta-content h2 {
+    font-size: clamp(48px, 10.5vw, 72px);
+  }
+
+  .store-cta-description {
+    max-width: 520px;
+    font-size: 18px;
+  }
+
+  .store-cta-link {
+    min-height: 56px;
+    padding: 15px 40px;
+    font-size: 16px;
+  }
+
+  .store-faq {
+    padding: 57px 7% 70px;
+  }
+
+  .store-faq-heading {
+    margin-bottom: 31px;
+  }
+
+  .store-faq-heading h2 {
+    font-size: clamp(36px, 7vw, 44px);
+  }
+
+  .store-faq-heading > p:last-child {
+    font-size: 13px;
+  }
+
+  .store-faq-item summary {
+    min-height: 72px;
+    padding: 21px 0;
+    gap: 17px;
+    font-size: 13px;
+  }
+
+  .store-faq-answer {
+    padding-right: 25px;
+    padding-bottom: 23px;
+  }
+
+  .store-faq-answer p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .store-cta-link,
+  .store-cta-link svg,
+  .store-faq-item summary,
+  .store-faq-item summary svg {
+    transition: none;
+  }
+
+  .store-cta-link:hover,
+  .store-cta-link:hover svg,
+  .store-cta-link:active {
+    transform: none;
+  }
+
+  .store-cta-status::after {
+    animation: none;
+    opacity: 0;
+  }
+}

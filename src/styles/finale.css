@@ -1,0 +1,316 @@
+.finale {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  background: linear-gradient(#441007, #541806 66%, #35160a);
+}
+.finale:active {
+  cursor: grabbing;
+}
+.plate,
+.jewel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  will-change: transform;
+}
+.plate {
+  width: 1672px;
+  height: 941px;
+  max-width: none;
+  pointer-events: none;
+  transform-origin: 0 0;
+}
+.cutout {
+  z-index: 100;
+}
+.finale:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #260501ed, #3908029e 26%, transparent 46%),
+    linear-gradient(transparent 72%, #310d0359);
+  opacity: var(--dusk);
+  pointer-events: none;
+}
+.jewel {
+  border-radius: 16%/11%;
+}
+.jewel:before {
+  content: "";
+  position: absolute;
+  inset: 96% -5% -7%;
+  border-radius: 50%;
+  background: #2005008a;
+  filter: blur(13px);
+  transform: skew(-32deg);
+}
+.vessel {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  touch-action: pan-y;
+  transition:
+    transform 0.55s cubic-bezier(0.2, 0.74, 0.23, 1),
+    box-shadow 0.45s;
+  box-shadow:
+    0 14px 30px #20040044,
+    0 0 3px #ffebaf7d;
+}
+.vessel .facet,
+.vessel img,
+.vessel:after,
+.vessel:before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vessel .facet {
+  background: url("/assets/film/amber.png") no-repeat;
+  background-size: 1672px 941px;
+}
+.vessel img {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.vessel:after,
+.vessel:before {
+  content: "";
+  border-radius: inherit;
+  z-index: 1;
+}
+.vessel:after {
+  box-shadow:
+    inset 0 0 2px 1px #ffcd7bba,
+    inset 0 1px 9px #ffb45169;
+}
+.vessel:before {
+  background: linear-gradient(
+    113deg,
+    transparent 36%,
+    #fff2ba4d 47%,
+    #fff3cc21 51%,
+    transparent 58%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.75s;
+}
+.vessel:is(:focus-visible, :hover) {
+  transform: translateY(-9px) scale(1.045);
+  box-shadow:
+    0 25px 36px #27030159,
+    0 0 25px #ffa43e52;
+}
+.vessel:is(:hover, :focus-visible):before {
+  transform: translateX(120%);
+}
+.to-coffees,
+.stage[data-scene="4"] .film-row {
+  display: none;
+}
+.stage[data-scene="4"] .caption {
+  width: 33%;
+  bottom: 48%;
+  transform: translateY(50%);
+}
+.stage[data-scene="4"] h1 {
+  font-size: clamp(37px, min(5.35vw, 9svh), 112px);
+}
+.stage[data-scene="4"] .caption p {
+  max-width: 27ch;
+}
+.stage[data-scene="4"] .to-coffees {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  background: #fff1dc;
+  color: var(--ink);
+  font-size: 14px;
+  text-shadow: none;
+  font-weight: 600;
+  padding: 13px 23px;
+  border-radius: 100px;
+  pointer-events: auto;
+  margin-top: 25px;
+}
+.to-coffees span {
+  font-size: 18px;
+}
+.pick,
+.spin-controls {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  bottom: var(--lower);
+  border-radius: 40px;
+  animation: stageReady 0.6s 1.4s backwards;
+}
+.pick {
+  right: var(--edge);
+  gap: 10px;
+}
+.spin-controls {
+  left: var(--edge);
+  padding: 2px;
+}
+.coffee-choice,
+.spin-controls {
+  background: #34160592;
+  color: #fff9ec;
+}
+.coffee-choice {
+  display: flex;
+  align-items: center;
+  border-radius: 40px;
+}
+.pick button {
+  padding: 0 15px;
+  min-height: 44px;
+  font-size: 13px;
+}
+.pick [data-add] {
+  border-left: 1px solid #fff3cb4f;
+  color: #ffe2be;
+}
+:is(.spin-controls, .coffee-choice) button:hover {
+  background: #fff3d81f;
+  border-radius: 40px;
+}
+.spin-controls button {
+  width: 44px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+.skip-motion span {
+  width: 7px;
+  height: 13px;
+  border-inline: 2px solid;
+}
+.skip-motion.stopped span {
+  border: 6px solid transparent;
+  border-left: 10px solid;
+  border-right: none;
+}
+@keyframes stageReady {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+@media (min-width: 761px) and (min-aspect-ratio: 1.12) {
+  .stage .screen > * {
+    object-position: var(--tracking, var(--pos)) center;
+  }
+}
+@media (max-width: 760px), (max-aspect-ratio: 1.12) {
+  .stage[data-scene="4"] .screen,
+  .stage.stage.playing:not([data-scene="4"]) .screen {
+    height: calc(
+      (1 - var(--land, 0)) * (60% - var(--wide, 0) * max(24%, 60% - 60vw)) +
+        var(--land, 0) * 64.45vw
+    );
+    top: calc(25% * var(--wide, 0) + var(--land, 0) * (24% - 32.225vw));
+  }
+  .stage[data-scene="4"] .caption {
+    top: calc(var(--head) + 4svh);
+    left: var(--edge);
+    width: calc(100% - 2 * var(--edge));
+    bottom: auto;
+    transform: none;
+    text-align: center;
+  }
+  .stage[data-scene="4"] .caption h1 {
+    font-size: clamp(28px, min(8.6vw, 5.1svh), 68px);
+    line-height: 1.05;
+  }
+  .stage[data-scene="4"] .caption p {
+    max-width: none;
+    font-size: clamp(12px, 1.7svh, 18px);
+    margin-top: 9px;
+  }
+  .stage[data-scene="4"] #chapter,
+  .stage[data-scene="4"] .caption .to-coffees {
+    display: none;
+  }
+  .finale:after {
+    background: linear-gradient(
+      #300402aa,
+      transparent 40%,
+      transparent 72%,
+      #2a0502bb
+    );
+  }
+  .plate:not(.cutout) {
+    mask-image: linear-gradient(transparent, black 19%, black 86%, transparent);
+  }
+  .spin-controls {
+    bottom: calc(var(--lower) + 53px);
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .spin-controls button {
+    height: 36px;
+  }
+  .pick {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 5px;
+  }
+  .coffee-choice button {
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .pick [data-add] span {
+    display: none;
+  }
+}
+@media (max-width: 360px) {
+  .coffee-choice button {
+    font-size: 11px;
+    padding: 0 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pick,
+  .spin-controls {
+    animation: none;
+  }
+}
+
+@media (min-width: 761px) and (min-aspect-ratio: 1.12) {
+  .plate:not(.cutout) {
+    mask-image:
+      linear-gradient(90deg, transparent, black 17%),
+      linear-gradient(transparent, black 9%, black 89%, transparent);
+    mask-composite: intersect;
+  }
+  .stage[data-scene="4"] .caption p {
+    max-width: 34ch;
+  }
+}
+@media (max-aspect-ratio: 1.12) and (min-width: 761px) {
+  .stage:not([data-scene="4"]).stage.playing .screen,
+  .stage:not([data-scene="4"]) .screen {
+    height: calc(62% * (1 - var(--land, 0)) + var(--land, 0) * 64.45vw);
+    top: calc((49% - 32.225vw) * var(--land, 0));
+    transition: none;
+  }
+}
+@media (max-width: 760px), (max-aspect-ratio: 1.12) {
+  .stage[data-scene="4"] .caption {
+    top: calc(var(--head) + 6svh);
+  }
+}

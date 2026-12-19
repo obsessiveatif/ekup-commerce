@@ -1,0 +1,211 @@
+<dialog id="welcome" aria-label="EKÜP, roasted in Türkiye">
+  <div class="welcome-inner">
+    <div class="welcome-logo">
+      <img src="/assets/mark.svg" alt="" width="36" /><img
+        src="/assets/wordmark.svg"
+        alt="EKÜP"
+        width="136"
+      />
+    </div>
+    <div class="atlas">
+      <canvas
+        width="520"
+        height="520"
+        id="welcome-map"
+        aria-label="Journey to Türkiye"></canvas>
+    </div>
+    <div class="route"><span>Roasted in</span> <em>Türkiye</em></div>
+    <button type="button" class="under" autofocus>Skip intro ↗</button>
+  </div>
+</dialog>
+<script>
+  import { visitorOrigin } from "../scripts/visitor-origin.js";
+  import { playGeographicIntro } from "../scripts/globe/earth.js";
+  const el = document.querySelector<HTMLDialogElement>("#welcome");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  if (
+    el &&
+    !location.hash &&
+    !reduce.matches &&
+    scrollY < 4 &&
+    performance.getEntriesByType("navigation")[0]?.["type"] !== "back_forward"
+  ) {
+    const map = el.querySelector("canvas");
+    let controller,
+      done = false;
+    const lifecycle = new AbortController();
+    const stop = (manual = false) => {
+      if (done) return;
+      done = true;
+      clearTimeout(deadline);
+      lifecycle.abort();
+      controller?.dispose();
+      if (!manual) el.classList.add("fading");
+      const close = () => {
+        if (el.open) el.close();
+        el.hidden = true;
+      };
+      if (manual) close();
+      else setTimeout(close, 480);
+    };
+    const deadline = setTimeout(() => stop(true), 5400);
+    el.showModal();
+    el.querySelector("button").onclick = () => stop(true);
+    el.oncancel = () => stop(true);
+    el.onclose = () => stop(true);
+    window.addEventListener("pagehide", () => stop(true), {
+      once: true,
+      signal: lifecycle.signal,
+    });
+    window.addEventListener("hashchange", () => stop(true), {
+      once: true,
+      signal: lifecycle.signal,
+    });
+    window.addEventListener(
+      "wheel",
+      (e) => {
+        if (Math.abs(e.deltaY) > 8) {
+          e.preventDefault();
+          stop(true);
+        }
+      },
+      { signal: lifecycle.signal, passive: false },
+    );
+    el.onpointerup = (e) => {
+      if (e.pointerType === "touch" && !(e.target as Element).closest("button"))
+        stop(true);
+    };
+    reduce.addEventListener("change", () => stop(true), {
+      signal: lifecycle.signal,
+    });
+    visitorOrigin()
+      .then((origin) => {
+        if (done) return;
+        const text = el.querySelector(".route span");
+        if (
+          origin.country &&
+          /^[A-Z]{2}$/.test(origin.country) &&
+          origin.country !== "TR"
+        ) {
+          try {
+            text.textContent =
+              new Intl.DisplayNames(["en"], { type: "region" }).of(
+                origin.country,
+              ) + "  → ";
+          } catch {}
+        }
+        controller = playGeographicIntro(map, () => stop(), origin);
+      })
+      .catch(() => stop(true));
+  }
+</script>
+<style is:global>
+  #welcome[open] {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    inset: 0;
+    border: 0;
+    border-radius: 0;
+    overflow: hidden;
+    background: radial-gradient(
+      ellipse at 41% 32%,
+      #fff8e9,
+      #f4e4d0 62%,
+      #dcb697
+    );
+    color: #55221a;
+    animation: none;
+    transition: opacity 0.46s ease;
+  }
+  #welcome::backdrop {
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  #welcome.fading {
+    opacity: 0;
+  }
+  .welcome-inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: min(7vh, 74px);
+  }
+  .welcome-logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    scale: clamp(0.7, 1, 1);
+  }
+  .welcome-inner .under {
+    position: absolute;
+    bottom: 5%;
+    right: var(--edge);
+    font-size: 13px;
+  }
+  .welcome-inner button:focus:not(:focus-visible) {
+    outline: none;
+  }
+  .atlas {
+    position: relative;
+    width: min(46vh, 63vw, 500px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 0 45px 58px -30px #6e27196b;
+    background: radial-gradient(at 35% 28%, #f4d1a8, #b1784e);
+  }
+  .atlas:before,
+  .atlas:after {
+    content: "";
+    position: absolute;
+    inset: -5%;
+    border-radius: 50%;
+    border: 1px solid #874f3133;
+    pointer-events: none;
+  }
+  .atlas:after {
+    inset: -8%;
+    border: 1px dashed #874f312e;
+  }
+  #welcome-map {
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.25s;
+    border-radius: 50%;
+  }
+  #welcome-map.ready {
+    opacity: 1;
+    animation: arrival 2.95s ease-in-out forwards;
+  }
+  .route {
+    font: 500 clamp(25px, 3.8vh, 44px) / 1 var(--serif);
+    letter-spacing: -0.04em;
+  }
+  .route em {
+    color: #873821;
+  }
+  @keyframes arrival {
+    from {
+      transform: scale(0.96);
+    }
+    to {
+      transform: scale(1.045);
+    }
+  }
+  @media (max-height: 450px) {
+    .welcome-logo {
+      scale: 0.7;
+    }
+    .welcome-inner {
+      gap: 6vh;
+    }
+  }
+</style>
