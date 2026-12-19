@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "duration": 39.5,
+  "fps": 24,
+  "frameCount": 948,
+  "audio": false,
+  "keyframeIntervalFrames": 12,
+  "keyframeIntervalSeconds": 0.5,
+  "desktop": {
+    "src": "/assets/film/ekup-flow-story.mp4",
+    "width": 1280,
+    "height": 720,
+    "bytes": 10186937,
+    "sha256": "6895a2e07e90b5b73b17246c8f06a4e9d7fc93c08546889c87632de8b196dfd0",
+    "mimeType": "video/mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "faststart": true
+  },
+  "mobile": {
+    "src": "/assets/film/ekup-flow-story-mobile.mp4",
+    "width": 960,
+    "height": 540,
+    "bytes": 4949801,
+    "sha256": "ac9bc37e4552a6d9b90bd03016b334abe6b260ec8d9e2225597b56c783bf72ca",
+    "mimeType": "video/mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "faststart": true
+  },
+  "poster": "/assets/film/poster.webp",
+  "finalFrame": "/assets/film/final.webp",
+  "finalFrameTime": 39.458333333333336,
+  "chapters": [
+    {
+      "id": "cherry",
+      "title": "The cherry",
+      "start": 0.0,
+      "end": 10.0,
+      "duration": 10.0,
+      "startFrame": 0,
+      "endFrameExclusive": 240
+    },
+    {
+      "id": "seed-roaster",
+      "title": "From seed to roaster",
+      "start": 10.0,
+      "end": 19.875,
+      "duration": 9.875,
+      "startFrame": 240,
+      "endFrameExclusive": 477
+    },
+    {
+      "id": "preparation",
+      "title": "Three preparation paths",
+      "start": 19.875,
+      "end": 29.625,
+      "duration": 9.75,
+      "startFrame": 477,
+      "endFrameExclusive": 711
+    },
+    {
+      "id": "packaging",
+      "title": "Filling and final packs",
+      "start": 29.625,
+      "end": 39.5,
+      "duration": 9.875,
+      "startFrame": 711,
+      "endFrameExclusive": 948
+    }
+  ],
+  "chapterBoundaryPolicy": "Disjoint overlay ranges; transitions switch at the midpoint of the dissolve. Times are seconds on the encoded movie timeline.",
+  "transitions": [
+    {
+      "type": "cut",
+      "at": 10.0
+    },
+    {
+      "type": "dissolve",
+      "start": 19.75,
+      "end": 20.0,
+      "duration": 0.25
+    },
+    {
+      "type": "dissolve",
+      "start": 29.5,
+      "end": 29.75,
+      "duration": 0.25
+    }
+  ],
+  "sourceClips": [
+    {
+      "index": 1,
+      "filename": "Coffee_cherry_opening_animation_20261021102657.mp4",
+      "sha256": "efbc3e1f9fe5d336560d02e3849f40ec1ba919c3b13f2892607290be1a7eccdb",
+      "videoDuration": 10.0,
+      "videoFrameCount": 240,
+      "sourceIn": 0.0,
+      "sourceOut": 10.0,
+      "nominalTimelineStart": 0,
+      "nominalTimelineEnd": 10
+    },
+    {
+      "index": 2,
+      "filename": "Coffee_seed_roasting_animation_20261021102704.mp4",
+      "sha256": "ebc44c9daf56fdd01d4067f1ec670962f5fe99374d717a995fe1c82eaec1d552",
+      "videoDuration": 10.0,
+      "videoFrameCount": 240,
+      "sourceIn": 0.0,
+      "sourceOut": 10.0,
+      "nominalTimelineStart": 10,
+      "nominalTimelineEnd": 20
+    },
+    {
+      "index": 3,
+      "filename": "Coffee_roaster_filling_grinders_20261021102722.mp4",
+      "sha256": "415e195661eae131fca19a3ae7cfdafbeefee896bfa3cdce7b855bf97a2a58c4",
+      "videoDuration": 10.0,
+      "videoFrameCount": 240,
+      "sourceIn": 0.0,
+      "sourceOut": 10.0,
+      "nominalTimelineStart": 19.75,
+      "nominalTimelineEnd": 29.75
+    },
+    {
+      "index": 4,
+      "filename": "Coffee_grinders_filling_bags_20261021102734.mp4",
+      "sha256": "d16b28d1f528d1c48df6ddcf4d8ca40bd62a3e9a3fa5b9934a066bc5b55932b9",
+      "videoDuration": 10.0,
+      "videoFrameCount": 240,
+      "sourceIn": 0.0,
+      "sourceOut": 10.0,
+      "nominalTimelineStart": 29.5,
+      "nominalTimelineEnd": 39.5
+    }
+  ],
+  "processingNotes": [
+    "All four supplied clips remain in their original chronological order; no creative content trims.",
+    "A clean cut joins the visually matched cherry views; brief 0.25-second dissolves soften the two changed camera scales.",
+    "A one-frame final-image extension normalizes the filter boundary rounding to exactly 948 encoded frames.",
+    "Both renditions preserve the complete 16:9 composition; the mobile rendition is lower resolution, not a portrait crop.",
+    "Audio removed. Source color metadata preserved.",
+    "Chapter labels describe the supplied visuals; they do not establish product or manufacturing claims."
+  ]
+}

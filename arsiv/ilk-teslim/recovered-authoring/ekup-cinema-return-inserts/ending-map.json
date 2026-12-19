@@ -1,0 +1,100 @@
+{
+  "seconds": 9,
+  "fps": 24,
+  "frames": 216,
+  "resolution": "1920x1080",
+  "segments": [
+    {
+      "framesInclusive": [
+        0,
+        79
+      ],
+      "source": "New premium Seedance generation",
+      "sourceFramesInclusive": [
+        0,
+        79
+      ],
+      "treatment": "Native front-facing roaster, stirring and discharge, original camera and time."
+    },
+    {
+      "framesInclusive": [
+        80,
+        173
+      ],
+      "source": "Original photographic 1080p Seedance continuation",
+      "timing": [
+        [
+          80,
+          126
+        ],
+        [
+          91,
+          162
+        ],
+        [
+          104,
+          219
+        ],
+        [
+          117,
+          279
+        ],
+        [
+          130,
+          328
+        ],
+        [
+          145,
+          387
+        ],
+        [
+          154,
+          424
+        ],
+        [
+          161,
+          447
+        ],
+        [
+          168,
+          478
+        ],
+        [
+          173,
+          505
+        ]
+      ],
+      "treatment": "Cut on the falling batch to hopper closeup before following the three machines. Matched roasted coloration in the espresso and filter lanes. Right lane visibly produces and pours fine grounds. Foil visibly pinches after filling. Fresh physical hopper recipient old source had only middle lane actively receiving the batch."
+    },
+    {
+      "framesInclusive": [
+        174,
+        215
+      ],
+      "source": "New premium Seedance generation",
+      "timing": [
+        [
+          174,
+          160
+        ],
+        [
+          184,
+          170
+        ],
+        [
+          197,
+          190
+        ],
+        [
+          212,
+          213
+        ],
+        [
+          215,
+          216
+        ]
+      ],
+      "treatment": "Rigid matched cut from the closed pouches followed by optical pullback into the new wide stone composition."
+    }
+  ]
+}

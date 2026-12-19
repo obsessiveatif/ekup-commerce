@@ -1,0 +1,46 @@
+EKÜP V4 BRANCH CLEAN PLATE
+Generated 2026-10-19 with the built-in image_gen tool using the imagegen skill.
+No application code changed. The original branch.png was not modified.
+
+OUTPUT
+public/assets/cinema/branch-bare.png
+1536 x 1024 RGBA PNG; genuine alpha preserved without post-processing.
+SHA-256: 8b05cb188d8e627800439260ab19916e434d5936702448fbebcc766526f9d9bf
+Original generated output:
+~/.codex/generated_images/01a15143-9b94-7f92-aac2-d60edef7f814/exec-07f43348-b4be-43a9-b766-475b49b5356e.png
+
+INPUT / EDIT TARGET
+public/assets/cinema/branch.png
+SHA-256: c58450a4acf8cf9f75ea2138bc24e9007872fc1f134b826481fa02dd57797037
+The source was inspected before the built-in edit. It already contains alpha;
+the displayed RGB preview includes background color in transparent pixels.
+
+PURPOSE AND VERIFICATION
+Remove all coffee fruits while keeping the branch, leaves and flowers aligned
+for selective compositing under the detached-fruit regions. The generated
+result was visually inspected: red fruits are absent, bare wood/short stems
+replace them, and the main branch/leaf/flower layout remains closely aligned.
+The canvas dimensions are unchanged. Generation does not prove pixel-exact
+registration outside edited areas; keep the original everywhere except the
+small fruit-removal regions, as planned. Do not replace the entire source
+plate or describe this generated botanical illustration as an EKÜP farm photo.
+
+Alpha inspection: range 0–254; 893,654 of 1,572,864 pixels have alpha 0.
+Corners and the inspected background gaps are fully transparent. Maximum alpha
+254 is also present in the input; the output is not a flattened RGB backdrop.
+No matte, resizing, recoloring or alpha reconstruction was performed.
+
+EXACT BUILT-IN PROMPT
+Use case: precise-object-edit.
+Asset type: registered transparent clean plate for a cinematic coffee-branch animation.
+Input image: the supplied local branch.png is the EDIT TARGET, not a loose style reference.
+Primary request: remove EVERY coffee cherry/fruit from this exact branch photograph. Remove all red, burgundy, reddish-brown and partly green coffee fruits, including partially hidden fruits. Reconstruct only the small bare woody branch, natural short fruit stems and the pre-existing plant surfaces that were hidden behind those fruits. There must be zero remaining fruit, red berry spots, detached fruit, or new objects.
+Preserve unchanged: exact 1536 x 1024 canvas and framing; every existing visible branch segment, leaf, white flower, flower bud, leaf vein, edge, camera viewpoint, perspective, lighting, texture, scale and plant position. The silhouette of all existing leaves and flowers must stay registered to the input pixel positions. Do not rearrange or redesign the plant. Do not enlarge, crop, recenter or rotate it. Do not add leaves or flowers in the removed-fruit area.
+Background: genuine transparent alpha outside the branch/leaves/flowers/stems, including the newly empty spaces between them after fruit removal. Remove any diffuse photographic background/bokeh. No painted white, black, green or checkerboard background, no drop shadow.
+This will be used only beneath small removed-fruit regions over the original branch plate, so preserving alignment is more important than making a new composition. Photorealistic botanical texture. No text or watermark.
+
+BUILT-IN ARGUMENTS
+transparent_background: true
+referenced_image_paths:
+- ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/cinema/branch.png
+

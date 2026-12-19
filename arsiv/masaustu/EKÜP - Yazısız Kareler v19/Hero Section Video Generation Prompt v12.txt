@@ -1,0 +1,53 @@
+EKÜP | HERO SECTION VIDEO GENERATION PROMPT
+Visuals v19 · Scenario v12 · Website copy v8 is applied separately
+
+KULLANIM
+Altı ayrı yazısız PNG’yi aşağıdaki sırayla referans olarak yükle. Altı referansı ve 18 saniyeyi destekleyen bir araçta yalnızca A bölümündeki İngilizce metni yapıştır. Araç başlangıç ve bitiş karesiyle çalışıyorsa B bölümünü kullan. Dikey pano bir yerleşim referansıdır; üretim girdileri ayrı PNG’lerdir.
+
+01 - Dal.png            0.0 s   | opening
+02 - Iki cekirdek.png   1.8 s   | two seeds
+03 - Kavurucu.png       5.8 s   | roaster
+04 - Ogutucu.png        9.5 s   | grinder
+05 - Dolum.png         13.0 s   | three streams, mid-fill
+06 - Fincan.png        18.0 s   | final composition
+
+A · MASTER PROMPT — COPY THE ENGLISH TEXT BELOW
+
+Create a silent 18-second (up to 20 if you feel it is better in your flexibility), 16:9 cinematic website hero for EKÜP using references 01–06 as six exact compositions in order. Match their framing, burgundy walls, copper highlights, negative space and authentic package artwork. The only lettering is the original print on the bags. Keep the camera movement continuous and the pacing brisk.
+
+0–1.8s, 01→02. One ripe coffee cherry detaches from the branch on the right and moves to center. The branch springs back; its shadow follows across the copper-engraved paper. The skin splits unevenly, left half first. Briefly ease the motion as two pale seeds come into focus. The entire original background falls softly out of focus in its original colors.
+
+1.8–5.8s, 02→03. Follow the seeds down-left while pulling back. A passing burgundy surface conceals the time cut to dry green beans. Reveal the entire copper roaster on the left. Before contact, both beans match the size of the beans in its upper hopper. They bounce and settle. Below, a separate, already-roasted batch turns in the cooling tray. Its gate opens.
+
+5.8–9.5s, 03→04. The instant dark beans clear the tray lip, descend with them and shift slightly right. Follow several from upper left into the centered grinder’s open glass hopper. They pass behind its front rim, strike the pile and settle.
+
+9.5–13s, 04→05. Follow the grinder down. Three open bags slide a short distance into place on stone. The left feeder arcs fine Turkish coffee powder into MİRAS. The grinder drops medium grounds vertically into the center Filter bag. The right feeder arcs whole roasted beans into Espresso. At 13s all three streams pass inside the rims; the side bags still show dark inner lining.
+
+13–18s, 05→06. Continue directly through mid-fill. The feeds stop; the last particles land, then all three bags seal. The support turns beneath the upright packs. A near bag sweeps past the lens, revealing their glass carriers as the camera spirals down to the stone table. Match 06 exactly: fixed copper cup, handle right; MİRAS front-left, Filter raised behind, Espresso right. Preserve the gaps around the cup. End on that composition with the cards still moving slowly for the website handoff.
+
+END MASTER PROMPT
+
+B · START/END-FRAME ALTERNATIVE
+
+Her klip için aşağıdaki ortak satırı ve yalnızca ilgili geçiş paragrafını kullan. İki komşu klipte aynı PNG’yi birinin bitişi, diğerinin başlangıcı olarak ver. Belirtilen süreler nihai montaj hedefidir.
+
+Common line:
+Silent 16:9 cinematic coffee hero. Match the supplied first and last images, copper and burgundy lighting, object scale and empty wall space. Preserve original packaging print. Add no captions or interface. Carry motion through the last frame.
+
+01 → 02 | 1.8 s
+One ripe cherry detaches from the right-hand branch and drifts to center. The branch recoils; its shadow moves with it. The cherry splits along an irregular seam, left side first, revealing two pale seeds. Focus shifts to the seeds while the entire original scene softens behind them.
+
+02 → 03 | 4.0 s
+Both seeds accelerate down-left. The camera descends and pulls back. A burgundy foreground wipe bridges to dry green beans. The entire roaster comes into view on the left. The two beans match their neighbors’ size before landing in the upper hopper. A previously roasted batch is already turning below; its gate opens and the first dark beans leave.
+
+03 → 04 | 3.7 s
+Pick up the dark beans already leaving the lower tray lip. Move the camera down and slightly right at once. Track several whole beans diagonally from upper left into the open central grinder. Its body stays still. The beans disappear behind the front glass rim, bounce against the pile and displace their neighbors.
+
+04 → 05 | 3.5 s
+Follow the grinder body down to its metal outlet. Align three open bags on stone, their shadows sliding with their bases. From the left, fine powder curves into MİRAS. From the grinder, medium grounds fall straight into Filter. From the right, whole beans arc into Espresso. End mid-stream with each material crossing its own bag’s rim and room inside both side bags.
+
+05 → 06 | 5.0 s
+Begin with all three streams already flowing. Stop their feeds, let the last grounds and beans land, then press all three bags shut. Rotate the supporting surface with the bags upright. Pass behind the nearest pack and descend in a short spiral to the glass carriers around the stationary copper cup. Match the final image’s product order, right-facing handle, card spacing and upper-right light. The cards are still rotating gently on the last frame.
+
+MONTAJ / WEB
+18 saniye aktif hareket, 30 fps. Okuma duraklarını site yönetir; videoya bekleme süresi ekleme. Geçişleri 0,0 / 1,8 / 5,8 / 9,5 / 13,0 / 18,0 saniyelere oturt. Birleşimlerde yinelenen sınır karesini tek kare olarak kullan. Dördüncü kaydırma 9,5–18,0 aralığını oynatır. 13,0’te dolum devam eder. Son görünen poz 539. karedir (sıfırdan sayılır); site cam kartların açısını ve hızını oradan devralır.

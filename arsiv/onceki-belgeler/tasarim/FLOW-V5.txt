@@ -1,0 +1,77 @@
+EKÜP USA — FLOW V5 HANDOFF
+Updated October 21, 2026
+
+CURRENT IMPLEMENTATION
+
+V5 uses the user's four generated video clips as a 39.5-second, silent, scroll-controlled film. Astro provides the page and editable HTML copy; GSAP ScrollTrigger maps scrolling to video.currentTime. Only one seek runs at a time, followed by the latest requested position. The video remains paused: it does not continue playing after scrolling stops.
+
+The entrance ends with three coffee families and Explore/Add to bag controls. Completing or skipping the film moves its final composition into the normal homepage and removes the long story scroll area. Scrolling upward then returns to that static finale. Our Story (/story/) explicitly replays the film; refreshing Home restarts the entrance. Reduced-motion visitors enter the completed homepage by default; an explicit Story visit provides chapter controls. The geographic globe remains a separate, brief Three.js introduction.
+
+This supersedes the v3 Canvas-layer story described in older notes and README sections. Old photo-compositor/photo-story modules and offline compositor exports are historical material, not the current film runtime. The current /story/ route replays this film; it does not add the old parcel-and-cup extension.
+
+EDITING COPY AND TIMING
+
+  src/components/VideoStory.astro    video, semantic overlays and product actions
+  src/scripts/film-copy.js           educational headings, short copy and facts
+  src/scripts/video-story.js         seeking, chapter selection and finale state
+  src/scripts/main.js                scroll, navigation, completion and replay
+  src/styles/video-story.css         responsive film composition
+
+COPY_TIMES in video-story.js is [0, 5.5, 11.7, 14.5, 25.8, 35.3], in seconds. It selects the first six entries of STORY_COPY in film-copy.js. Keep these times ascending and aligned to the edited footage. FILM_DURATION is 39.5; FILM_END_PROGRESS is 0.94, leaving the final scroll interval for the shopping controls. Copy remains HTML rather than burned into the movie.
+
+FILM ASSETS AND SOURCES
+
+  public/assets/film/ekup-flow-story.mp4         1280×720 desktop
+  public/assets/film/ekup-flow-story-mobile.mp4  960×540 mobile/data-saving
+  public/assets/film/poster.webp                initial still
+  public/assets/film/final.webp                 completed homepage still
+  public/assets/film/chapters.json              durations, hashes and source provenance
+
+Both movies are H.264, 24 fps, 948 frames, 39.5 seconds, with no audio. The mobile rendition preserves the full 16:9 composition. It is selected below 760px or when the browser exposes a data-saving preference.
+
+The four supplied clips remain in chronological order:
+  Coffee_cherry_opening_animation_20261021102657.mp4
+  Coffee_seed_roasting_animation_20261021102704.mp4
+  Coffee_roaster_filling_grinders_20261021102722.mp4
+  Coffee_grinders_filling_bags_20261021102734.mp4
+
+Their edited phase boundaries are 0, 10, 19.875, 29.625 and 39.5 seconds. See chapters.json for the brief dissolves and exact source hashes. These user-generated clips are concept visualizations, not documentation of EKÜP farms, factories or verified processing. Product formats in the catalog remain authoritative: Espresso is whole bean; Filter offers whole-bean and ground SKUs; MİRAS is finely ground, 100% Arabica. Roasting/packing in Turkey does not imply Turkish-grown beans or superiority over U.S. coffee.
+
+SHOPPING AND NEW SECTIONS
+
+/products/ is a separate four-SKU catalog with filters, details and the shared demo bag. The rounded “Bring barista quality home.” CTA links there. The centered FAQ uses relevant coffee/store questions and a single-open, fully collapsible native accordion.
+
+StoreCTA.astro and StoreFAQ.astro share styles/store-sections.css and scripts/store-sections.js. The CTA was revised on October 21 to match the supplied Hero Dithering Card: dark #171717 card, Cormorant Garamond serif headline, pale pill button and orange #EC4E02 warp/4x4 texture. initStoreSections() lazy-loads src/scripts/cta-dithering.js, which mounts the actual Paper Dithering shader through the framework-independent @paper-design/shaders package (0.0.82). It uses the same uniforms as the supplied React component: transparent background, warp shape, 4x4 dithering, size 2, scale 0.6, min pixel ratio 1. Speed is 0.2 normally, 0.6 on hover, and 0 offscreen, in hidden documents or under reduced motion. The canvas is capped at 1920×1080 total pixels. No React runtime is required. The library license and notice are preserved in public/licenses/paper-design-shaders/.
+
+Reference: https://shaders.paper.design/dithering and the upstream React wrapper at https://github.com/paper-design/shaders/blob/main/packages/shaders-react/src/shaders/dithering.tsx. Desktop 1440×1000 and mobile 390×844 rendering, shader mount, hover/idle/offscreen speed, overflow, keyboard navigation to products, and an empty browser error log were verified. Proof: ../EKUP-CTA-reference-desktop.png and ../EKUP-CTA-reference-mobile.png. The FAQ question text stays level; only its chevron rotates.
+
+Checkout is browser-local demonstration behavior, not a live Shopify integration. Sample USD prices, inventory representations and activity notices are demo content. No card details, real payment or order submission occurs. The bag persists in localStorage; checkout form entries are not sent or saved. Future Shopify checkout still requires the business-owned store and approved operational settings.
+
+RUN AND BUILD LOCALLY
+
+From the ekup-demo directory, use Node 22.19+ in the 22.x line or Node 24.x:
+  npm ci
+  npm run dev
+
+For a production build and local preview:
+  npm run build
+  npm run preview
+
+Open http://127.0.0.1:4321. Stop dev before preview because both use that port. Build output is dist/. These commands do not publish the site.
+
+VERIFICATION SCOPE
+
+Root-reported checks already completed: production build; scroll-to-film seeking; paused media after scrolling stops; cart interactions and simulated checkout; desktop and mobile-width browser inspection. Component compilation, CSS parsing and script syntax checks also passed. Mock-DOM checks covered the CTA's visibility/reduced-motion pause logic and FAQ single-open/keyboard/cleanup behavior.
+
+Final browser QA completed in the local in-app browser at desktop and 390×844 mobile sizes. Verified: complete film reaches a stable shopping finale; normal upward scrolling does not replay it; Home refresh returns to paused frame 0; Our Story replays; mobile menu opens the separate catalog; Filter whole-bean/ground selection updates product details; only one FAQ stays open and its question text no longer rotates. No horizontal overflow or captured console errors/warnings in the inspected pages. The demo bag quantity and simulated checkout were exercised without any external order.
+
+Proof images are in ../EKUP-FLOW-hero-desktop.png and ../EKUP-FLOW-final-desktop.png. This is not physical-device testing, exhaustive cross-browser coverage, screen-reader testing, slow-network validation, live payment testing or a general mobile performance benchmark. Reduced-motion and BFCache behavior received source/mock checks, not a complete live-browser regression suite.
+
+
+VISUAL DIRECTION UPDATE — OCTOBER 21, 2026
+
+User requested a return to a modern premium feeling rather than entirely Swiss typography. The active shared stylesheet is now src/styles/premium.css; swiss.css is retained as historical source and is no longer imported. Cormorant Garamond 500 display headings and selected 400 italic accents are paired with Manrope body copy, prices, metadata, navigation and controls. Palette: cream #f3eee4, paper #faf6ee, espresso #30251f, wine #87343c and warm brown #714b38.
+
+Applied across the film overlays/finale, home collection, catalog, product detail dialogs, cart/checkout/info typography, Brew Guide, FAQ, mobile menu and footer. The approved dark Paper Dithering CTA remains unchanged. Product imagery has restrained 8px corners; primary commerce buttons have 3px corners. No movie, copy, checkout logic or route changes were made.
+
+Validation: production build passes; browser inspected at 1440×900 and 390×844. Checked initial film and Three Expressions text, final controls, collection cards, Brew Guide, desktop product details and empty bag, desktop/mobile catalog, and expanded mobile FAQ. No inspected horizontal overflow or captured browser errors/warnings. Existing commerce behavior remains demo-only. Screenshot: ../../EKUP-premium-type-hero.png (relative to this document).

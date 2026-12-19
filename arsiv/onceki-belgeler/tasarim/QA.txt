@@ -1,0 +1,281 @@
+CONTINUOUS PHOTOGRAPHIC V4 — October 19, 2026
+
+Research checkpoint completed before implementation: MOTION-V4-RESEARCH.txt
+and QUALITY-V4-RESEARCH.txt. Precise primary-source/viewing limits recorded.
+
+Implemented one shared seekable photographic scene: branch anchored cherry
+separation, registered closed/open skin parts and individually extracted seed;
+bare branch patches behind the removed fruit; blurred retained background;
+front-facing roaster, two whole-bean dispensers, one Turkish grinder; finite
+arrival paths, settled piles, front-rim occlusion, bottom gates and correctly
+registered open pouch mouths; same pouch neck compresses after final arrival.
+Warm background, larger opening headline, automatic quality copy, no intro
+labels/markers/square zoom, and Premium. And accessible. normal-home heading.
+
+Verification:
+- Astro production build passed for 3 routes. Lazy Three.js globe chunk warning
+  remains; no dependency added. No public deployment or live commerce change.
+- Independent Canvas audit at 1280x640 and 319x786: 19 sampled progress values
+  are byte-identical forward/reverse; four fresh-canvas seek checks pass.
+  Actual-alpha connectivity of landed sprites to photographic piles: zero
+  disconnected clusters in roaster and all receiving units after correcting
+  the receiving mound surface. This is authored settling, not live physics.
+- Gate fully open at .455; first roast outlet departure .458. Last receiving
+  arrival .55545; packing starts .595. Last packing arrival .6625104; sealing
+  starts .677 and completes .706. Final settled counts: 30 / 54 / 168.
+- Browser inspected at desktop1280x720 and mobile503x850. Opening, cherry
+  detail, three receiving paths, sealed product finale have no unintended text
+  overlap in inspected resting states. Mobile clears copy for the brief packing
+  transfer. Key geometry also tested mathematically at319px wide.
+- Fixed product/hit-box width/height API mismatch found in browser QA. Explore
+  buttons now sit below each package. Espresso Explore opens the correct500g
+  whole-bean modal. Closing it leaves the normal homepage, without replay.
+- Keyboard chapter navigation and Our Story replay work. Refresh starts the
+  hero; intro scrolling is locked while its short globe transition is visible.
+- Machine interaction runs for a short burst; rendering is invalidation-based,
+  pauses while inactive/hidden and uses capped DPR. Browser draw-submission
+  readings around0.15–0.43ms are not FPS or guarantees for all hardware.
+- Captured browser error logs were empty after desktop flow; final logs below
+  if additional findings are present. No real orders placed.
+- BrewGuide.astro, brew-guide.css and brew-guides.js byte-match the pre-v4
+  backup. User explicitly requested this area remain untouched.
+- V4 MP4:1280x720,24fps,912frames,38seconds,noaudio; allframes decoded,
+  fast-start verified. It contains Canvas film only, not HTML copy or buttons.
+
+Limits: generated photo parts illustrate the process; not EKUP factory/farm
+footage or a true free-camera 3D scene. Exact supplier/farm/QC details remain
+unverified. Whole-filter is the illustrated filter path; ground filter is still
+available separately in the four-SKU catalogue. Camera follows the transfer;
+both endpoints are not kept in view throughout every interval.
+
+Earlier QA below documents prior versions, not the current v4 implementation.
+
+BREW GUIDE / HEADER / FOOTER REVISION — OCTOBER 19, 2026
+
+Production build passed at 00:03:38 local. No dependencies added. The existing
+lazy Three.js chunk-size warning remains; no main-story rendering change here.
+Browser checks at 1280x720 and 319x850 CSS viewport:
+- Supplied emblem plus wordmark visible at top left.
+- Brew Guide uses full-width generated photographic wallpaper with legible
+  overlaid text; mobile layout stacks tips and keeps all three tabs available.
+- Clicking Filter updates the explanation, tips and product target.
+- ArrowRight from Filter selects/focuses Turkish and updates the panel label.
+- Turkish Explore opens the correct MİRAS product details; closing returns to guide.
+- Compact footer and preserved navigation/help controls visually inspected.
+- Final desktop and mobile browser error logs were empty.
+- Saved previews: ../ekup-brew-guide.png, ../ekup-brew-guide-mobile.png,
+  ../ekup-compact-footer.png.
+- The repeated oversized origin-note section and giant footer wordmark are gone.
+Source/provenance: BREW-WALLPAPER-ASSET.txt and QUALITY-STORY-EVIDENCE.txt appendix.
+The wallpaper is a built-in generated edit, not a documentary EKÜP photo.
+Physical devices, full accessibility audit and real checkout were not tested.
+
+EKÜP PHOTOGRAPHIC v3 — CURRENT VERIFICATION
+October 18, 2026, local preview at http://127.0.0.1:4321/
+
+BUILD
+Astro production build passed at 23:52:49 local. Three static routes built.
+The lazy Three.js globe chunk produces a >500kB bundle-size warning; the active
+photographic story uses Canvas 2D and does not import the old procedural world.
+Prettier processed the affected source files. No new dependency was added to the
+website for the offline movie exporter.
+
+BROWSER CHECKS ACTUALLY PERFORMED
+Desktop 1280x720 and narrow 319x850 CSS viewport, in-app browser:
+- Centered photographic branch, inherited opened cherry, falling seed groups,
+  closed real-looking roaster, three preparation paths and three product packs.
+- Desktop photograph click expands a quality fact with a leader line and zoom.
+  The old Inspect/Open/X-ray/Reset toolbar is absent.
+- Mobile cherry and its expanded fact inspected; mobile three-package finale
+  inspected after increasing package scale and lifting its position.
+- Keyboard chapter buttons become visible on focus, and Enter selects chapters.
+  Pointer interaction returns the stage to its uncluttered presentation.
+- Home exposes only the six hero chapters. Full Our Story exposes eight and
+  continues into the U.S.-stock parcel and final cup scene.
+- Native downward scrolling from the short-hero finale completes into Home.
+  Subsequent upward scrolling leaves the story hidden; refreshing Home restarts.
+  Selecting Our Story explicitly re-enters the story at its beginning.
+- Cinematic Filter Explore opens product details. Selecting Ground for drip
+  changes the package, format, description and Add-to-bag SKU in the same dialog.
+  The bag contained the ground variant at the sample $16 subtotal. Test item
+  was removed through the UI, leaving an empty bag. No payment was attempted.
+- Final desktop and mobile browser console error logs were empty.
+
+PERFORMANCE OBSERVATIONS, LIMITED SCOPE
+The Canvas frame counter stayed at 247 across two idle observations separated
+by other work: this confirms the renderer stops drawing when its view settles.
+Its diagnostic measures only JavaScript drawing-command time; it is NOT a GPU,
+frame-rate or end-to-end performance benchmark. DPR is capped, images decode
+asynchronously, and the main scene pauses while inactive/document-hidden.
+Offline export benchmark and encoding checks are separately in CINEMA-EXPORT.txt.
+No claim of universally smooth mobile performance follows from these checks.
+
+OUTPUTS
+../ekup-photographic-preview.png — centered opening desktop photograph.
+../ekup-photographic-roast.png — expanded roast-quality explanation on desktop.
+../ekup-photographic-mobile.png — mobile cherry detail.
+../ekup-photographic-mobile-finale.png — final mobile package layout.
+../EKUP-PHOTOGRAPHIC-HERO.mp4 — actual 30-second imagery-only film export.
+
+LIMITS
+Generated photographic concept PNGs are not actual EKÜP farm/factory photos.
+2.5D layered movement and modest tilt/zoom do not reconstruct unseen 3D sides.
+Coffee-quality facts are general research; SKU notes and Turkish roasting/packing
+are from supplied artwork. No comparative EKÜP mineral, farm, grade or price
+advantage was established. See QUALITY-STORY-EVIDENCE.txt for evidence scope.
+The complete checkout sequence was not rerun in v3; older checkout tests below
+remain historical. Physical phones, OS reduced-motion setting, network throttling,
+complete accessibility audit and production commerce were not exercised.
+
+HISTORICAL VERIFICATION FOLLOWS — prior versions, not new v3 results
+================================================================
+
+EKÜP USA DEMO — QUALITY CHECK RECORD
+Review date: October 18, 2026
+
+AUTOMATED CHECKS ACTUALLY RUN BY THE COMMERCE IMPLEMENTATION AGENT
+
+1. JavaScript syntax — PASS
+   node --check src/scripts/commerce.js
+   node --check src/scripts/products.js
+   node --check src/scripts/main.js
+   All three commands returned exit code 0. These are syntax checks, not browser
+   execution, framework compilation or behavioral tests.
+
+2. Catalog checks using Node's strict assertion library — PASS
+   Imported products.js and verified:
+   - Four products and four unique product IDs.
+   - Demo prices exactly USD 18, 16, 16 and 12 in catalog order.
+   - Every declared product image exists in public/assets.
+   - All required descriptive fields are strings.
+
+3. Persisted-cart normalization using Node's strict assertion library — PASS
+   Imported the actual exported validateCart() function from commerce.js.
+   Explicit cases covered:
+   - Non-array input (including null, undefined, primitives and objects).
+   - Unknown and prototype-like product IDs.
+   - Zero, negative, fractional, string, non-finite and over-limit quantities.
+   - Combining duplicate known IDs, capped at 20 bags per product.
+   - Removing untrusted persisted fields, including injected price/display name.
+
+   Also ran 2,000 deterministic randomized input cases (LCG seed 314159).
+   Assertions checked known IDs, unique resulting entries, integer quantities
+   from 1 through 20, correct capped sums, no mutation of the original input,
+   normalized field shape, and idempotence. All assertions passed.
+
+4. Astro source structure checked with Python HTMLParser — PASS
+   Parsed src/components/Experience.astro and verified:
+   - No duplicate static HTML IDs.
+   - Every commerce dialog/content/button/form mount point is present.
+   - Five native dialogs, each carrying an accessible label reference or label.
+   - Name, email, street address and ZIP inputs are required.
+   - Email uses type=email; ZIP has the intended 5-digit/ZIP+4 pattern.
+   - Demo submit button uses type=submit.
+   - Checkout result has role=status.
+   This is source inspection, not a claim that browser-native validation or
+   assistive technology was exercised.
+
+CODE REVIEW / SMALL CORRECTION
+
+The commerce dialog close handler now checks for any open native dialog before
+releasing the shared background scroll lock. This includes information/science
+dialogs managed by main.js, and prevents queued/interleaved close events from
+unlocking the background while another dialog is open.
+
+No browser, visual layout, keyboard focus, responsive-layout, real device,
+screen-reader, GSAP scrolling or checkout UI test was run by the commerce
+implementation agent. Separate browser checks performed by the root agent are
+recorded below.
+No real order or payment was placed. No form entry was sent to a server.
+
+ACTUAL BROWSER VERIFICATION BY THE ROOT AGENT — PASS
+
+- Desktop: native scrolling completes the story. Scrolling upward afterward
+  does not replay it; the normal homepage remains visible.
+- Our Story deliberately replays the story. Browser Back returns to the normal
+  homepage while preserving the cart.
+- Reloading Home restarts the story, including a reload at /#collection.
+- Product collection filters function.
+- Espresso product details open; adding espresso and increasing quantity to
+  two produces a USD 36.00 subtotal.
+- Submitting the empty checkout exposes four invalid required fields.
+- Synthetic checkout data (DemoVisitor, demo@example.com, 123DemoLane, 10001)
+  produces the local demo-success state and clears the cart.
+- A 390 x 650 CSS iframe preview was used to verify the story, mobile menu,
+  Shop navigation and modal layout/interaction. This is a constrained browser
+  preview, not a test on a physical phone.
+- An earlier browser console-error check returned an empty list ([]).
+
+REMAINING VERIFICATION — NOT CLAIMED AS EXECUTED
+
+- Physical mobile devices and their browser-specific behavior.
+- Reduced-motion runtime: explicit story entry, chapter controls and completion.
+- Screen-reader reading/focus order and a complete keyboard-only walkthrough.
+- Invalid nonempty email/ZIP values and the full native validation matrix.
+- Empty-cart checkout prevention, storage-denied mode, and cross-tab cart UI.
+- Escape, backdrop and explicit close controls work; focus returns appropriately.
+- Information/science dialogs keep background scrolling locked until closed.
+- Broader viewport coverage, orientation changes and extreme text enlargement.
+- Rendering or asset failure leaves navigation and shopping controls usable.
+
+HISTORICAL V1 BUILT-PREVIEW CHECK — October 18, 2026
+
+Final production build passed under Node 24.19.0: three static routes, main JS bundle 148.29 kB (58.89 kB gzip). The built output was served locally with astro preview and checked in the in-app browser. Empty-bag Explore correctly closes the drawer and goes to the collection. Turkish brew tab and ArrowLeft to Filter update panel/selection; Escape closes the market information dialog and restores focus to its opener. Test bag was emptied through the UI. Final preview console error log was empty. Final 390x650 CSS-viewport screenshot confirms mobile story copy spacing and layout after the last markup fix. Desktop and mobile preview screenshots are in the parent outputs folder.
+
+
+V2 — CONTINUOUS INTERACTIVE THREE.JS REVISION
+Checked October 18, 2026. These checks supersede v1 visual/motion status above.
+
+Build and source validation
+- Astro 7.3.8 production build: PASS, three static routes.
+- Node 24.19.0 used for build. npm audit after dependency update: zero vulnerabilities.
+- Three.js/GSAP bundle is 786.2 kB minified / 219.0 kB gzip. The build
+  reports a non-fatal >500 kB chunk warning. This is not a performance benchmark.
+- Coffee model positions/normals, globe geographic projection and vessel-fill
+  bounds were checked separately during implementation. Details/provenance are
+  in docs/CINEMATIC-SOURCES.txt.
+
+Actual in-app browser checks
+- Production preview at 127.0.0.1:4321, desktop viewport 1280x720.
+- Opening photograph, real cherry cutaway, processing equipment, rotating drum
+  roaster, packaging/home route and three brew models visibly render.
+- The same WebGL world and camera move through the chapters. Scroll and chapter
+  buttons control progress; continuous movement is not a sequence of photo panels.
+- Inspect control, pointer dragging, arrow-key rotation and plus-key zoom exercised.
+- Model-open control, X-ray toggle, reset and projected detail callout/close exercised.
+- Espresso, Filter and Turkish selections change visible brewing geometry and copy.
+- Turkish route uses finely ground preparation; the cup model includes a cezve.
+- Espresso streams reach the cup; filter stream reaches the carafe.
+- Brew Lab Turkish start shows an upright cezve on the heater and empty cup;
+  Brew a cup leads to a lifted/tilted cezve, filled cup and Brew again state.
+- Story X-ray mode does not leak into the separate Brew Lab: its model remains solid.
+- Native downward scroll from the final cup completes into the normal homepage.
+  Upward scrolling afterward stays on that homepage.
+- Our Story re-enters at the beginning. Refresh of Home and /story/ restarts at
+  the beginning; early manual scroll restoration prevents resuming mid-story.
+- Homepage Brew Guide navigation remains functional after completing/skipping.
+- Final cup title, description and method controls no longer overlap.
+- 319x850 CSS viewport: cherry, roaster and final brew scene inspected. The final
+  cup has readable copy, usable method controls and a fitted model/callout layout.
+  Also inspected the internal 390px/1280px responsive preview. These are browser
+  viewport checks, not physical phone tests.
+- Browser console error check after integrated story/Brew Lab flows: empty list.
+
+Screenshots in parent outputs directory
+- ekup-3d-preview.png: desktop 3D cherry and projected annotations.
+- ekup-3d-brewing-preview.png: desktop espresso brewing scene.
+- ekup-3d-mobile-preview.png: 319x850 final brew scene.
+
+Remaining limits / checks not claimed
+- Physical phones, GPU profiling, measured frame rate, full keyboard/screen-reader
+  audit, forced WebGL/context loss, reduced-motion OS setting and offline asset
+  failure were not exercised in the browser. Code includes reduced-motion chapter
+  navigation and a readable no-WebGL story fallback.
+- Geographic globe correctness was verified with coordinate/UV calculations;
+  browser opening was inspected, but no claim of frame-by-frame video capture.
+- Procedural illustrative equipment is not actual EKUP factory CAD or a fluid/
+  molecular physics simulation. Model and visual fidelity remain reviewable.
+- v1 commerce tests remain historical coverage for unchanged commerce logic.
+  No real payment, Shopify operation or order transmission was performed.
+
+Final v2 build after visual polish: PASS at 23:19 local time. X-ray uses translucent copper/olive unlit lines; toggling off restores solid materials. Final browser error log: [].

@@ -1,0 +1,92 @@
+{
+  "version": "Kilit 01",
+  "status": "Önerilen web kurgu planı",
+  "fps": 30,
+  "duration_seconds": 18,
+  "exclusive_end_frame": 540,
+  "poster": "Kareler/01 - Dal.png",
+  "markers": [
+    {
+      "scene": 1,
+      "frame": 0,
+      "asset": "Kareler/01 - Dal.png",
+      "action": "show_on_load"
+    },
+    {
+      "scene": 2,
+      "frame": 54,
+      "asset": "Kareler/02 - Iki cekirdek.png",
+      "action": "hold"
+    },
+    {
+      "scene": 3,
+      "frame": 174,
+      "asset": "Kareler/03 - Kavurucu.png",
+      "action": "hold"
+    },
+    {
+      "scene": 4,
+      "frame": 285,
+      "asset": "Kareler/04 - Ogutucu.png",
+      "action": "hold"
+    },
+    {
+      "scene": 5,
+      "frame": 390,
+      "asset": "Kareler/05 - Dolum.png",
+      "action": "pass_through"
+    },
+    {
+      "scene": 6,
+      "frame": 539,
+      "asset": "Kareler/06 - Fincan.png",
+      "action": "handoff_to_live_products"
+    }
+  ],
+  "gestures": [
+    {
+      "gesture": 1,
+      "from_frame": 0,
+      "to_frame": 54,
+      "scenes": [
+        1,
+        2
+      ]
+    },
+    {
+      "gesture": 2,
+      "from_frame": 54,
+      "to_frame": 174,
+      "scenes": [
+        2,
+        3
+      ]
+    },
+    {
+      "gesture": 3,
+      "from_frame": 174,
+      "to_frame": 285,
+      "scenes": [
+        3,
+        4
+      ]
+    },
+    {
+      "gesture": 4,
+      "from_frame": 285,
+      "to_frame": 539,
+      "scenes": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "final_products": {
+    "left": "turkish",
+    "back_center": "filter-ground",
+    "right": "espresso"
+  },
+  "replay": "page_reload",
+  "reduced_motion": "stills_and_direct_product_links"
+}

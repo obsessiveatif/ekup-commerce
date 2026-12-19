@@ -1,0 +1,35 @@
+EKÜP — TEK DOSYALIK WEB SİTESİ
+20 Ekim 2026
+
+AÇMAK İÇİN
+1. ZIP gönderildiyse önce dosyaları ZIP'ten çıkar.
+2. EKUP-Website-Offline.html dosyasını bilgisayarına kaydet.
+3. Dosyayı Chrome, Edge veya Safari gibi güncel bir masaüstü tarayıcıda aç.
+   Çift tıklama bir metin editörü açarsa sağ tık → Birlikte Aç → tarayıcı seç.
+
+Sunucu, localhost, Node.js veya kurulum gerektirmeyen tek HTML dışa aktarımıdır.
+Görseller, fontlar, GSAP animasyon kodu, küre haritası, ürün detayları ve demo
+sepeti aynı dosyanın içindedir. HTML dosyasını tek başına da gönderebilirsin.
+E-posta veya mesajlaşma uygulamasının dosya önizlemesi yerine, indirilen dosyayı
+tarayıcıda açmak gerekir.
+
+Bu, mevcut fotoğraf tabanlı v4 sitenin anlık kopyasıdır. Yeni Swiss tasarım
+ve Google Flow videosu henüz uygulanmadı. Mevcut görünüm korunmuştur.
+Ödeme ve sipariş işlemleri demodur; gerçek ödeme veya sipariş gönderilmez.
+
+KONTROL NOTU
+Proje derlemesi, üç gömülü JavaScript bloğunun sözdizimi, 29 gömülü dosyanın
+orijinalleriyle birebir eşleşmesi, görsel dosyalarının okunabilirliği ve
+dosya adını koruyan sayfa içi bağlantı dönüşümleri kontrol edildi.
+Tarayıcı aracının file:// protokolünü engellemesi nedeniyle gerçek çift
+tıklama açılışı bu ortamda doğrulanamadı.
+
+ENGLISH
+Extract the ZIP, then open EKUP-Website-Offline.html in a current desktop
+browser. No local server or installation is needed by this export.
+Images, fonts, animation and the demo store are embedded in the HTML.
+Download the file rather than using an email/messaging attachment preview.
+Checkout is a demonstration: no payment or real order is processed.
+This preserves the current v4 design; it is not the upcoming Swiss redesign.
+Static/package checks passed; direct file-opening browser QA was unavailable
+because the browser tool disallows file:// URLs.

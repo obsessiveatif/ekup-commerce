@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>EKÜP · Kirazdan fincana · Kurgu v8</title>
+<style>
+:root {
+  --bg:#211715; --surface:#2b1d1a; --deep:#190f0e; --line:#68463c;
+  --text:#f9f0df; --soft:#dbc8b5; --copper:#efb08c; --bright:#ffd5a1;
+  font-family:"DM Sans","Avenir Next",Arial,sans-serif; background:var(--bg); color:var(--text);
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--bright);outline-offset:4px}
+main{width:min(1536px,100%);margin:auto;padding:0 clamp(16px,4.3vw,68px) 48px}
+.masthead{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:66px;border-bottom:1px solid var(--line)}
+.wordmark{font:700 26px/1 "Avenir Next",Arial,sans-serif;letter-spacing:.045em}
+.edition,.meta,time{font-variant-numeric:tabular-nums}
+.edition{color:var(--soft);font-size:14px}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:24px 0}
+h1{margin:0;font:normal clamp(38px,5.5vw,76px)/.99 "Baskervville",Baskerville,Georgia,serif;letter-spacing:-.035em}
+.modes{display:inline-flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:6px}
+.modes a{display:flex;align-items:center;min-height:36px;padding:5px 14px;border-radius:3px;font-weight:600;font-size:14px;text-decoration:none;color:var(--soft)}
+.modes a[aria-current="page"]{background:#eddac3;color:#352019}
+.modes a:hover:not([aria-current="page"]){background:#422a24;color:var(--text)}
+video{display:block;width:100%;height:auto;max-height:66vh;aspect-ratio:16/9;background:var(--deep);object-fit:contain}
+.video-stage{display:grid;place-items:center;background:var(--deep);border:1px solid var(--line)}
+.film-foot,.pair-tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.film-foot{padding:12px 2px;font-size:15px}
+.meta{color:var(--soft);font-size:14px}
+.subtle-link{color:var(--copper);text-underline-offset:4px;text-decoration-thickness:1px}
+.subtle-link:hover{color:#fff0db}
+.pair-tools{padding:12px 0 15px;border-top:1px solid var(--line)}
+.pair-tools label{color:var(--soft);font-size:14px;font-weight:600}
+.select-wrap,.steps{display:flex;align-items:center;gap:9px}
+select,button{font:inherit;font-size:14px;color:inherit}
+select,.steps button{border:1px solid var(--line);border-radius:4px;background:var(--surface);min-height:40px}
+select{padding:0 12px;max-width:100%;cursor:pointer}
+option{background:var(--surface);color:var(--text)}
+.steps button{min-width:44px;padding:5px 12px;cursor:pointer}
+.steps button:disabled{opacity:.41;cursor:default}
+.steps button:not(:disabled):hover,select:hover{border-color:var(--copper)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.5vw,24px)}
+figure{min-width:0;margin:0}
+figure a{display:block;border:1px solid var(--line);background:var(--deep)}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+figcaption time{margin-left:auto;color:var(--soft);white-space:nowrap;font-size:13px}figcaption{display:flex;gap:9px;align-items:baseline;margin:8px 1px 0;color:var(--text);font-size:16px;line-height:1.35}
+.frame-id{color:var(--copper);font-size:13px;font-weight:700;letter-spacing:.05em;font-variant-numeric:tabular-nums}
+.pair.single{grid-template-columns:minmax(0,880px)}
+.transition{display:flex;justify-content:space-between;align-items:start;gap:30px;padding-top:17px;margin-top:18px;border-top:1px solid var(--line)}
+.note{margin:0;max-width:59ch;color:var(--text);font:normal clamp(20px,2vw,29px)/1.38 "Baskervville",Baskerville,Georgia,serif}
+.watch{font-size:14px;white-space:nowrap;padding:5px 0}
+.missing{padding:8px 0;color:var(--copper)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:730px){
+ .masthead{min-height:52px}.heading{display:grid;gap:16px;padding:22px 0 18px}
+ .modes{justify-self:start}.pair{grid-template-columns:1fr;gap:14px}
+ .pair-tools{align-items:end}.select-wrap{display:grid;min-width:0;gap:3px}.steps{gap:4px}
+ .steps button{min-width:40px;padding:5px 8px}.step-word{display:none}
+ .transition{display:grid;gap:6px;margin-top:12px;padding-top:12px}.watch{justify-self:start}
+ video{max-height:none}.film-foot{align-items:baseline;flex-wrap:wrap}
+}
+@media(max-width:360px){main{padding-left:12px;padding-right:12px}.steps button{min-width:34px}.modes a{padding-inline:10px}select{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header class="masthead"><span class="wordmark">EKÜP</span><span class="edition">Kurgu v8</span></header>
+<div class="heading">
+<h1>Kirazdan fincana</h1>
+<nav class="modes" aria-label="İnceleme görünümü">
+<a id="filmTab" href="#film">Kurgu önizlemesi</a><a id="pairsTab" href="#01">Kare geçişleri</a>
+</nav>
+</div>
+<section id="filmView" aria-label="Kurgu önizlemesi">
+<div class="video-stage"><video id="film" controls playsinline preload="metadata" aria-label="EKÜP Kirazdan fincana, kurgu önizlemesi"></video></div>
+<div class="film-foot"><span id="filmMeta" class="meta"></span><a class="subtle-link" href="EKUP-v8-kurgu-onizlemesi-30s.mp4">MP4 dosyasını aç</a></div>
+<p class="missing" id="videoError" hidden>Video bu tarayıcıda açılamadı. MP4 dosyasını doğrudan açabilirsiniz.</p>
+</section>
+<section id="pairView" aria-label="Ardışık karelerin karşılaştırması" hidden>
+<div class="pair-tools">
+<div class="select-wrap"><label for="picker">Başlangıç karesi</label><select id="picker"></select></div>
+<div class="steps"><button type="button" id="back" aria-label="Önceki geçiş" title="Önceki geçiş (sol ok)">←<span class="step-word"> Önceki</span></button>
+<button type="button" id="next" aria-label="Sonraki geçiş" title="Sonraki geçiş (sağ ok)"><span class="step-word">Sonraki </span>→</button></div>
+</div>
+<div id="pair" class="pair">
+<figure id="card1"><a id="link1"><img id="image1" alt=""></a><figcaption><span id="id1" class="frame-id"></span><span id="label1"></span><time id="time1"></time></figcaption></figure>
+<figure id="card2"><a id="link2"><img id="image2" alt=""></a><figcaption><span id="id2" class="frame-id"></span><span id="label2"></span><time id="time2"></time></figcaption></figure>
+</div>
+<div class="transition"><p class="note" id="note" aria-live="polite"></p><a class="watch subtle-link" id="watch" href="#film">Filmde izle</a></div>
+</section>
+<noscript>Kare geçişleri için JavaScript gerekir. <a href="EKUP-v8-kurgu-onizlemesi-30s.mp4">Kurgu önizlemesini aç</a></noscript>
+</main>
+<script id="frames" type="application/json">[{"id":"01","label":"Dalında olgun kiraz","duration":24,"note":"Kamera sabit. Sağdaki kahve dalının meyveyi taşıyan ucunda hafif bir gerilim oluşur.","src":"Kareler-v8/01-kahve-dali-v8.png"},{"id":"02","label":"Sap gerilir","duration":27,"note":"Aynı genişlikte meyve saptan ayrılır. Dal yukarı teperken kirazın gölgesi meyveyle birlikte aşağı kayar.","src":"Kareler-v8/02-sabit-kamerada-dal-gerilimi-v8.png"},{"id":"03","label":"Kiraz kopar","duration":36,"note":"Yakına ancak kopuştan sonra geçilir. Kiraz dönerken kabuğun bir yanı önce yırtılır.","src":"Kareler-v8/03-sabit-kamerada-kiraz-kopusu-v8.png"},{"id":"04","label":"Kabuğun ilk yarığı","duration":39,"note":"Kabuk iki yana açılır. İçindeki iki çekirdek önde, dal ve bakır zemin odak dışında kalır.","src":"Kareler-v8/04-kirazda-ilk-yirtilma-v8.png"},{"id":"05","label":"İki çekirdek","duration":30,"note":"Kamera iki çekirdeğin aşağı hareketini izler. Bordo fon geçişi taşır.","src":"Kareler-v8/05-iki-tohum-v8.png"},{"id":"06","label":"Çekirdekler alçalır","duration":27,"note":"Çekirdekler bakır huninin açık ağzına yaklaşır. İlk iki tane ayrı ayrı seçilir.","src":"Kareler-v8/06-iki-cekirdegin-serbest-dususu-v8.png"},{"id":"07","label":"Hunide ilk iki tane","duration":30,"note":"İlk iki tane boğaza inerken arkalarından altı kuru çekirdek gelir.","src":"Kareler-v8/07-bos-hazneye-ilk-iki-v8.png"},{"id":"08","label":"Ardından altı tane","duration":39,"note":"Son çiğ çekirdek huninin boğazında kaybolur. Kavurma süresi bir kesmeyle atlanır. Aynı aşağı yönlü hareketi bir sonraki karede ön kapaktan çıkan kavrulmuş çekirdekler sürdürür.","src":"Kareler-v8/08-ayni-hazneye-alti-v8.png"},{"id":"09","label":"Tamburdan tepsiye","duration":39,"note":"Soğuma süresinden sonra tepsinin çıkışını çaprazdan görürüz. İlk kavrulmuş taneler çıkış kenarını aşar.","src":"Kareler-v8/09-tamburdan-sogutmaya-v8.png"},{"id":"10","label":"Tepsinin çıkışı","duration":42,"note":"Kamera metal çıkışı geride bırakır ve havaya çıkan tam çekirdeklere yaklaşır.","src":"Kareler-v8/10-sol-oluktan-ayrilis-v8.png"},{"id":"11","label":"Havada ilk dönüş","duration":48,"note":"Taneler dönerken aralıkları değişir. Arka plan sıcak bakır tonlarından daha derin bir bordoya geçer.","src":"Kareler-v8/11-havada-kavrulmus-cekirdekler-v8.png"},{"id":"12","label":"Fon değişirken düşüş","duration":42,"note":"Düşüş sürer. Kadraj biraz açılınca yeni mekânda öğütücünün cam dudağı aşağıdan görünür.","src":"Kareler-v8/12-donerek-serbest-inis-v8.png"},{"id":"13","label":"Cam hazne görünür","duration":33,"note":"Çekirdekler dudak çizgisini geçer ve hazneye girer.","src":"Kareler-v8/13-cam-agzi-belirir-v8.png"},{"id":"14","label":"Haznenin içinde","duration":33,"note":"Kamera aynı yeşil öğütücünün gövdesinden dikey çıkış ağzına iner.","src":"Kareler-v8/14-cam-hazneye-son-inis-v8.png"},{"id":"15","label":"Öğütücünün ağzı","duration":21,"note":"Ortadaki filtre paketi ağzın altındadır. İki yan paket kısa bir hareketle kadraja gelir.","src":"Kareler-v8/15-ogutucunun-cikisi-v8.png"},{"id":"16","label":"Paketler yaklaşır","duration":15,"note":"Sol, orta ve sağ paketler hizalanır. Burada yalnızca kısa bir an kalınır.","src":"Kareler-v8/16-paketler-kadraja-girer-v8.png"},{"id":"17","label":"Ağızlar hizalanır","duration":12,"note":"İlk filtre öğütümü doğrudan ortadaki açık ağza düşer.","src":"Kareler-v8/17-dolumdan-once-v8.png"},{"id":"18","label":"İlk doz","duration":21,"note":"MİRAS’a çok ince öğütüm, ortaya filtre öğütümü, Espresso’ya tam çekirdek girer. Hareket kesilmeden ilerler.","src":"Kareler-v8/18-ilk-doz-v8.png"},{"id":"19","label":"Üç akış","duration":27,"note":"Son taneler ağızlardan geçince akış biter. Yan körükler içeri katlanmaya başlar.","src":"Kareler-v8/19-uc-urun-uc-kaynak-v8.png"},{"id":"20","label":"Ağızlar katlanır","duration":27,"note":"Körükler içeri katlanır. Üç paket aynı taş zeminde tamamen kapanır.","src":"Kareler-v8/20-akisin-sonu-agizlar-katlanir-v8.png"},{"id":"21","label":"Kapalı paketler","duration":24,"note":"Ağızlar kapanır kapanmaz paketler alt kadraj çizgisine düşer. Kamera birkaç kare yerinde kalır.","src":"Kareler-v8/21-kapali-paketler-v8.png"},{"id":"22","label":"Kadrajdan aşağı","duration":39,"note":"Paketlerin alt kenarları kadrajdan çıkar. Kamera aşağı inip onlara yeniden yetiştiğinde arkada bordo duvar görünür.","src":"Kareler-v8/22-kadrajdan-dusus-v8.png"},{"id":"23","label":"Dönerek serbest düşüş","duration":30,"note":"Düşüş sürerken paketlerin dış kenarlarında ince bir yansıma belirir. Özgün baskılar ve kâğıt katları görünür.","src":"Kareler-v8/23-havada-donus-v8.png"},{"id":"24","label":"Camın ilk yansıması","duration":42,"note":"Işık, paketin dışındaki şeffaf cam boyunca yayılır. Kâğıt yüzey ve yan körükler aynı biçimi taşır.","src":"Kareler-v8/24-camda-ilk-isik-v8.png"},{"id":"25","label":"Paketlerin çevresinde cam","duration":36,"note":"Kehribar cam her bir kapalı paketin çevresini sarar. Etiketler ambalajın kendi yüzeyindedir.","src":"Kareler-v8/25-paketin-cevresinde-cam-v8.png"},{"id":"26","label":"Cam kaplı üç paket","duration":39,"note":"Cam ve içindeki paket birlikte dönüp alçalır. Aşağıdaki fincan ve taş masa kadraja girer.","src":"Kareler-v8/26-havada-cam-kapli-paketler-v8.png"},{"id":"27","label":"Fincan ve paketler","duration":36,"note":"Paketler fincanın çevresindeki yerlerine yaklaşır. Işık camın yan kesitinde toplanırken paketlerin ön baskıları okunur.","src":"Kareler-v8/27-fincan-ve-paketler-v8.png"},{"id":"28","label":"Camda kehribar ışık","duration":27,"note":"Fincana yaklaşırız. Solda MİRAS, arkada Filter Coffee, sağda Espresso özgün ambalajlarıyla camın içinden görünür.","src":"Kareler-v8/28-kehribar-camli-paketler-v8.png"},{"id":"29","label":"Fincan ve üç kahve","duration":15,"note":"","src":"Kareler-v8/29-fincan-v8.png"}]</script>
+<script>
+'use strict';
+const frames=JSON.parse(document.getElementById('frames').textContent);
+const byId=new Map(frames.map((frame,index)=>[frame.id,index]));
+const get=id=>document.getElementById(id);
+const player=get('film');
+const last=frames.length-1;
+const framesPerSecond=30;
+let lastPair=0;
+let targetTime=null;
+let startFrame=0;
+for(const frame of frames){
+  frame.start=startFrame/framesPerSecond;
+  startFrame+=frame.duration;
+  get('picker').add(new Option(frame.id+' · '+frame.label,frame.id));
+}
+const duration=startFrame/framesPerSecond;
+get('filmMeta').textContent=frames.length+' ana kare  ·  '+duration.toLocaleString('tr-TR',{maximumFractionDigits:2})+' sn  ·  30 kare/sn';
+player.poster=frames[0].src;
+player.addEventListener('error',()=>{get('videoError').hidden=false});
+player.addEventListener('loadedmetadata',()=>{
+  get('videoError').hidden=true;
+  if(targetTime!==null){player.currentTime=targetTime;targetTime=null}
+});
+function loadVideo(){
+  if(!player.getAttribute('src')) player.src='EKUP-v8-kurgu-onizlemesi-30s.mp4';
+}
+function renderCard(side,frame){
+  const link=get('link'+side);
+  const img=get('image'+side);
+  link.href=frame.src;
+  link.setAttribute('aria-label',frame.id+' · '+frame.label+' — tam boy aç');
+  img.alt=frame.label;
+  img.src=frame.src;
+  get('id'+side).textContent=frame.id;
+  get('label'+side).textContent=frame.label;
+  const timestamp=get('time'+side);
+  timestamp.dateTime='PT'+frame.start+'S';
+  timestamp.textContent=frame.start.toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1})+' sn';
+}
+function render(){
+  const hash=location.hash.slice(1).toUpperCase();
+  const index=byId.get(hash);
+  const inPairs=index!==undefined;
+  get('filmView').hidden=inPairs;
+  get('pairView').hidden=!inPairs;
+  get('filmTab').removeAttribute('aria-current');
+  get('pairsTab').removeAttribute('aria-current');
+  get(inPairs?'pairsTab':'filmTab').setAttribute('aria-current','page');
+  if(!inPairs){loadVideo();return}
+  player.pause();
+  lastPair=index;
+  const frame=frames[index];
+  const final=index===last;
+  get('pairsTab').setAttribute('href','#'+frame.id);
+  get('picker').value=frame.id;
+  get('back').disabled=index===0;
+  get('next').disabled=final;
+  get('card2').hidden=final;
+  get('pair').classList.toggle('single',final);
+  renderCard(1,frame);
+  if(!final)renderCard(2,frames[index+1]);
+  get('note').textContent=final?'Final karesi.':frame.note;
+}
+function changePair(delta){
+  const target=Math.max(0,Math.min(last,lastPair+delta));
+  location.hash=frames[target].id;
+}
+get('back').addEventListener('click',()=>changePair(-1));
+get('next').addEventListener('click',()=>changePair(1));
+get('picker').addEventListener('change',e=>{location.hash=e.target.value});
+get('watch').addEventListener('click',e=>{
+  e.preventDefault();
+  const time=frames[lastPair].start;
+  targetTime=time;
+  loadVideo();
+  if(player.readyState>=1){player.currentTime=time;targetTime=null}
+  location.hash='film';
+  const playing=player.play();
+  if(playing)playing.catch(()=>{});
+});
+document.addEventListener('keydown',e=>{
+  if(get('pairView').hidden||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.matches?.('select,input,textarea,[contenteditable="true"]'))return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    changePair(e.key==='ArrowLeft'?-1:1);
+  }
+});
+window.addEventListener('hashchange',render);
+render();
+</script>
+</body>
+</html>

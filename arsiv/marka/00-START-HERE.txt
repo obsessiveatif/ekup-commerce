@@ -1,0 +1,64 @@
+EKÜP — GÖRSEL KLASÖRÜ / SWISS TASARIM GEÇİŞİ
+19 Ekim 2026
+
+Bu pakette mevcut görseller ve gönderdiğin yeni tasarım referansları var.
+Görseller özgün dosyalarından değiştirilmeden kopyalandı. Yeni Swiss görseller
+ve yeni Flow filmleri bu teslimde üretilmedi. Son isteğin doğrultusunda promptlar
+sonraki adıma bırakıldı. Site kodu bu paket hazırlanırken değiştirilmedi.
+
+ÖNCE BUNLARA BAK
+01-story-images: Kiraz dalı, içi açılan kiraz, çekirdekler, önden makineler,
+açık paketler ve uzun hikâye devamı için bardak/koli.
+02-products: Dört ürünün İngilizce demo paket görselleri.
+03-backgrounds-and-editorial: Mevcut tam sahne görselleri ve Brew Guide.
+04-brand-logo: Logo kaynağı, PNG sayfa renderları ve mevcut web SVG arşivi.
+05-original-packaging: Gönderdiğin dört ambalaj PDF'si ve PNG sayfa renderları.
+06-user-brand-photos: İlk gönderdiğin üç reklam / marka görseli.
+07-new-swiss-references: Son gönderdiğin iki Swiss poster ve iki favori arka plan.
+08-alternative-older-visuals: Önceki makine açıları; alternatif referans olarak.
+
+YENİ TASARIM YÖNÜ — SON MESAJIN ESAS ALINDI
+- Görseller ve sonradan eklenecek tipografi birlikte modern, premium Swiss
+  tasarım diline uyacak. Belirgin sans-serif tipografi, düzenli grid, güçlü
+  ölçek farkları ve kontrollü boşluklar.
+- Ana renk ailesi: premium kırmızı, kahverengi, beyaz ve siyah. Kırmızının
+  kesin tonu henüz seçilmedi; koyu, zengin bir kırmızı yönünde çalışılacak.
+- Nesneler hacimli, fotoğraf gerçekliğinde üç boyutlu açılacak / dönüşecek.
+  Mevcut PNG'ler referanstır; gerçek 3D model veya animasyon dosyası değildir.
+- Özellikle 07 klasöründeki 03 ve 04 numaralı kahverengi doku / parçacık
+  referanslarından esinlenen çok hafif arka plan hareketi isteniyor.
+- Her sahnenin arka planı aynı olmak zorunda değil; sahneler aynı marka dili,
+  ışık disiplini ve hareket yönüyle birbirine bağlanacak.
+- Yazılar, açıklama çizgileri ve butonlar filme gömülmeyecek. Görsellerden
+  bağımsız, sonradan değiştirilebilir web katmanları olacak.
+
+KULLANIM NOTLARI
+PNG dosyalarının mevcut alfa kanalları korundu. Bazı görüntüleyiciler şeffaf
+alanları siyah gösterir. Tam sahne arka planlarının şeffaf olması beklenmez.
+
+02-cherry-closed-and-empty-atlas.png iki kiraz durumunu, 09-three-open-pouches-
+atlas.png üç ayrı paketi birlikte içerir. Bunlar sahne karesi değil, referans
+atlaslarıdır. Flow başlangıç karesi hazırlarken tek sahne içinde kullanılacak
+durum ayrıca düzenlenmelidir; atlasın tamamı filmde görünmemeli.
+
+Makine PNG'leri mevcut demo için üretilmiş konseptlerdir; doğrulanmış EKÜP
+ekipman fotoğrafları değildir. Roaster görselinde hem üstte yeşil çekirdek hem
+altta kavrulmuş çekirdek haznesi doludur. Makinenin kimliği için kullanılır.
+
+Üç ürün ailesi / dört SKU: Espresso 500 g bütün çekirdek; Filter 250 g bütün
+çekirdek; Filter 250 g öğütülmüş; MİRAS Turkish 100 g ince öğütülmüş.
+Açık paket atlasında üç aile vardır; öğütülmüş Filter ayrı ürün PNG'sindedir.
+Bütün çekirdek ürünün akışında öğütülmüş toz paketlenmiş gibi gösterilmemeli.
+
+Demo ambalaj PNG'leri baskıya hazır üretim dosyaları değildir. Marka için ana
+referans kaynak PDF ve onun PNG sayfa renderlarıdır. Web logo/mark SVG'leri
+mevcut halleriyle arşivlenmiştir; birebir yeniden kullanım öncesinde teknik
+temizlik gerekir. Wordmark ayrı dosyadadır.
+
+Yeni Swiss posterler tipografi/yerleşim referansıdır; içlerindeki metinler,
+kişiler veya başka marka öğeleri EKÜP görsellerine aktarılmayacak.
+
+DOSYA KONTROLÜ
+MANIFEST.csv her görselin adını, kullanımını, ölçülerini ve SHA-256 değerini
+içerir. Aynı görsellerin webp sıkıştırmaları, derleme klasöründeki kopyaları,
+eski site ekran görüntüleri ve ara denemeler bu pakette tekrarlanmadı.

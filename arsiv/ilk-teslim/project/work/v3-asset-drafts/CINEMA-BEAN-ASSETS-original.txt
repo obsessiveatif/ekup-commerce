@@ -1,0 +1,87 @@
+EKÜP USA — Photographic coffee cutout assets
+Prepared October 18, 2026
+
+METHOD AND STATUS
+
+Generated with the built-in image_gen tool, one distinct request per asset.
+All three calls ran concurrently with transparent_background=true.
+No CLI/API fallback, stock-photo download, manual image edit, background removal,
+vector substitute or application-code change was used. The selected original PNGs
+were copied byte-for-byte into public/assets/cinema/. Generated originals remain.
+
+These are photoreal generated demo illustrations, not documentary photographs,
+verified botanical specimens, actual EKÜP farm samples or proof of any SKU's
+species, processing, roasting, origin or quality. The cutaway illustrates a typical
+two-seed coffee cherry; exact anatomy is artistically interpreted.
+
+STYLE REFERENCE
+
+Inspected locally before generation:
+  ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/origin.png
+
+Role: warm photographic light, natural cherry surfaces, earthy color direction.
+This existing generated image was a visual style reference only. It was not passed
+as an image input to the three calls. All three were new generations from text;
+neither referenced_image_paths nor num_last_images_to_include was supplied.
+No other image input or external photographic source was supplied.
+
+SELECTED OUTPUTS AND VERIFICATION
+
+All three: PNG, 1254 × 1254 pixels, RGBA, alpha range 0–255.
+Verified with read-only Pillow metadata/channel inspection after copying.
+All three generated results were visually inspected in the tool output.
+
+cherry-open.png
+  Destination: public/assets/cinema/cherry-open.png
+  Generated source: ~/.codex/generated_images/01a15143-ba22-7451-9f2f-79106591c19f/exec-848925e7-b7ba-42ce-8c29-0f94b9dbdcd6.png
+  Size: 1,808,868 bytes; fully transparent pixels: 54.60%.
+  Substantive alpha >=128 bounds: x208–1073, y6–1218.
+  Visible result: burgundy skin, moist pale flesh, exactly two elongated muted
+  olive/parchment-colored seeds, short stem, realistic pores and irregular edges.
+  The stem has a narrow top margin; preserve contain sizing, avoid cover cropping.
+
+green-bean.png
+  Destination: public/assets/cinema/green-bean.png
+  Generated source: ~/.codex/generated_images/01a15143-ba22-7451-9f2f-79106591c19f/exec-be38f6c1-f720-4a83-9502-a56eb3e4d8a5.png
+  Size: 1,947,098 bytes; fully transparent pixels: 52.65%.
+  Substantive alpha >=128 bounds: x226–1063, y57–1202.
+  Visible result: one pale sage/beige green bean, natural asymmetry, fine wrinkles
+  and papery silverskin in the central crease. No text or props.
+
+roasted-bean.png
+  Destination: public/assets/cinema/roasted-bean.png
+  Generated source: ~/.codex/generated_images/01a15143-ba22-7451-9f2f-79106591c19f/exec-79dee980-3350-461a-a9ea-7901e9541b5d.png
+  Size: 2,006,729 bytes; fully transparent pixels: 56.23%.
+  Substantive alpha >=128 bounds: x229–1042, y74–1164.
+  Visible result: one chestnut-brown bean, porous wrinkles, irregular fissures and
+  tan silverskin in the central seam; warm upper-left light, clear isolated edges.
+
+All images have minor near-transparent peripheral pixels from native generation.
+The meaningful opaque subject is within the frame; no raster postprocessing was
+performed. Native transparency is preserved. Rendering over the final website
+background remains part of integration review.
+
+EXACT GENERATION PROMPTS
+Each request also set transparent_background=true.
+
+1. cherry-open.png
+
+Use case: photorealistic-natural.
+Asset type: transparent macro photographic cutout for a premium coffee educational website.
+Create one ripe coffee cherry, opened with a careful longitudinal cutaway that exposes exactly TWO believable coffee seeds inside. This must look like a real botanical specimen photographed with a macro lens, not a 3D render, toy, glossy plastic sculpture, icon, or diagram. Deep burgundy-red natural skin with tiny pores and a few subtle blemishes; a thin moist cream-colored flesh and mucilage layer; two elongated pale grey-green/olive seeds with believable fine surface striations, their flat inner faces opposing, nestled together inside the fruit. The fruit flesh is thin, not a thick white pomegranate shell. The cut front skin is peeled gently outward just enough to reveal both seeds; one short natural brown-green stem remains above. No extra fruits, leaves, tools, debris or floating parts. All anatomical parts form one coherent specimen.
+Composition: one isolated specimen centered, long axis vertical, slightly three-quarter frontal view so the cut interior is readable, occupying about 78 percent of a square frame with generous unclipped margin. Entire specimen sharply resolved with natural macro depth and soft edge falloff. Warm diffused window/studio light from upper left, gentle soft highlight, subtle natural darker right side, warm neutral white balance, rich realistic microtexture. Match premium editorial food photography. No stage, table, horizon, ground shadow, backdrop or ambient scene: genuinely transparent PNG background with clean natural alpha edges. No text, labels, arrows, logos, watermark, frame, collage, artificial shine, huge wet droplets, luminous seeds or excessive symmetry.
+
+2. green-bean.png
+
+Use case: photorealistic-natural.
+Asset type: transparent macro photographic cutout for a premium coffee educational website.
+Create exactly ONE real unroasted green coffee bean, isolated. A natural slightly asymmetric oval raw coffee seed, pale muted sage/grey-green with warm beige-green undertones, flat central face toward camera and a gently curved longitudinal crease. Show authentic fine dry wrinkles, papery silver-skin fragments within the crease, tiny natural imperfections and subtle ridges. This is an actual photographic botanical specimen appearance, not a 3D render, smooth plastic toy, shiny stone, peanut, stylized illustration or glossy object. No added colored flecks, mold, jewelry-like shine or oversize crack.
+Composition: single bean centered in a square image, long axis vertical with a slight 12-degree clockwise tilt, a very subtle three-quarter turn that preserves clear central crease and natural volume. The full bean occupies about 78 percent of frame height; clean unclipped margins on every side. Professional focus-stacked macro photograph, extremely detailed honest surface texture, restrained contrast. Warm diffused light from upper left, gentle highlight, soft natural shade on right, warm neutral white balance; match warm premium coffee editorial photography. No floor, contact shadow, table, landscape, hands, other beans, props or background: genuine transparent PNG alpha around the bean with clean natural edges. No typography, diagram labels, arrows, logos, watermark, collage, frame or artificial bloom.
+
+3. roasted-bean.png
+
+Use case: photorealistic-natural.
+Asset type: transparent macro photographic cutout for a premium coffee educational website.
+Create exactly ONE real roasted coffee bean, isolated. Medium-dark chestnut espresso-brown roasted seed with subtly uneven natural roast color, an asymmetric oval shape, gently curved central seam containing a restrained trace of pale tan silver skin. Photographically believable porous wrinkled dry surface with tiny fissures and slightly raised ridges; a restrained satin sheen, not wet or oily. Premium real macro food photograph with imperfect natural anatomy, not a 3D render, plastic toy, shiny pebble, chocolate candy, icon or smooth stylized illustration. No exaggerated split through the entire bean, black burnt areas, smoke or floating fragments.
+Composition: single bean centered in a square image, long axis vertical with a slight 12-degree clockwise tilt, central crease facing camera with a very subtle three-quarter turn. Full bean occupies about 78 percent of frame height with generous unclipped margins. Sharp focus-stacked macro detail and natural volume. Warm diffused light from upper left, gentle broad highlight, soft natural shade on right, warm neutral white balance; matching premium editorial coffee photography. No floor, contact shadow, table, props, hands, other beans, landscape or backdrop: genuinely transparent PNG alpha outside the bean with clean natural edges. No text, labels, arrows, logos, watermark, collage, frame, bloom or over-polished specular reflections.
+

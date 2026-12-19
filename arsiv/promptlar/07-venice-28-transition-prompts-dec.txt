@@ -1,0 +1,87 @@
+EKÜP v8 · Venice · 30 seconds · 28 transitions
+
+Use the numbered PNGs in the upload order shown below. For one continuous generation, use the companion master prompt. For a transition field between two chosen images, paste the English direction underneath the matching heading.
+
+01.  01 → 02    |    @Image1 → @Image2    |    0.0–0.8 s    |    0.8 s
+Lock the wide camera. The weight of one ripe cherry bends the stem slightly. Its shadow shifts on the burgundy wall.
+
+02.  02 → 03    |    @Image2 → @Image3    |    0.8–1.7 s    |    0.9 s
+The stem gives. The branch springs up once as the cherry detaches. Hold the same framing through release.
+
+03.  03 → 04    |    @Image3 → @Image4    |    1.7–2.9 s    |    1.2 s
+The free cherry rolls a partial turn toward center. Only now ease closer. One edge of the skin catches the light and tears first.
+
+04.  04 → 05    |    @Image4 → @Image5    |    2.9–4.2 s    |    1.3 s
+The uneven peel halves drift apart, revealing exactly two pale seeds. Pull focus onto them. The original branch and copper relief soften behind them.
+
+05.  05 → 06    |    @Image5 → @Image6    |    4.2–5.2 s    |    1.0 s
+Follow the pair down and slightly left. Ease wider during the fall. Their apparent size settles to the scale of the roaster inlet.
+
+06.  06 → 07    |    @Image6 → @Image7    |    5.2–6.1 s    |    0.9 s
+The two seeds cross the copper hopper rim first, a fraction apart. They glance off its inner slope and move toward the throat.
+
+07.  07 → 08    |    @Image7 → @Image8    |    6.1–7.1 s    |    1.0 s
+Six more green beans follow with irregular spacing. All enter the same upper hopper. Keep the surrounding metalwork clear.
+
+08.  08 → 09    |    @Image8 → @Image9    |    7.1–8.4 s    |    1.3 s
+As the last green bean disappears, match its downward motion to roasted brown beans leaving the roaster's front gate into the cooling tray. This cut skips the roasting time. Stay outside the drum.
+
+09.  09 → 10    |    @Image9 → @Image10    |    8.4–9.7 s    |    1.3 s
+The cooling arm carries the batch toward the outlet. Take the low oblique angle as the gate opens and a few whole roasted beans roll over the metal lip.
+
+10.  10 → 11    |    @Image10 → @Image11    |    9.7–11.1 s    |    1.4 s
+Follow three beans into open air. The chute slips out of view. Give each bean its own spin, depth and spacing.
+
+11.  11 → 12    |    @Image11 → @Image12    |    11.1–12.7 s    |    1.6 s
+Track downward at nearly their speed. A groove turns into view on one bean as another catches a copper highlight. The background shifts to deep burgundy.
+
+12.  12 → 13    |    @Image12 → @Image13    |    12.7–14.1 s    |    1.4 s
+Widen gradually. The grinder's glass rim appears below the falling beans. Keep the roaster out of this composition.
+
+13.  13 → 14    |    @Image13 → @Image14    |    14.1–15.2 s    |    1.1 s
+The beans pass inside the glass rim, make brief contact with the existing roasted beans and settle naturally.
+
+14.  14 → 15    |    @Image14 → @Image15    |    15.2–16.3 s    |    1.1 s
+Follow the feed down the fixed green grinder to its dispensing outlet. Grinding happens inside the machine.
+
+15.  15 → 16    |    @Image15 → @Image16    |    16.3–17.0 s    |    0.7 s
+The center Filter Coffee bag is under the outlet. MİRAS enters on the left and Espresso on the right.
+
+16.  16 → 17    |    @Image16 → @Image17    |    17.0–17.5 s    |    0.5 s
+The three open mouths reach their marks. The bags hold their shape on the continuous stone surface.
+
+17.  17 → 18    |    @Image17 → @Image18    |    17.5–17.9 s    |    0.4 s
+A short first dose of medium filter grounds falls vertically into the center opening.
+
+18.  18 → 19    |    @Image18 → @Image19    |    17.9–18.6 s    |    0.7 s
+Very fine Turkish coffee arcs from the left into MİRAS. Medium grounds continue down the center. Whole roasted beans arc from the right into Espresso. Each stream clears its own rim.
+
+19.  19 → 20    |    @Image19 → @Image20    |    18.6–19.5 s    |    0.9 s
+The streams taper. The final particles disappear below the bag lips. Then the paper gussets fold inward.
+
+20.  20 → 21    |    @Image20 → @Image21    |    19.5–20.4 s    |    0.9 s
+The three tops press into their sealed shapes. Keep the paper creases, printed designs and stone surface visible.
+
+21.  21 → 22    |    @Image21 → @Image22    |    20.4–21.2 s    |    0.8 s
+The closed packs dip through the bottom of frame together. Let the camera linger a few frames. Use their downward exit to leave the tabletop behind.
+
+22.  22 → 23    |    @Image22 → @Image23    |    21.2–22.5 s    |    1.3 s
+Catch up below against burgundy. The same three sealed paper packs turn in a shallow descending spiral. Keep their left, center and right order.
+
+23.  23 → 24    |    @Image23 → @Image24    |    22.5–23.5 s    |    1.0 s
+A fine reflection appears just outside each pouch shoulder. The paper beneath is fully opaque, with its folds and printing intact.
+
+24.  24 → 25    |    @Image24 → @Image25    |    23.5–24.9 s    |    1.4 s
+Let the highlight travel around each pouch, gradually revealing clear, close-fitting outer glass. Amber gathers in the curved edges. The front stays transparent over the original label.
+
+25.  25 → 26    |    @Image25 → @Image26    |    24.9–26.1 s    |    1.2 s
+Complete one seamless outer coating around each intact package while it turns. Glass and bag share the same motion. All ink stays on the paper. Show the top seal and the depth of the side gusset through the glass.
+
+26.  26 → 27    |    @Image26 → @Image27    |    26.1–27.4 s    |    1.3 s
+Still descending with the products, reveal the stone tabletop below and the Turkish cup in its hammered copper holder. Give the cup breathing room.
+
+27.  27 → 28    |    @Image27 → @Image28    |    27.4–28.6 s    |    1.2 s
+Ease the three glass-coated bags around the cup in a shallow arc. MİRAS stays left, Filter Coffee slightly higher behind, Espresso right. Warm refracted light moves across the stone.
+
+28.  28 → 29    |    @Image28 → @Image29    |    28.6–30.0 s    |    1.4 s
+Ease closer to the cup. Land on the exact final composition by 29.5s and settle through 30.0s. Keep all three complete paper packs readable inside their unprinted amber glass. End on this image.

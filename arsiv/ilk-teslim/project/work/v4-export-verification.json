@@ -1,0 +1,42 @@
+{
+  "file": "outputs/EKUP-CONTINUOUS-STORY-V4.mp4",
+  "bytes": 7087300,
+  "sha256": "c6a78e8fee15ab8916ddcff52934231303ebfc781a462288966a00f1a8de459c",
+  "top_level_boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 11398
+    },
+    {
+      "type": "free",
+      "offset": 11430,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 11438,
+      "size": 7075862
+    }
+  ],
+  "faststart": true,
+  "duration_seconds": 38.0,
+  "tracks": [
+    {
+      "handler": "vide",
+      "width": 1280.0,
+      "height": 720.0,
+      "samples": 912
+    }
+  ],
+  "source_sha256": {
+    "src/scripts/photo-compositor.js": "2430213521f5a7acc7d5a346b34252dd77cf7d568d28fc4ba99bf098a97d35f0",
+    "tools/export-cinema.mjs": "4b406f6dc96e13e85010cd68b76b97c182d3825040f8d7b0451a114007a3fe04"
+  },
+  "sources_unchanged_during_render": true
+}

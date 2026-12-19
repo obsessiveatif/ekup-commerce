@@ -1,0 +1,14 @@
+EKÜP | 24 fps kesim planı
+Kaynak: Seedance-2.5-R2V-6df437f5-303c-48a9-b1a5-9e890628d0b2.mp4
+Kesim zamanları orijinal videoyadır. Aralıklar başlangıç dahil, bitiş hariç. Zaman kodu saat:dakika:saniye:kare, kare sayımı sıfırdan.
+01-Koru-Bas.mp4: [00:00:00:00, 00:00:12:12), 300 kare.
+Yeniden üretilecek orta: [00:00:12:12, 00:00:23:06), 258 kare = 10,75 saniye.
+03-Koru-Son.mp4: [00:00:23:06, dosya sonu), 163 kare. Üç opak paket, cam kaplama ve fincan bu klipte.
+İki kesitin görüntüleri kaynakla kare kare eşleşir. Ses izi kesilip AAC olarak yeniden kodlandı. Web kurgusunu sessiz dışa aktar.
+
+Venice için yalnız 02-Orta-Referanslar içindeki 10 PNG'yi numara sırasıyla yükle. @Image1 ve @Image10 gerçek videodan alınmış bağlantı pozları, aradaki sekiz dosya onaylı v8 fotoğraflarıdır. Bunları 16:9 multi-reference ile kullan. Venice-Orta-Prompt-EN.txt içinde tek üretime yapıştırılacak ana metin ve beş zamanlı hareket talimatı var. 11 saniye seç. Referans modu iki uç pozu tam kilitlemeyebilir. Yeni ortanın ilk ve son karelerini kayıtlı iki bağlantı pozuyla karşılaştır. İlk ve son pozun durması gözükürse öncelikle o beklemeyi kısalt.
+
+Montaj sırası: 01-Koru-Bas + üretilen orta + 03-Koru-Son. Ortayı 24 fps zaman çizelgesinde tam 258 kareye oturt. 11 saniyelik kullanılabilir hareketin tümü gerekiyorsa hız %102,33 olur. Bağlantılarda düz kes kullan; iki pozu bindirmek çekirdekleri veya paketleri çift gösterebilir. Kaynak 721 kare (30,042 sn). Tam 30 saniye gereken teslimde kurgunun sonundaki tek kareyi kırp.
+Kontrol-30sn-sessiz.mp4, yeni orta için duran fotoğraflarla hazırlanmış bir ritim provasıdır. İki kesitin arasında hareketli yapay zekâ üretimi içermez.
+
+4K: Hareketi ve baskıları düşük maliyetli taslakta kontrol et. Kaynak uçlar 854×480 olduğundan tüm kurguyu 3840×2160 dışa aktarmak orijinal ambalaj detayını geri getirmez. Baş ve sonun hareketini birebir korumak için onaylı montajı tek parça olarak yükselt. Platforma görüntüden yeniden üretim yaptırırsan hareketi ve etiketleri tekrar kontrol et.

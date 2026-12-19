@@ -1,0 +1,156 @@
+EKÜP USA — Geographic intro and coffee callouts
+Prepared October 18, 2026
+
+GEOGRAPHIC INTRO
+
+Module: src/scripts/three/globe-intro.js
+Map: public/assets/world-land.json
+Country outline: public/assets/turkey-boundary.json
+API: playGeographicIntro(canvas, onComplete) -> { dispose, finished }
+
+The function returns immediately. finished is a Promise resolving to completed,
+skipped, unavailable, or cancelled. onComplete(status) fires once for the first
+three statuses. Explicit disposal cancels without calling onComplete. After normal
+completion the last frame is retained; dispose after the surrounding overlay fades.
+No surrounding DOM, CSS, route, or scroll position is changed by this module.
+
+Animation budget is 3.1 seconds including the map fetch, with a 3.2-second deadline
+in an active foreground tab. A slow fetch shortens the animation. Reduced motion,
+unavailable WebGL, and unavailable map data allow entry to the page immediately.
+RequestAnimationFrame pauses in background tabs; browser timer scheduling can also
+be delayed there. The loader must never become a gate to the shop.
+
+The coordinates are deliberate:
+United States viewing center: longitude -98, latitude 39.
+Turkey viewing center: longitude 35, latitude 39.
+North is +Y, Greenwich is +Z, 90 degrees east is +X.
+For longitude lambda and latitude phi:
+x = r cos(phi) sin(lambda)
+y = r sin(phi)
+z = r cos(phi) cos(lambda)
+
+The camera orbits through 133 degrees of longitude at latitude 39, then approaches
+the Turkey coordinate radially. Both markers use precisely the same conversion.
+SphereGeometry is rotated -pi/2 around Y to align its native UV layout with those
+coordinates. The equirectangular map has u=(longitude+180)/360 and v=(latitude+90)/180.
+The thin decorative route is a spherical interpolation between the two markers.
+This is a brand/audience transition, not a literal order-shipping map or farm map.
+
+Turkey is identified by its real country polygon, filled with a warmer copper tone
+and traced by a pale geographic boundary line. A small TÜRKİYE label appears near
+the end of the orbit and fades during the final close approach. It is a 3D sprite
+just north of Turkey, with a leader anchored at longitude 35 / latitude 39. It is
+not a screen-fixed HUD. The label is suppressed on the globe's far side.
+
+Coastline source: Natural Earth, 1:50m physical land polygons, from the project
+maintainer's natural-earth-vector repository:
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson
+https://github.com/nvkelso/natural-earth-vector
+https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/
+
+License: Natural Earth places its vector and raster data in the public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+Credit, supplied voluntarily: Made with Natural Earth.
+
+Local transformation: retained all polygon coordinates, removed non-geographic
+feature metadata, and serialized compact JSON. No simplified invented continents,
+random dot geography, or third-party map requests. 1,420 features / 60,669 coordinate
+pairs. Local JSON is 1,498,886 bytes (about 510KB with gzip). The browser draws these
+polygons into an equirectangular canvas texture; Three.js projects it onto a sphere.
+SHA-256: 00fd41c15880c7e3d1a7358b324be75b19d34a0ec9900c482d9f7363daa7ddf6
+
+Turkey boundary source: Natural Earth 1:50m admin-0 countries, feature ADM0_A3=TUR.
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
+https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/
+The same public-domain terms apply. Natural Earth describes its country dataset as
+using de facto boundaries. Extracted just Turkey's original MultiPolygon coordinates;
+removed unrelated attributes and retained name/ADM0 identifier. The local asset is
+12,374 bytes; no full countries dataset is fetched in the website. No boundary points
+were manually invented or relocated.
+SHA-256: b64427d75db078d34b0aa9e49d67daf6907da8e629d170b428cd58afd9dd9e44
+
+Verified Three.js documentation:
+https://threejs.org/docs/pages/WebGLRenderer.html
+https://threejs.org/docs/pages/SphereGeometry.html
+https://threejs.org/docs/pages/Quaternion.html
+The implementation uses WebGLRenderer with an explicit canvas, SphereGeometry,
+CanvasTexture, a PerspectiveCamera, and quaternion orientation of tangent markers.
+It releases geometries, materials, texture, renderer, observers, animation frames,
+and pending fetches on disposal. The current renderer requires WebGL2.
+
+Validation completed:
+- JavaScript syntax check passed.
+- Independently raycast from the exact US and Turkey viewing coordinates to the
+  rotated sphere. Both targets project to the screen center; actual texture UVs
+  differ from their analytical coordinates by less than 0.00005 (mesh interpolation).
+- Also checked Greenwich and longitude 90 east, which align to the expected UVs.
+- All Natural Earth coordinates were parsed and checked for valid geographic bounds.
+- Final integrated browser appearance is for the parent task's visual review.
+
+SIX SHORT SCIENTIFIC CALLOUTS
+
+These are general coffee education, not proof of EKÜP's particular growing method,
+quality grade, roast profile, freshness, or superiority. The supplied packages state
+that imported beans are roasted and packed in Turkey. Do not place the farm in Turkey.
+The user has confirmed US-held stock, so do not illustrate each order shipping from
+Turkey. Actual growing origins and batch/storage facts remain supplier questions.
+
+1. BEFORE THE BEAN, A CHERRY.
+   A coffee bean is a seed inside a coffee cherry.
+   Visual: reveal the seeds within fruit, without implying a named farm or country.
+   Support: NCA lifecycle, seeds and cherries.
+   https://www.aboutcoffee.org/origins/lifecycle-of-coffee/
+
+2. FRUIT AND SEED, SEPARATED.
+   Processing removes the fruit. The method determines when it happens.
+   Visual: distinguish fruit/pulp from the green seed. Natural processing dries the
+   whole cherry before hulling; washed processing removes pulp before drying. Do not
+   teach a universal pulp-removal-then-drying sequence or claim EKÜP uses either one.
+   Support: NCA lifecycle, natural/washed/honey processing descriptions.
+   https://www.aboutcoffee.org/origins/lifecycle-of-coffee/
+
+3. PREPARED THROUGH DRYING.
+   Drying prepares green coffee for storage and roasting.
+   Visual: moisture leaving gently, then the green seed. No invented moisture number,
+   sun-drying promise, or claim that a particular soil supplies premium minerals.
+   Support: NCA processing description, drying within differing processing routes.
+   https://www.aboutcoffee.org/origins/lifecycle-of-coffee/
+
+4. HEAT BUILDS AROMA. REST RELEASES GAS.
+   Roasting transforms the bean. Afterward, carbon dioxide gradually escapes.
+   Visual: green to brown, subtle expanding pores/aroma, then restrained CO2 release.
+   Cooling follows roasting. Degassing may continue within suitable sealed packaging.
+   No universal waiting period and no suggestion that age always improves coffee.
+   Primary roasting research: Yeretzian et al., 2002, online volatile monitoring.
+   https://digitalcollection.zhaw.ch/items/3b7ea752-a4ec-4d17-9a3a-ea3132360599
+   https://doi.org/10.1007/s00217-001-0424-7
+   Primary degassing research: Smrke et al., 2018, gravimetric measurements.
+   https://digitalcollection.zhaw.ch/items/4789f6f9-a182-4840-a313-54a3e8445aec
+   https://doi.org/10.1021/acs.jafc.7b03310
+
+5. GROUND FOR THE RITUAL.
+   Grinding exposes more surface for water to reach.
+   Visual: a roasted bean becomes appropriately sized grounds. Whole-bean products
+   are ground before preparation; pre-ground retail coffee skips this consumer step.
+   Grinding also accelerates gas/aroma release; it is not another roasting stage.
+   Primary academic research program and engineering explanation:
+   https://coffeecenter.ucdavis.edu/faculty-research/publications
+   https://bae.ucdavis.edu/news/engineers-guide-coffee-bean-brew
+   Scientific explainer with research references:
+   https://sca.coffee/sca-news/coffee-decoded-9-fresh-coffee
+
+6. WATER MAKES THE CUP.
+   Water extracts soluble compounds. Grind, time, and temperature shape the result.
+   Visual: water contacts porous grounds, dissolved material joins the liquid, and
+   insoluble grounds remain. Espresso uses pressurized hot water; steam is for milk
+   texturing when applicable. A cezve and filter brewer need their own distinct paths.
+   Primary academic research program:
+   https://coffeecenter.ucdavis.edu/faculty-research/publications
+   Espresso mechanism, SCA:
+   https://sca.coffee/sca-news/25-magazine/issue-3/defining-ever-changing-espresso-25-magazine-issue-3-zyx36
+   Turkish coffee preparation and cultural practice, UNESCO:
+   https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645
+
+Any molecular scene is a simplified scientific illustration. The same chemistry
+operates in coffees sold in many countries. Do not label generic molecules as a
+unique EKÜP property or imply that US coffee is inherently inferior.

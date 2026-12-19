@@ -1,0 +1,48 @@
+EKÜP USA — demo content and launch dependencies
+
+This file describes the current local source, not a live offer for sale. The demo is isolated from the user's trading work and does not connect to a Shopify account, payment processor, fulfillment system or public hosting service.
+
+ILLUSTRATIVE PRICES
+
+Prices in src/scripts/products.js are sample USD values chosen for the prototype:
+  Espresso, whole bean, 500 g / 17.6 oz: $18
+  South America filter, whole bean, 250 g / 8.8 oz: $16
+  South America filter, ground for drip, 250 g / 8.8 oz: $16
+  MİRAS Turkish coffee, finely ground, 100 g / 3.5 oz: $12
+
+These are not approved retail prices, margin estimates or evidence of a price advantage. Shipping and tax are not calculated. Product family, form, size and the supplied tasting notes derive from the provided U.S. package artwork. Only MİRAS establishes 100% Arabica. Precise growing origins, species/blends for other products, roast/resting windows and launch inventory still need supplier confirmation.
+
+IMAGERY AND PACKAGING
+
+Built-in image generation produced these four transparent package concepts:
+  public/assets/espresso.png
+  public/assets/filter-whole.png
+  public/assets/filter-ground.png
+  public/assets/turkish.png
+
+It also produced three photographic-style editorial illustrations:
+  public/assets/origin.png
+  public/assets/roast.png
+  public/assets/rituals.png
+
+Matching .webp versions are used by the page. The three scenes do not document EKÜP farms, facilities or actual products in use. Their motion comes from layered stills, zooms and transitions, not continuous production footage. The globe is a separate COBE effect.
+
+Package fronts explore the approved warm concept direction. The two filter designs intentionally depart from the supplied dark packages into cream/green and cream/brown variants. Fine print, back panels, approved dielines, printer specifications, barcodes, regulatory review and final production artwork have not been completed. Generated logos/text may need exact vector refinement. Physical English packaging and website renders must be reconciled with the same approved final artwork before launch.
+
+Prompts, source references and generation method: product-assets.txt and scene-assets.txt in this docs directory. WebP encoding and local font licenses/provenance: web-assets.txt.
+
+ACTIVITY AND CHECKOUT
+
+The bottom-left activity notice is a labeled EXAMPLE ACTIVITY · DEMO composition. It is not a real purchase, shipment, customer identity or live order-feed event. Its display/dismissal behavior is a design preview. At launch, use eligible verified commerce events or disable this feature.
+
+The bag validates product IDs and quantities against the local demo catalog and persists the selected items in this browser's localStorage. The checkout dialog demonstrates a purchase sequence with sample details. It does not call Shopify, collect card data, charge money, place an order or dispatch a package. Form entries are not transmitted or persisted. A successful simulation clears the bag and shows a demo-only confirmation.
+
+OPERATING COPY
+
+U.S.-held inventory is a user-confirmed plan, not a claim that launch stock is currently available. Shipping rates, delivery estimates, service territory and returns terms remain unconfirmed. Shipping/support/market/privacy dialogs explain the prototype and outstanding work; they are not complete operating policies. Support details and a functioning contact channel have not been supplied. The market control does not yet switch to a connected Turkish storefront. No contact form submits messages and no analytics are installed.
+
+BEFORE A LIVE LAUNCH
+
+Confirm final English physical packaging, product specifications, approved prices, U.S. stock and business/operator details. Establish the business-owned Shopify store and actual product/variant records; connect the site's cart to Shopify, then configure and verify checkout, merchant payments, shipping, taxes and order fulfillment. Complete support, returns/privacy and other operating copy. Replace or disable sample purchase activity. Finish the selected motion production scope, review imagery/text fidelity and perform end-to-end device/accessibility/transaction checks before the agreed domain/hosting launch.
+
+This is a concise demo register. The separate project brief remains the source for research, business context and future decisions.

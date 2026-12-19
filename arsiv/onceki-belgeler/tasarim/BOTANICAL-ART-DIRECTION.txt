@@ -1,0 +1,8 @@
+EKÜP collection finale — botanical accents, 21 October 2026
+
+Transparent flowering coffee branch created with built-in imagegen. Original PNG is preserved in public/assets/botanical/coffee-blossom-corner.png. The site uses an optimized 960px WebP with transparency. The lower-left botanical line drawing is a decorative inline SVG.
+
+Only revealed with the final product scene. All ornaments are decorative, hidden from accessibility, do not intercept input, and respect reduced-motion preferences. On mobile the branch is smaller and cropped at the right edge; the lower-left drawing is hidden.
+
+Generation prompt:
+Use case: photorealistic-natural. Create ONE isolated elegant flowering coffee branch as a transparent PNG cutout for the upper-right corner of a premium coffee e-commerce website. True alpha background, no background color or scene. Wide landscape composition. A slender warm brown woody stem enters from the upper right and curves gently toward lower left, with airy small clusters of ivory white coffee blossoms, delicate buds, a few deep burgundy ripe coffee cherries, and restrained muted olive-green coffee leaves. The composition should be elongated and graceful, with generous transparent gaps, not a dense bunch. Photorealistic fine-art botanical studio photography, tactile petals, detailed leaf veins, softly lit from upper left, subtle warm highlights, sophisticated quiet luxury, refined natural asymmetry. Entire branch and tips visible inside the image; no detached petals, no frame, no vase, no text, no logos, no watermark. Not pink sakura flowers; the subject is the flowering coffee plant. Background must remain fully transparent, including gaps between leaves.

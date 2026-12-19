@@ -1,0 +1,9 @@
+*.[mM][pP]4 filter=lfs diff=lfs merge=lfs -text
+*.[mM][oO][vV] filter=lfs diff=lfs merge=lfs -text
+*.pptx filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+uretim/**/*.png filter=lfs diff=lfs merge=lfs -text
+arsiv/**/*.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
+arsiv/**/*.[jJ][pP][gG] filter=lfs diff=lfs merge=lfs -text
+arsiv/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+arsiv/**/*.webp filter=lfs diff=lfs merge=lfs -text

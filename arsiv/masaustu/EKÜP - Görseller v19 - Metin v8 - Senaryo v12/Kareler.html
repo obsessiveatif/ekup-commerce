@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EKÜP · Hero Section · Visuals v19 / Text v8 / Scenario v12</title><style>@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("Baski/fonts/cormorant-garamond-italic-latin-ext.woff2")
+    format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("Baski/fonts/cormorant-garamond-italic-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("Baski/fonts/cormorant-garamond-normal-latin-ext.woff2")
+    format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("Baski/fonts/cormorant-garamond-normal-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("Baski/fonts/manrope-normal-latin-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("Baski/fonts/manrope-normal-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+
+:root { color-scheme:dark; background:#341318; color:#f9f3e7; }
+* { box-sizing:border-box }
+body, h1, h2, p { margin:0 }
+.scene { position:relative; isolation:isolate; container-type:inline-size }
+.scene img { width:100%; display:block; height:auto }
+.copy { position:absolute; z-index:1; width:var(--width); }
+.copy h1, .copy h2 { font:500 var(--title)/.96 "Cormorant Garamond", Georgia, serif; letter-spacing:-.035em; color:#fff8ea; }
+.line { display:block; }
+em { font-weight:inherit; }
+.copy p { font:450 var(--body,clamp(.94rem,1.25cqw,1.65rem))/1.43 Manrope,Arial,sans-serif; color:#f4e7d9; margin-top:.85em; max-width:var(--measure,100%); }
+.copper { color:#efb78a; }
+.gold { color:#f3d9a4; }
+@supports ((background-clip:text) or (-webkit-background-clip:text)) {
+  .copper,.gold {
+    background-image:linear-gradient(105deg,rgba(253,222,179,.88),rgba(233,165,121,.88) 37%,rgba(254,217,171,.91) 65%,rgba(235,175,137,.91)),url("Baski/Bakir doku.jpg");
+    background-size:auto,128px auto; background-position:center;
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .gold {background-image:linear-gradient(110deg,rgba(255,236,190,.93),rgba(233,197,136,.92) 47%,rgba(255,232,180,.92)),url("Baski/Bakir doku.jpg");}
+}
+.scene-1 .copy { left:5.7%;bottom:5.6%;--width:47%;--title:3.72cqw;--measure:96% }
+.scene-2 .copy { left:5.7%;bottom:5.3%;--width:58%;--title:3.9cqw;--measure:77% }
+.scene-3 .copy { left:54.2%;top:31%;--width:40%;--title:4.6cqw;--measure:98% }
+.scene-4 .copy { left:5.7%;top:37.7%;--width:29.5%;--title:4cqw;--measure:95% }
+.scene-6 .copy { left:5.7%;top:7%;--width:39%;--title:3.6cqw;--measure:95% }
+.scene-6 .copy p { margin-top:.88em; font-size:clamp(1rem,1.45cqw,1.75rem); }
+.scene-6 .signature { color:#fff5de;font:italic 500 1.34em/1 "Cormorant Garamond",Georgia,serif;white-space:nowrap }
+@media(max-width:55em) {
+ .scene .copy { position:static;width:auto; padding:1.55rem 7% 2.35rem; background:var(--panel,#34141a);--title:clamp(2.35rem,7vw,3.7rem);--body:clamp(1rem,2.6vw,1.25rem) }
+ .scene-2,.scene-4,.scene-6 { --panel:#281418 }
+ .scene .copy p {max-width:48ch;}
+ .scene .copy h1,.scene .copy h2 {line-height:1.01}
+ .scene-6 .copy p {font-size:1.07rem}
+}
+@media(forced-colors:active){.copy .copper,.copy .gold {background:none;color:CanvasText}}
+.scene-2 .copy {--title:3.48cqw;--width:59%;--measure:81%}.copy strong {font-weight:600}@media(max-width:55em){.scene-2 .copy{--title:clamp(2.35rem,7vw,3.7rem);width:auto}}
+</style></head><body><main><section class="scene scene-1" aria-labelledby="s1"><img width="1670" height="942" src="Yazisiz kareler/01 - Dal.png" alt="A coffee cherry branch in sunlight against a copper engraving of hills."><div class="copy"><h1 id="s1"><span class="line">A coffee’s destiny</span> <span class="line">is shaped <em class="copper">where it grows.</em></span></h1><p>Long before our first coffee cherry ripens, it draws nourishment from mineral-rich soil. A little farther down the hillside, the cool shade gives the fruit more time to ripen.</p></div></section>
+<section class="scene scene-2" aria-labelledby="s2"><img width="1670" height="942" src="Yazisiz kareler/02 - Iki cekirdek.png" alt="Two unroasted seeds between the two halves of a coffee cherry."><div class="copy"><h2 id="s2"><span class="line">PREMIUM runs</span> <span class="line"><em class="gold">in this bean’s family.</em></span></h2><p>We select each bean at just the right time. Its BLESSED DNA plays a role in the aromas it develops and the amounts of sucrose, trigonelline and caffeine it contains.</p></div></section>
+<section class="scene scene-3" aria-labelledby="s3"><img width="1671" height="941" src="Yazisiz kareler/03 - Kavurucu.png" alt="A copper-fronted roaster releasing dark beans."><div class="copy"><h2 id="s3"><span class="line">Knowing the</span> <span class="line"><em class="copper">perfect profile</em></span></h2><p>Every bean calls for its own roast. We choose the roast profile based on our tests and experience.</p></div></section>
+<section class="scene scene-4" aria-labelledby="s4"><img width="1672" height="941" src="Yazisiz kareler/04 - Ogutucu.png" alt="Roasted beans entering the open hopper of a coffee grinder."><div class="copy"><h2 id="s4"><span class="line">A measured pour</span></h2><p>With <strong>a measured particle size distribution, just the right dose and the water dialed in, your coffee is ready to go.</strong></p></div></section>
+<section class="scene scene-5" aria-label="Packaging"><img width="1672" height="941" src="Yazisiz kareler/05 - Dolum.png" alt="Fine coffee, filter grounds and whole beans flowing into three open EKÜP bags."></section>
+<section class="scene scene-6" aria-labelledby="s6"><img width="1672" height="941" src="Yazisiz kareler/06 - Fincan.png" alt="A copper Turkish coffee cup and three glass-framed EKÜP packages on a stone table."><div class="copy"><h2 id="s6"><span class="line">Premium and</span> <span class="line">approachable <em class="gold">with EKÜP.</em></span></h2><p>All that care, for one perfect cup. <em class="signature">Yours.</em></p></div></section></main></body></html>

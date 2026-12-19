@@ -1,0 +1,120 @@
+EKÜP CINEMA — PROCESS AND FINAL-RITUAL ASSET PROVENANCE
+Created for the October 18, 2026 project revision.
+
+CURRENT ROASTER REVISION — PALE GREEN INPUT BEANS
+The final public/assets/cinema/roaster.png has been replaced with one localized
+built-in ImageGen edit: the hopper now contains pale green unroasted coffee.
+The original machinery composition, lighting and transparent cutout were
+preserved as closely as the editing model allowed; pixel identity is not claimed.
+The original asset remains at work/roaster-original.png outside the public tree.
+No other image asset was changed.
+
+Current generated edit:
+ ~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-53a5ea5f-9e17-4439-94e8-69760c9de6b3.png
+Current size: 1254 × 1254, RGBA, 1,548,114 bytes.
+Current SHA-256: 4f6c20b315cebafcb364f4272802586b15d6bdad7d355aabd922b538e27e0d1a
+Alpha range: 0–255; alpha-zero pixels 47.83%; alpha >= 250 among visible
+pixels 94.97%. Three corners have alpha 0; one corner has alpha 1.
+Visual inspection confirmed pale green hopper contents and the empty collector.
+The roaster generation details farther below describe the preserved original;
+this revision supersedes their final-file hash and bean-color observation.
+
+EXACT LOCALIZED EDIT PROMPT
+Use case: precise-object-edit. Edit target: the supplied photographic coffee-roaster cutout. Make exactly one localized correction: change ONLY the brown roasted coffee beans visible in the top input hopper to naturally pale green, unroasted green coffee beans, with realistic muted sage/beige-green colors and matte unroasted surfaces. Preserve the existing arrangement and volume of those beans. Keep the entire machine, its proportions, camera angle, crop, every metal surface, copper drum, forest-green panels, tubes, gauge, cooling tray, feet, lighting, highlights, contact shading and all other pixels as unchanged as possible. The front cooling tray remains empty. Do not redesign or regenerate the machine. Preserve the genuinely transparent background and clean alpha silhouette. No new objects, no background, no text, no labels, no logo, no additional effects. The sole intended visible change is raw pale-green beans in the top hopper instead of roasted brown beans.
+
+METHOD
+All four images were generated with the built-in image_gen.imagegen tool.
+The imagegen skill was read and followed. No CLI, external image model, stock
+photograph, supplied machine photograph or actual factory CAD was used.
+Each call requested transparent_background: true. The original generated PNG
+was copied byte-for-byte into this project; alpha was preserved without manual
+background removal, image re-encoding, retouching or geometric editing.
+
+These are synthetic photographic-style concept assets. They must not be
+presented as documentary photographs of EKÜP's actual production machinery,
+warehouse, shipment, serving equipment or delivered product. The machinery
+illustrates a plausible coffee process; physical mechanisms are not verified.
+The user has authorized generated demonstration imagery.
+
+ART DIRECTION / LATEST FLOW
+Realistic tactile materials, warm upper-left light, restrained cream/copper/
+olive, transparent surroundings, no captions baked into the art. The shared
+roaster precedes the three preparation-format paths. Homepage animation ends
+at three product packages with an Explore action. Parcel/home delivery and cup
+material belong to the longer Story route. Root supplies coded labels and
+product packaging; this asset task did not edit site code.
+
+VALIDATION ACTUALLY PERFORMED
+Every output was visually inspected in the generation tool's rendered result.
+Pillow inspected each original PNG without editing it. All four are RGBA, with
+alpha spanning 0–255, transparent corners and substantial zero-alpha area.
+Near-opaque subject regions are predominantly alpha 252–253; do not describe
+them as uniformly alpha 255. Smooth/partial alpha is preserved from generation.
+The fully transparent percentage and percentage of visible pixels with alpha
+at least 250 are recorded below. File SHA-256 identifies the exact copied PNG.
+No browser compositing, cross-device visual test or product/factory accuracy
+verification is implied by these checks.
+
+GENERATED ORIGINAL DIRECTORY
+~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/
+
+
+ROASTER
+Final project path: public/assets/cinema/roaster.png
+Generated original: exec-81d0a1c7-aeb8-4792-a7c9-7191983f17fb.png
+Dimensions: 1254 × 1254 pixels
+Format: PNG / RGBA
+Bytes: 1,617,902
+SHA-256: 86addad30379982aef01243eb31cd283cd9361e187aa98127391349889271c5b
+Alpha-zero pixels: 48.27%
+Alpha >= 250 among visible pixels: 94.42%
+Visual inspection: Closed copper/brushed-steel roaster and empty cooling collector; beans are visible in the top hopper. No brand or caption observed; gauge contains instrument markings.
+
+EXACT BUILT-IN GENERATION PROMPT
+Use case: product-mockup. Asset type: photographic transparent PNG cutout for a premium coffee website's scrolling story. Primary request: one real-looking modern artisan coffee roaster and attached round cooling/collector tray assembly, isolated as a complete single object. Camera: three-quarter front view, lens slightly above the assembly, believable product-photography perspective, square composition with the entire machine and its feet inside the frame and generous clear margin. A credible real industrial machine, not a toy: brushed stainless steel cylinder and cooling tray, restrained copper drum face, dark forest-green enamel side panels, analog gauge, small honest bolts and pipes, top funnel hopper with a few real roasted coffee beans visible ONLY in that top hopper. The front drum is closed; the external cooling collector is empty. No cutaway, no exposed interior, no suspended bean, no detached components. Lighting: soft warm upper-left studio key, restrained natural highlights, tangible fine brushed metal, subtle use marks, physically credible material textures. Palette: cream reflected light, copper, steel, muted olive/forest-green. Actual photographic realism, as if captured for an editorial machinery catalog with a professional camera. Background: genuinely transparent alpha, no floor, no room, no colored backdrop, no gradient, no checkerboard painted into the image. Soft contact shading may remain only immediately beneath the physical machine. No logos, no readable text, no labels or lettering, no captions, no diagrams, no sci-fi outlines. Avoid CGI render aesthetics, cartoon, polygon geometry, game asset look, plasticky materials, oversaturated orange, dramatic steam, sparks, surreal machinery.
+
+
+PARCEL
+Final project path: public/assets/cinema/parcel.png
+Generated original: exec-fe3007a4-2be2-4641-a28f-ad5ad95488c2.png
+Dimensions: 1254 × 1254 pixels
+Format: PNG / RGBA
+Bytes: 1,784,795
+SHA-256: 2143da3f11dc0164b46c4a0e4a9daec37c4e94cc93e04b1bdc1be2efc58acd04
+Alpha-zero pixels: 48.71%
+Alpha >= 250 among visible pixels: 96.16%
+Visual inspection: Open kraft box with cream packing paper. No logo, label or text observed. Full Story delivery asset; not the shortened homepage finale.
+
+EXACT BUILT-IN GENERATION PROMPT
+Use case: product-mockup. Asset type: photographic transparent PNG cutout for a premium coffee website's scrolling story. Primary request: one small open natural kraft shipping box with realistic folded flaps and softly crumpled cream packing paper inside, isolated as a complete single object. Nothing else in the box; no coffee package, no loose beans, no decorative props. Camera: three-quarter front view from slightly above, square composition, whole box and all flap tips fully visible with generous clear margin. Authentic corrugated cardboard edges, visible paper fibers, natural folding creases, believable delicate wrinkles in cream tissue/packing paper. Soft warm studio light from the upper left, restrained highlights and realistic small self-shadows. Calm elegant brown kraft and warm cream palette. Actual high-end product photography, tangible photographed paper, no CGI or illustration. Background must be genuinely transparent alpha: no floor, no room, no gradient, no color field, no painted checkerboard. No branding, no text, no label, no shipping sticker, no barcode, no watermark, no decorative ribbon. A very subtle contact shadow may hug the box only; no broad baked backdrop.
+
+
+CUP
+Final project path: public/assets/cinema/cup.png
+Generated original: exec-1d246c68-df5e-4c2e-aa39-772a76e1ebe9.png
+Dimensions: 1254 × 1254 pixels
+Format: PNG / RGBA
+Bytes: 1,556,178
+SHA-256: 873f9e7538771d36b4811b4716031f0031fbaae243c5247b4c83fbb6151b0c05
+Alpha-zero pixels: 52.15%
+Alpha >= 250 among visible pixels: 97.62%
+Visual inspection: Cream ceramic espresso cup, natural crema, matching saucer and walnut tray. No lettering observed. Reserved for the full Story, not the shortened homepage finale.
+
+EXACT BUILT-IN GENERATION PROMPT
+Use case: product-mockup. Asset type: photographic transparent PNG cutout for a premium coffee website's scrolling story. Primary request: one beautiful small warm-cream ceramic espresso cup on its matching ceramic saucer, filled with espresso and a rich natural hazelnut crema, all resting on a small simple natural walnut serving tray. Isolate the complete cup, saucer and tray as one coherent object. Camera: elevated front three-quarter product-photography view, enough above the cup to clearly see the crema, square composition, whole tray and cup handle fully visible with generous clear margin. Authentic tactile ceramic glaze with tiny natural imperfections, realistically porous variegated crema, fine walnut grain and gently rounded tray edge. Quiet warm upper-left studio key light, restrained specular highlights, natural contact shadows within the object. Rich espresso, cream ceramic and walnut brown palette, refined and calm. Genuine photographic realism, as if photographed with a premium product lens; not CGI, illustration, a toy or a game asset. No extra cups, no beans, no spoon, no sugar, no plant, no linen, no smoke, no oversized steam. No logos, text, watermark or readable markings. Genuinely transparent alpha outside the object; no tabletop, room, backdrop, gradient or checkerboard painted into the picture. The tray is the only supporting surface.
+
+
+THREE PREPARATION PATHS
+Final project path: public/assets/cinema/three-paths.png
+Generated original: exec-9aab20bf-2c43-4719-83ff-136028ed216e.png
+Dimensions: 1774 × 887 pixels
+Format: PNG / RGBA
+Bytes: 1,582,879
+SHA-256: 5909ffe7458fb8b13ec476b691b55cc7273968ecfaa1770c4c22796d84597219
+Alpha-zero pixels: 56.45%
+Alpha >= 250 among visible pixels: 90.99%
+Visual inspection: Two whole-bean dosing hoppers and one grinder/fine-ground dosing assembly. Separate transparent gaps; no captions or brand observed. A preparation/format fork after a shared roast; do not describe these as three distinct roasting methods.
+
+EXACT BUILT-IN GENERATION PROMPT
+Use case: product-mockup. Asset type: wide photographic transparent PNG cutout for a premium coffee website, illustrating three product preparation paths after a single shared roasting stage. Primary request: three separate elegant compact commercial stainless coffee dosing-hopper assemblies in one horizontal lineup. All three complete objects are fully visible, equal visual scale, aligned at the same baseline, photographed from the same slightly elevated front three-quarter camera angle. A genuinely transparent gap clearly separates each assembly. LEFT: a clear glass hopper visibly holding roasted whole coffee beans, on a short brushed-stainless dosing base with a small dispensing chute. MIDDLE: a slightly wider clear glass hopper visibly holding roasted whole coffee beans, on its own short brushed-stainless dosing base and chute. RIGHT: a compact realistic burr grinder assembly with a small clear top hopper of roasted beans feeding a closed metal grinder, and a transparent lower dosing chamber visibly filled with finely ground coffee powder. Do not depict three roasters. Do not depict brewing machines or cups. No exposed cutaway internals and no floating beans. Each assembly has restrained muted forest-green enamel, small copper details and a simple low base; industrially credible, refined food-service equipment rather than futuristic devices. Tangible brushed metal, realistic glass refraction, real bean and fine-ground textures. Soft warm studio key light from upper left, consistent across all three, quiet natural shadows and highlights. True editorial product-photography realism, not CGI, illustration, a game render, plastic, polygon art or sci-fi. Wide landscape composition with comfortable outer margins and clear empty separation between assemblies. Genuinely transparent alpha outside each object: no tabletop, room, background, gradient or painted checkerboard. No connecting platform. No logos, labels, text, letters, numbers, captions, watermark or colored signs; website text will be added separately.
+

@@ -1,0 +1,4 @@
+
+
+OCTOBER 21, 2026 — CURRENT TYPOGRAPHY DIRECTION
+User requested that the whole site feel modern and premium rather than entirely Swiss. Cormorant Garamond display headings plus selected italic accents now pair with Manrope for readable modern UI and body text. Warmer cream/espresso/brown, restrained wine accents, calmer spacing and softer corners apply throughout the homepage, film overlays, catalog, dialogs/cart, Brew Guide, FAQ and footer. Active shared style: src/styles/premium.css. The specifically approved dark Paper Dithering CTA is retained. Previous all-Swiss type guidance is superseded by this balanced direction.

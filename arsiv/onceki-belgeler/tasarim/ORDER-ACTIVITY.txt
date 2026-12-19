@@ -1,0 +1,11 @@
+EKÜP demo order activity — 21 October 2026
+
+The bottom-left activity card rotates through fictional order-received and order-dispatched examples, with matching product imagery and a thank-you message. Every card is explicitly labeled DEMO. These are not real orders and are not connected to Shopify.
+
+First display: about nine seconds after the story ends, or after entering the products page. Display duration: 7.5 seconds. Quiet interval after hiding: randomly 28–42 seconds. The card stays available while hovered or keyboard-focused.
+
+Activity pauses during the cinematic story, an open dialog, an open mobile menu, or a hidden browser tab. Closing the card dismisses notifications for that tab's session. No customer data or external events are transmitted.
+
+Future integration: replace demoActivity in src/scripts/activity-notice.js with verified order/fulfillment events. Keep the demo label until real event data is connected.
+
+Checked: production build; recurring order/dispatch text; desktop and mobile placement; no horizontal overflow; hidden while bag dialog is open.

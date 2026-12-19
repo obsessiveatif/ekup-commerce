@@ -1,0 +1,98 @@
+EKÜP USA — V4 open-pouch photographic atlas
+Prepared October 19, 2026
+
+DELIVERABLE AND METHOD
+
+Asset:
+  ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/cinema/pouches-open.png
+
+One built-in image_gen referenced-image edit, transparent_background=true.
+The three local references were visually inspected before submitting the edit.
+No CLI/API fallback, manual raster retouching, resampling, background removal or
+application-code change was used. The generated PNG was copied byte-for-byte to
+the destination, preserving native alpha. All original references remain intact.
+
+PNG: 1774 x 887 pixels (2:1), RGBA, alpha extrema 0–255.
+Fully transparent pixels: 24.62%.
+File size: 2,177,365 bytes.
+SHA-256: 49837edcf60163ef963612c5d864c5e282f21c8179da51940a13e2d519eaf441
+
+Native generated source:
+  ~/.codex/generated_images/01a15143-ba22-7451-9f2f-79106591c19f/exec-8fa6c3bd-8c25-4d6f-89d0-df44e807d0db.png
+
+Referenced images, in tool input order:
+1. ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/espresso.png
+2. ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/filter-whole.png
+3. ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/turkish.png
+
+VISUAL REVIEW
+
+The output contains three separated upright bags with complete open tops and
+visible dark cavities, silver/cream inner lining, rear rims and front lips.
+Espresso is left, Filter is center and MİRAS Turkish is right. Major brand marks,
+warm cream/green/copper identity, product names and the correct 500 g / 250 g /
+100 g weights are retained. The front-view bodies keep a little right-gusset
+depth. No beans, captions, atlas titles or extra objects were added.
+
+The bags have nearly equal visual height; measured opaque heights vary from
+819 to 845 pixels. Normalize draw heights when needed; atlas display size is not
+a claim about physical bag dimensions. Label artwork remains AI-generated and
+is not a pixel-identical production print master. These are illustrative demo
+packages, not actual photographs or final approved physical packaging.
+
+GEOMETRY FOR CANVAS INTEGRATION
+
+All values below are SOURCE-ATLAS pixels, origin at top-left; x increases right,
+y increases down. Bounding rectangles use right/bottom EXCLUSIVE coordinates.
+Measured bounds use alpha >=128 to ignore negligible native edge pixels.
+
+                 Espresso             Filter               Turkish
+Column crop      (0,0,591,887)         (591,0,1183,887)       (1183,0,1774,887)
+Visible bounds   (59,20,563,865)        (641,27,1144,862)      (1226,47,1734,866)
+Visible size     504 x 845             503 x 835             508 x 819
+
+Use the equal-column crops to retain generous safe margins and native edges.
+At alpha >=16 the bounds are (59,20,564,865), (640,26,1145,863) and
+(1225,46,1734,867), respectively. Tiny near-transparent peripheral pixels remain;
+the source has not been cleaned or cropped.
+
+APPROXIMATE MOUTH GUIDES — visually estimated, not segmentation masks
+
+                 Espresso             Filter               Turkish
+Outer rim center (306,74)              (882,87)              (1469,108)
+Outer rim radii  (209,54)              (217,60)              (223,62)
+Dark fill target (300,109)             (877,127)             (1460,149)
+Inner radii      (130,18)              (135,18)              (145,20)
+Front lip at
+center (y)       128                  147                  170
+
+The outer-rim ellipse approximates the full mouth including its lining. The
+smaller dark-cavity ellipse is the more useful bean-entry target. The mouths
+are irregular photographic shapes, so use these as tuning guides, not exact
+occlusion contours. Front/back rim occlusion should follow the photographed
+lip and be reviewed during animation. A single atlas contains both lips; it
+does not already provide separate front/back masks or a sealed-pouch state.
+
+For a crop with top-left (cropX,cropY), subtract that offset from the atlas point,
+then apply the image's drawing scale and destination position. For instance,
+Filter's dark entry target becomes (286,127) in its equal-column crop; Turkish's
+becomes (277,149). Espresso remains (300,109). Radii scale with the image.
+
+An additional reproducible read-only dark-pixel analysis (RGB max <70, alpha
+>=128 within each mouth region) found dominant connected component bounds:
+  Espresso (165,60,424,128)
+  Filter   (729,73,1012,146)
+  Turkish  (1309,89,1612,169)
+These include shadowed inner lining, so their box centers are not equivalent
+to the visually selected bean-entry target.
+
+EXACT BUILT-IN EDIT PROMPT
+
+Use case: precise-object-edit.
+Asset type: one wide transparent PNG sprite atlas for a premium photographic coffee-pouch filling and sealing animation.
+Input images: Image 1 is the Espresso 500 g package identity reference; Image 2 is the South America Filter Coffee Whole Bean 250 g package identity reference; Image 3 is the MİRAS Turkish Coffee 100 g package identity reference. Preserve each package's exact existing EKÜP emblem/wordmark, printed artwork, type hierarchy, colors, patterns and product identity as closely as possible. Do not redesign the brand or combine the labels.
+Create THREE separate upright pouches in one single horizontal row, espresso LEFT, filter CENTER, Turkish RIGHT. All three have the same visual height and an aligned baseline for an animation atlas, despite different real pack sizes. Use a wide approximately 2:1 landscape canvas. Each complete bag belongs inside its own equal-width third, with generous truly transparent gaps between bags and transparent margin above and below. No overlap, no touching, no cropping of pouch edges or mouth. Straight-on frontal body views with minimal side-gusset visibility and a camera only slightly above the front so the open mouth can be seen. Match warm soft studio lighting from upper left, tactile realistic packaging folds and premium editorial product photography.
+The essential edit: EACH POUCH IS CLEARLY OPEN AT THE TOP, ready for filling, NOT heat-sealed and NOT zipped closed. Remove only the sealed top strip; naturally flex the neck into a wide horizontal oval opening. Show a dimensional dark empty interior cavity and a pale cream/silver metallic inner lining, with an identifiable rear rim, side gussets and front lip. The front neck can bow gently outward; the label body stays readable and recognizable. The cavity should be genuinely dark/open, not a flat printed ellipse or a shallow notch. Keep all three mouths similar in perspective and opening scale so a front lip can be animated closed later. No beans, powder, coffee streams or other objects inside, above or around the bags.
+Label invariants: LEFT warm cream Espresso with brown rules and brown/black emblem; retain 'EKÜP', 'ESPRESSO', 'WHOLE BEAN', 'dark chocolate · dried fruit', and '500 g'. CENTER warm cream/olive-green Filter package; retain 'EKÜP', 'FILTER COFFEE', 'SOUTH AMERICA', 'WHOLE BEAN', and '250 g'. RIGHT rich copper-brown patterned MİRAS package with cream mark; retain 'EKÜP', 'ENERGY · ESPRESSO · ENJOY', 'MİRAS' (dotted capital İ), 'TURKISH COFFEE', 'FINELY GROUND', '100% ARABICA', and '100 g'. No new label copy, captions, atlas column titles, annotations, arrows, rulers, watermarks or extra logos.
+Output must be a genuine transparent-background PNG with clean alpha around each separate pouch, not a photo of bags on a surface, not a black/white/gradient background, not a rendered checkerboard and no broad glow/shadow halo in the transparent gaps. Keep only the package pixels including its inner cavity. Photoreal texture, no cartoon or game-render appearance.
+

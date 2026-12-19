@@ -1,0 +1,12 @@
+{
+  "sha256": "fcd83a87b560a974e5ef5b42a73682dd947ed927f8a3b0912a3d233a27d877c0",
+  "embeddedFilesByteIdentical": 29,
+  "inlineScriptsSyntaxValid": 3,
+  "completeHtmlDocument": true,
+  "allDeclaredAssetsPresent": true,
+  "standaloneBundle": true,
+  "filenamePreservingRoutes": true,
+  "restrictedHistoryFallback": true,
+  "contentSecurityPolicyBlocksOutgoingConnections": true,
+  "browserFileRendering": "not verified; browser URL policy disallows file:// navigation"
+}

@@ -1,0 +1,28 @@
+EKUP FLOW MEDIA DELIVERY — 2026-10-21
+
+Scope: supplied four Flow MP4 clips assembled for scroll-controlled presentation. No application files changed.
+
+Outputs in outputs/ekup-demo/public/assets/film/
+- ekup-flow-story.mp4: 1280×720, 10,186,937 bytes.
+- ekup-flow-story-mobile.mp4: 960×540, 4,949,801 bytes.
+- poster.webp: actual first encoded frame; 1280×720.
+- final.webp: actual final encoded frame (947), 39.458333 seconds; 1280×720.
+- chapters.json: media details, SHA256, source provenance, transitions and non-overlapping text-overlay chapter ranges.
+
+Both movies: 39.5 seconds, 948 frames, 24 fps, H.264 / yuv420p, no audio, fixed GOP 12 (0.5 seconds), no B frames, faststart. Desktop CRF 21, mobile CRF 23. Full original landscape composition retained.
+
+Editing: clean cut at 10s where cherry framing already matches. Two 0.25s dissolves at 19.75–20s and 29.5–29.75s because source camera scale changes. No creative content trimmed. Filter boundary rounding is normalized with a one-frame final-image extension. Nominal source placement timings are recorded separately from non-overlapping overlay chapters.
+
+Overlay chapters: 0–10 / 10–19.875 / 19.875–29.625 / 29.625–39.5 seconds.
+
+Verification: MP4 atoms parsed to verify dimensions, cadence, frame count, duration, only-video track, moov-before-mdat and 12-frame keyframe spacing. Both movies decoded completely (948 frames each) with -xerror / -err_detect explode; no decoder errors. Source/junction/final contact sheets visually inspected. No browser playback or seek-performance claim is made; browser testing belongs to app integration.
+
+Visual source limitations retained: AI-generated machine geometry/scale and label details change through the supplied clips. The fill shot visually depicts brown streams from all three grinder-like machines, including the bag labeled whole-bean espresso. Do not use this footage as a literal manufacturing demonstration or assert all depicted outputs are correct whole-bean/ground paths without replacement footage. Packaging text is already baked into the supplied footage; website overlays remain independently editable.
+
+Audit files in work/flow-media/
+- source-metadata.json / source-files.json
+- encode-command.json / encode-log.txt
+- output-verification.json / decode-verification.json
+- ekup-flow-story-decode.txt / ekup-flow-story-mobile-decode.txt
+- sources-contact-sheet.jpg / junctions-before.jpg / final-contact-sheet.jpg
+- inspect_mp4.py

@@ -1,0 +1,89 @@
+{
+  "assets": [
+    {
+      "name": "cherry-open.png",
+      "source": "~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-8a9cc217-1c5a-46f1-a811-c87aedc9e9bd.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparent_pct": 50.9,
+      "near_opaque_pct_of_visible": 96.54,
+      "substantive_bounds": [
+        149,
+        61,
+        1153,
+        1177
+      ],
+      "bytes": 1909264,
+      "sha256": "0f0c76ff7eac538c4a0de7ffdd8b0811fc7108bbeddef9388db5c2bcb54b1d22"
+    },
+    {
+      "name": "green-bean.png",
+      "source": "~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-1efec3f3-5497-47bb-8f36-1669cff8415a.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparent_pct": 67.44,
+      "near_opaque_pct_of_visible": 96.18,
+      "substantive_bounds": [
+        359,
+        91,
+        981,
+        1170
+      ],
+      "bytes": 1317698,
+      "sha256": "4b7c1ca0be4ae6a3df21c8a7a86ad706294abc1ed8506afb051876a6a93b475b"
+    },
+    {
+      "name": "roasted-bean.png",
+      "source": "~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-6713de84-98d2-4d14-938a-b23e35f57407.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparent_pct": 67.06,
+      "near_opaque_pct_of_visible": 97.38,
+      "substantive_bounds": [
+        356,
+        89,
+        991,
+        1173
+      ],
+      "bytes": 1471689,
+      "sha256": "2611cc342a616a38e6cd405e0d8138619a6da6b72ea409060259807535a3134a"
+    }
+  ],
+  "green_roasted_alpha_silhouette_iou": 0.9797103551275844
+}

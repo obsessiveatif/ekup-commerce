@@ -1,0 +1,26 @@
+EKUP PHOTOGRAPHIC BRANCH — ASSET PROVENANCE
+October 18, 2026
+
+Public asset: public/assets/cinema/branch.png
+Source: existing generated public/assets/origin.png (see docs/scene-assets.txt).
+Tool: built-in image_gen.imagegen, referenced-image edit, transparent_background true.
+Generated original:
+~/.codex/generated_images/01a1513e-6367-7af3-bcef-d6191fb7b0f2/exec-14f44fb0-4048-46a7-8187-cb9f0fb0120d.png
+
+Edit brief summary (not a verbatim prompt log): isolate the existing photographic
+coffee branch, cherries, leaves and blossoms on true transparent alpha. Retain the
+source's tactile photographic character and warm lighting. Remove its backdrop;
+keep a clean cutout with no text or CGI styling. No additional stock photograph
+or documentary EKUP farm image was used. Original output copied into the site.
+
+The opened cherry was subsequently derived from this branch reference; its seed
+was isolated, and that same seed was edited into its roasted form. Exact prompts
+and hashes for that lineage are in CINEMA-BEAN-ASSETS.txt. Matching source shapes
+and shared light support visual continuity; generation is not exact pixel identity.
+
+This is generated photographic-style demo imagery, not a photograph of an EKUP
+farm or verified botanical/production record. Canvas motion is photographic layer
+compositing, not new camera angles recovered from a 3D scene or AI video synthesis.
+
+File checks: 1536 x 1024, RGBA; alpha (0, 254).
+SHA-256: c58450a4acf8cf9f75ea2138bc24e9007872fc1f134b826481fa02dd57797037

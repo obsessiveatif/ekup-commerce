@@ -1,0 +1,76 @@
+EKÜP USA — V4 whole-bean dispenser asset
+Prepared October 19, 2026
+
+DELIVERABLE
+
+  ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/cinema/dispenser-front.png
+
+PNG: 1254 x 1254, RGBA, true alpha extrema 0–255.
+Size: 1,094,702 bytes.
+SHA-256: 7800a6f2b74ba539d252518bb9aebaed3d1e02a51c9ebcb8c7d6d2e8419a4af3
+
+METHOD / SOURCE
+
+One built-in image_gen referenced-image edit with transparent_background=true.
+Source image was visually inspected before the call:
+  ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/cinema/preparer-front.png
+Reference SHA-256:
+  4d6ae25b9db678c6966d55061ab7e1b0e42b25f6a2b3fbda1b902a16d49456f4
+
+Native generated output:
+  ~/.codex/generated_images/01a15143-ba22-7451-9f2f-79106591c19f/exec-69669011-0a77-4588-9a03-5549423b62b6.png
+
+Selected output was copied byte-for-byte. No CLI/API fallback, manual pixel edits,
+resizing, background removal or application-code changes were made. Reference
+and generated originals remain intact.
+
+INTENT AND VISUAL CHECK
+
+The whole-bean product lanes need dispensing/packing without an implied grinding
+step. The edit replaces the green middle body and prominent copper grinding dial
+with a simple blank stainless sealed dosing module. The hopper remains visibly
+open/lidless with whole roasted beans. Hopper collar, small copper collar accent,
+downward nozzle, support legs, feet, camera and warm photographic lighting remain
+closely aligned. No text, labels, screens or extra objects were added.
+
+This is a generated illustrative weigh-and-dose dispenser concept. It is not an
+actual photograph, verified machine specification, CAD model or evidence of the
+brand's precise equipment. A blank stainless exterior does not establish a real
+internal mechanism; the animation and educational copy must make the intended
+whole-bean dispensing route clear.
+
+ALIGNMENT MEASUREMENTS
+
+Same full 1254 x 1254 canvas; no rescaling needed.
+All source-pixel boxes use right/bottom exclusive coordinates.
+
+                                  Reference             Dispenser
+Alpha >=128 visible bounds        (297,54,955,1203)      (296,51,958,1203)
+Opaque hopper span at y=175       x297..954             x296..956
+Dark nozzle outlet bounds         (563,1005,690,1042)    (562,1005,690,1042)
+Outlet center                     (626.5,1023.5)         (626,1023.5)
+Outlet ellipse radii              (63.5,18.5)            (64,18.5)
+Lowest substantial opaque y       1202                  1202
+
+Dark outlet bounds were measured read-only using the dominant connected pixels
+with RGB max <40 and alpha >=128 inside x550..709, y990..1049. These are practical
+animation anchors, not perfect photographic segmentation masks.
+
+Recommended existing hopper-entry center is approximately (626,177), with a
+horizontal brim half-width about 330. The beans rise above that brim, so entry
+occlusion should continue using the hopper/bean artwork rather than pretending
+the pile is an empty cavity. No new hopper mask is supplied.
+
+The edit preserves alignment within approximately 1–3 pixels on sampled outer
+edges; it is not pixel-identical outside the changed body. Nozzle position changes
+by only 0.5 pixel in the measured horizontal center, and its vertical center and
+bottom baseline are unchanged. Verify composited edge/occlusion behavior in use.
+
+EXACT BUILT-IN EDIT PROMPT
+
+Use case: precise-object-edit.
+Asset type: aligned photographic machine sprite for a coffee filling animation.
+Edit ONLY the central motor-like body and its large circular copper grind-adjustment dial in the supplied machine image. Replace that entire middle green/copper adjustment housing with a simple sealed STAINLESS STEEL WEIGH-AND-DOSE DISPENSING MODULE for WHOLE COFFEE BEANS: a clean flat blank brushed/polished stainless front panel, no round adjustment wheel, no grinding knob, no grind scale, no dial, no exposed burrs, no motor vents, no text, no labels or logos. Its functional appearance is a controlled whole-bean dispenser/weigh hopper, not a grinder.
+Preserve EVERYTHING ELSE as exactly as possible: the same square canvas, overall framing and source-pixel alignment; the silhouette and outer dimensions of the module; the same camera's straight-on front view; the open transparent glass hopper, its truly lidless visible brim, all piled roasted beans and their arrangement; hopper collars; the small existing copper accent at the hopper collar; the centered downward metal dispensing nozzle and dark outlet at exactly the same location and size; both side supports/legs, bolts and rubber feet; original light direction, warm reflections, shadows on the object and photographic material detail. Do not move, rotate, rescale, redesign or crop the machine. Preserve the clear open hopper mouth so beans can fall into it. Keep the replacement central housing within the same outline, the nozzle's center aligned beneath the hopper, and the current feet baseline.
+The ONLY visible change should be that the middle housing becomes a flat-fronted simple stainless sealed weighing/dosing module and the large copper grinding dial disappears. Nothing is dispensing yet. No falling beans, powder, extra objects, screens, buttons or decorative components. Exact original transparent background with true alpha, no colored/white/black/gradient backdrop, no floor or shadow halo. Photorealistic studio machinery cutout, not a 3D/game illustration. No captions, added text, watermark or frame.
+

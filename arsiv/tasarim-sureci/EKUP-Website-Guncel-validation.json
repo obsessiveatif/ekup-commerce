@@ -1,0 +1,19 @@
+{
+  "sha256": "954f9dd1c7eeebd26f2b524909eef3ff2eefe8b15481e0f72181ddcd1c3fc731",
+  "embeddedFilesByteIdentical": 20,
+  "inlineScriptsSyntaxValid": 3,
+  "completeHtmlDocument": true,
+  "allDeclaredAssetsPresent": true,
+  "standaloneBundle": true,
+  "filenamePreservingRoutes": true,
+  "restrictedHistoryFallback": true,
+  "contentSecurityPolicyBlocksOutgoingConnections": true,
+  "embeddedVideoVariants": 2,
+  "browserFileRendering": "not verified: browser tool disallows file:// URLs",
+  "mediaValidation": {
+    "images": 12,
+    "fonts": 6,
+    "videos": 2
+  },
+  "zipIntegrity": "passed"
+}

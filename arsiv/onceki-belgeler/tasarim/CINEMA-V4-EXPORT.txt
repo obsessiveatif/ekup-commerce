@@ -1,0 +1,61 @@
+EKÜP CONTINUOUS STORY V4 — OFFLINE FILM EXPORT
+2026-10-19
+
+DELIVERABLE
+~/Documents/Codex/2026-10-18/974382/outputs/EKUP-CONTINUOUS-STORY-V4.mp4
+
+1280 x 720 pixels; 24 frames per second; 912 video frames.
+36 seconds of animated progression plus a 2-second final hold = 38 seconds total.
+H.264 (libx264), yuv420p, CRF 20, medium preset, MP4 fast-start.
+One video track; no audio track. File size: 7,087,300 bytes (6.76 MiB).
+No earlier export was overwritten. No application code changed for this export.
+
+WHAT THIS FILM CONTAINS
+The finalized V4 shared renderPhotoFrame compositor, sampled linearly from
+progress 0 to HERO_END=0.745. The exporter renders 864 animated frames followed
+by 48 additional frames held at the final product composition. The final frame
+of the animated section also lands on HERO_END.
+
+This is the Canvas film only, without website navigation, HTML copy, buttons,
+scroll input, globe loader or other interface. It uses the same 2.5D photo-layer
+composition and deterministic choreography as the website, with 14 local image
+assets. It is not an AI-generated video and uses no AI frame interpolation.
+Some source images were generated/edited with imagegen; animation frames are
+drawn locally by code, then encoded by FFmpeg.
+
+REPRODUCTION COMMAND
+Working directory:
+~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo
+
+~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node tools/export-cinema.mjs --output ~/Documents/Codex/2026-10-18/974382/outputs/EKUP-CONTINUOUS-STORY-V4.mp4 --duration 36 --hold 2
+
+Runtime observed: Node 24.19.0, @napi-rs/canvas 1.0.11, FFmpeg 6.0 from
+ffmpeg-static 5.3.0. Export completed in 17.4 seconds. Dependencies remained in
+the separate work/media-render runtime. No new dependencies were installed.
+
+VERIFICATION
+- FFmpeg decoded every video frame to the null sink with -xerror and
+  -err_detect explode: exit code 0, frame=912, progress=end, no errors.
+- MP4 structure independently checked: moov begins at byte 32, before mdat at
+  byte 11,438. This confirms fast-start placement, not merely an encoder flag.
+- MP4 header confirms 38-second duration, 1280 x 720 dimensions, 912 samples
+  and exactly one track with handler "vide"; no audio track exists.
+- Compositor and exporter hashes were recorded before rendering and compared
+  afterward; both source files stayed unchanged during this export.
+- The parent's existing V4 contact audit was not duplicated. No new contact
+  sheet was necessary for this encoding verification.
+
+SHA-256
+Film:
+c6a78e8fee15ab8916ddcff52934231303ebfc781a462288966a00f1a8de459c
+
+src/scripts/photo-compositor.js:
+2430213521f5a7acc7d5a346b34252dd77cf7d568d28fc4ba99bf098a97d35f0
+
+tools/export-cinema.mjs:
+4b406f6dc96e13e85010cd68b76b97c182d3825040f8d7b0451a114007a3fe04
+
+Machine-readable verification was saved separately in:
+~/Documents/Codex/2026-10-18/974382/work/v4-export-verification.json
+
+Post-export UI-only correction: added width/height aliases to returned hit/product rectangles so DOM Explore placement and machine hit testing use correct bounds. Canvas drawing operations did not change. Final compositor SHA-256: bb9361b1941dac684a41ef22b7d12cd765b26e50bed159655bdc9765653fccd5

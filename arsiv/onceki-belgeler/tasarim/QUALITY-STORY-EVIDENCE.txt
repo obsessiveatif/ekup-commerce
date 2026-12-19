@@ -1,0 +1,439 @@
+EKÜP USA — A concise story of coffee character
+Research and copy revision: October 18, 2026
+Scope: photography / transparent-PNG cinema; sparse premium copy.
+Refresh: primary sources revisited and all four extracted US product PDFs plus the
+existing Turkish About page checked again for the user's premium/value question.
+
+RECOMMENDED OPENING
+
+Hero headline: Great coffee starts long before the roast.
+Positioning (use elsewhere, not another hero paragraph): Premium. Within reach.
+Origin / availability line: Roasted in Turkey. Stocked in the U.S.
+Story invitation: What makes a cup distinctive.
+
+The origin line is supported by all four supplied package artworks and the user's
+confirmation of US-held stock. It distinguishes roasting location from agricultural
+origin. It is not a promise that an individual order ships from Turkey, a delivery
+deadline, or a claim about Turkish-grown beans. “Premium. Within reach.” is brand
+positioning; a measured quality or price comparison still requires evidence.
+
+WHAT CAN MAKE THIS A CREDIBLE PREMIUM STORY
+
+Use the research to explain the attributes worth paying attention to, then use
+actual EKÜP product statements to identify this offer. The strongest supported
+combination is Turkish roasting/packing, distinct package-stated sensory profiles,
+MİRAS's Arabica composition and Turkish preparation, and US-held inventory.
+Those are concrete reasons to explore the range. They do not yet prove that this
+brand outperforms equivalent US offerings or has a lower delivered price.
+
+SCA's current definition of specialty emphasizes recognizable distinctive attributes
+and the value people place on them, including sensory characteristics and documented
+origin/production information. This is useful editorial guidance: make character
+specific and legible. It is not an SCA endorsement or specialty certification of
+EKÜP, and “premium” should not be quietly upgraded to a verified grade. Source R8.
+
+EVIDENCE LEVELS — KEEP THESE DISTINCT
+
+A. Directly verified IN THE SUPPLIED ARTWORK, not independently audited production:
+   All four SKUs: roasted and packed in Turkey using imported coffee beans.
+   MİRAS: finely ground, 100% Arabica, 100g, Turkish preparation positioning.
+   Drip whole/ground: South America, 250g, forest fruits/vanilla, medium body/acidity.
+   Both Drip PDFs explicitly carry small-batch roasting wording; this is usable as
+   a product-specific supplied claim, not evidence that batch size causes quality.
+   Espresso: whole bean, 500g, dark chocolate/dried fruit, medium body/acidity.
+B. User-confirmed operation: stock will be held in the United States.
+C. General research: variety/environment, immature-bean defects, roast profile and
+   aroma/storage can influence the sensory result. No study here tested EKÜP.
+D. Unestablished: cultivar/farm/altitude/mineral content; selective picking or sorting
+   in this supply chain; an optimized roast profile; exact freshness/quality scores;
+   superior suppliers; superior chemistry; lower costs or prices versus US rivals.
+
+TURKISH PRODUCTION VALUE — A SPECIFIC ROLE IN THE STORY
+
+1. Production connection: “Roasted and packed in Turkey.” This is the clearest
+   EKÜP-specific bridge from general origin/selection education into the roast scene.
+   Use it as a short geographic eyebrow beside “Character, brought into focus.”
+2. Preparation heritage: MİRAS represents the fine grind and cezve ritual associated
+   with Turkish coffee. UNESCO recognizes that preparation/social tradition. The
+   recognition concerns a cultural practice, not these beans, a brand endorsement,
+   a growing origin, a guaranteed roast level, or all three product families. B1.
+3. Consumer offer: three preparation families and distinct sensory profiles, with
+   inventory held in the US. The website can make the unfamiliar ritual welcoming
+   and the product choice clear without claiming to introduce premium coffee to an
+   otherwise uninformed American market.
+4. Economic value: the user's Turkish sourcing/production advantage remains a
+   business hypothesis. Validate factory price, freight/import/storage, fees and
+   comparable delivered retail pricing before presenting a quantified saving.
+
+Optional short Turkish-specific line: “Turkish roots. Three everyday rituals.”
+Preferred factual line: “Roasted in Turkey. Stocked in the U.S.”
+Avoid “Turkish beans,” “Turkey's mineral-rich coffee soils,” “world's best beans,”
+or “better than American coffee.” The attachments explicitly identify imported beans.
+
+The existing ekupcoffee.com About page, currently branded E³ Coffee, supports a
+Bursa-based accessibility/roasting narrative but describes selected 100% Arabica and
+a different 1000g espresso range. Its low-acidity/high-body/hazelnut and freshness
+claims must not migrate to the new 500g US espresso or the entire EKÜP range. The
+shared geography is not evidence of the same SKU, company ownership, supplier terms
+or quality-control system. Reference P2.
+
+SIX-CHAPTER COPY / STORY MATRIX
+
+Only the headline and supporting line need to be visible. Optional facts can appear
+on deliberate hover/tap, never as another wall of text. Headlines are at most seven
+words; supporting lines at most twelve; optional facts at most thirty-five.
+This is an educational story about the choices that create coffee character. It
+must not silently become an assertion that EKÜP performs every practice shown.
+
+01 — VARIETY
+Headline: Character begins in the seed.
+Supporting: Different varieties carry different sensory potential.
+Optional fact: Coffee genetics influence flavor potential. Variety is one part of
+quality, alongside growing conditions and everything that happens after harvest.
+Image / motion: A tactile macro seed or green-bean cutout, revealed slowly within
+the cherry. Use photographic detail rather than an atom diagram.
+Factual scope: General variety-level potential; no EKÜP cultivar has been supplied.
+MİRAS's 100% Arabica label describes species composition, not a named cultivar or
+an independently established quality grade. Source R1.
+
+02 — GROWING ENVIRONMENT
+Headline: Place leaves an impression.
+Supporting: The same variety can taste different across growing environments.
+Optional fact: In World Coffee Research’s international trial, some varieties
+performed consistently; others responded more strongly to location. Place matters,
+but no country guarantees a better cup.
+Image / motion: Photographic leaves, fruit, light and growing landscape; controlled
+parallax with a large area of quiet space. A small “Growing origins” eyebrow prevents
+the Turkish roasting introduction from being mistaken for a Turkish-farm claim.
+Factual scope: Genetics interact with environment; the study also identifies
+post-harvest and evaluator variation. No confirmed farm, soil, elevation or climate
+profile exists for these SKUs. Source R1.
+
+03 — RIPENESS / SELECTION
+Headline: Ripeness is worth selecting for.
+Supporting: Immature beans can bring unwanted green notes into the cup.
+Optional fact: Researchers found that pale quaker beans from immature seeds could
+shift aroma and flavor toward green notes. The effect depended on the beans and
+their concentration.
+Image / motion: A few ripe cherry cutouts resolve into a detailed seed, with
+restrained depth and light. Do not invent documentary footage of EKÜP hand-sorting.
+Factual scope: A specific experimentally observed defect effect, not “every green
+cherry ruins a cup.” Selective harvesting and defect-removal practices remain
+unconfirmed for EKÜP. Source R2; qualification from R3 and R6.
+
+04 — ROAST BALANCE
+Headline: Character, brought into focus.
+Supporting: Roast color and timing shift sweetness, acidity, fruitiness, and bitterness.
+Optional fact: Across eight studies, darker or longer roasts generally increased
+bitterness and reduced fruitiness, acidity, and sweetness. Roasting choices shape
+which qualities stand forward.
+Image / motion: A green bean transitions into richly detailed roasted coffee;
+one controlled change of warmth, texture and movement, rather than flames.
+Factual scope: Roast choices can emphasize or reduce sensory attributes. Do not
+claim EKÜP has a uniquely optimized profile, preserves every origin note, or uses
+an inherently superior “slow roast.” No measured profile has been supplied. Source R4.
+Optional brand eyebrow here: ROASTED IN TURKEY. This is established by P1 and gives
+the cinematic roast a truthful Turkish connection without adding another paragraph.
+
+05 — AROMA PROTECTION
+Headline: Aroma is worth protecting.
+Supporting: Packaging and storage influence how coffee’s aroma changes.
+Optional fact: A study of opened whole-bean packages measured different rates of
+aroma change across storage methods. Protecting flavor continues after roasting
+and after opening.
+Image / motion: Roasted-bean macro resolves into the actual pouch; premium material,
+seal and label detail, with light rather than fake visible aroma molecules.
+Factual scope: Packaging/storage are quality-preservation variables. The source
+measured chemical aroma indicators after opening whole-bean packs, not EKÜP shelf
+life, shipment freshness or consumer liking. Source R5.
+Resting fact, if opened on demand: “Roasted beans gradually release carbon dioxide;
+the rate depends on the roast and grind.” Source R7. Do not assign a universal rest
+period or depict international transit as beneficial aging.
+
+06 — THREE PREPARATION BRANCHES
+Headline: Three expressions. Find your ritual.
+Supporting: Turkish, filter, espresso. Choose the ritual that feels like yours.
+Optional fact: Roast shapes flavor; grind prepares coffee for a method. MİRAS is
+finely ground, drip comes whole or ground, and espresso arrives as whole beans.
+Image / motion: Three photographic preparation branches resolve into three actual
+package families: MİRAS / Drip / Espresso. Finish with “Explore the coffees.” This
+is the hero's endpoint; the longer Story route may continue through home and cup.
+Factual scope: Preparation family, grind format and roast profile are different
+attributes. The artwork supports these three families and four SKUs; whole/ground
+must remain available as Drip variants. No three-machine quality hierarchy follows.
+“Three expressions. One standard.” is a possible marketing intention, but no shared
+measured QA standard has been documented; the recommended line avoids implying one.
+Sources P1 and B1.
+
+ON THE PACKAGE REVEAL
+MİRAS: Turkish coffee. 100% Arabica.
+Drip: Forest fruits. Vanilla.
+Espresso: Dark chocolate. Dried fruit.
+CTA: Explore the coffees.
+
+These sensory notes are printed on the supplied US package artwork; they are not
+the agent's tasting results. Keep them attached to the correct product. Do not
+borrow hazelnut/low-acidity claims from the old website. No MİRAS flavor-note set was
+supplied. All four retail products are already roasted; packaging does not precede
+roasting in the story. Grinding is a change of particle size, not another roast.
+
+EDITORIAL DIRECTION
+
+The difference being explained is sensory character, not national superiority:
+potential in the seed, response to place, maturity, roast decisions, aroma retention,
+and a recognizable profile. Avoid generic “bean to cup” procedural copy, dose/time
+recipes, enormous educational paragraphs, and claims that steam creates espresso.
+Use one photographic focal object per chapter with a short sentence beside it.
+
+Keep these verification notes in the project documentation. The main page can be
+confident and sparse without “unverified” badges or research disclaimers. If a fact
+is not established for EKÜP, state it as general coffee education, or omit the claim;
+do not convert a general research result into “our superior process.”
+
+PRIMARY EVIDENCE AND PRECISE LIMITS
+
+R1 — World Coffee Research, “Evaluating cup quality in global arabica variety trial
+reveals complex interaction between genetics and environment,” June 10, 2024.
+Primary research organization's report of its international trial. Evaluation covered
+10 varieties across seven origins over 2021–2023, with Q graders from 57 companies.
+Findings support different sensory potential and different responses to growing
+environment; processing, storage, roasting, harvest year and evaluator preferences
+also introduce variation. Supports chapters 1–2, not a country/soil quality ranking.
+https://worldcoffeeresearch.org/news/2024/cup-quality-gxe-imlvt
+
+R2 — Rabelo et al., “Impacts of quaker beans over sensory characteristics and volatile
+composition of specialty natural coffees,” Food Chemistry 342 (2021), 128304.
+Primary experiment adding three quaker color groups at seven concentrations to a
+natural Arabica coffee. Its reported sensory effects included green/immature notes.
+Effects depended on color group and concentration; in the reported comparison,
+negative effects appeared from seven quakers among 65 beans, not from every isolated
+defect. This is evidence that selection can matter, not a universal rejection rule.
+Publisher abstract and results excerpts were accessible through web indexing; direct
+DOI opening was intermittently unavailable. Do not imply a full-text review.
+https://doi.org/10.1016/j.foodchem.2020.128304
+
+R3 — “Chemical Composition and Sensory Quality of Coffee Fruits at Different Stages
+of Maturity,” Agronomy 13(2), 341 (2023).
+Useful constraint on the ripeness story: its three evaluated ripe stages showed no
+significant differences in sensory attributes or total score. This prevents the
+overstatement that a progressively darker/redder cherry must taste better. Publisher
+abstract/results were available through web indexing; direct page/PDF failed.
+https://www.mdpi.com/2073-4395/13/2/341
+https://doi.org/10.3390/agronomy13020341
+
+R4 — Münchow, Alstrup, Steen and Giacalone, “Roasting Conditions and Coffee Flavor:
+A Multi-Study Empirical Investigation,” Beverages 6(2), 29 (2020).
+Primary sensory research across eight studies. Both roast color and timing affected
+flavor; color was the stronger predictor. Longer/darker roasting tended toward more
+bitterness and less acidity, fruitiness and sweetness. Timing still mattered at the
+same color. Supports deliberate profile choices, not an automatic light-roast or
+slow-roast quality hierarchy. Publisher full PDF inspected, including abstract and
+methods. This is sensory evidence, not just inference from chemical composition.
+https://doi.org/10.3390/beverages6020029
+https://mdpi-res.com/d_attachment/beverages/beverages-06-00029/article_deploy/beverages-06-00029.pdf
+
+R5 — Smrke et al., “Effects of different coffee storage methods on coffee freshness
+after opening of packages,” Food Packaging and Shelf Life 33 (2022), 100893.
+Primary experiment comparing four storage/reclosure methods for whole roasted beans.
+GC/MS aroma indices changed at different rates; the findings aligned with headspace
+oxygen/CO2 changes. It did not establish EKÜP's unopened shelf life or give an EKÜP
+sensory panel result. University repository abstract and indexed paper text inspected.
+https://digitalcollection.zhaw.ch/items/48122922-c9a1-49de-94f8-1d74c0d33c5c
+https://doi.org/10.1016/j.fpsl.2022.100893
+
+R6 — Carvalho et al., “Does the presence of defective beans in Arabica healthy coffee
+beans affect the sensory perception and acceptance of coffee beverages?” Journal of
+Sensory Studies (2023), e12873.
+Counterbalance to simplistic defect claims: consumers detected changes from added
+black/green/sour beans at a threshold in the tested samples, but acceptance was not
+significantly reduced. Sensory difference and consumer preference are not identical.
+Publisher abstract inspected through search results.
+https://doi.org/10.1111/joss.12873
+https://onlinelibrary.wiley.com/doi/10.1111/joss.12873
+
+R7 — Smrke et al., “Time-resolved gravimetric method to assess degassing of roasted
+coffee,” Journal of Agricultural and Food Chemistry (2018).
+Primary measurements of gas release from roasted coffee support the dependence of
+degassing on roasting/grinding. Resting is a brewing/packaging variable, not proof
+that ever-older coffee improves or that an imported bag is at its ideal age. University
+repository abstract revisited; no new claim of full PDF review is made.
+https://digitalcollection.zhaw.ch/items/4789f6f9-a182-4840-a313-54a3e8445aec
+https://doi.org/10.1021/acs.jafc.7b03310
+
+R8 — Specialty Coffee Association, “What is Specialty Coffee,” current official
+definition page, revisited October 18, 2026.
+The definition issuer treats distinctive attributes and attributed value as central;
+it includes sensory and informational dimensions and acknowledges different customer
+preferences. Supports an attribute-led premium story, not an EKÜP grade or approval.
+https://sca.coffee/what-is-specialty-coffee
+
+P1 — Supplied US package artwork, visually inspected in work/packaging-audit.md.
+100gr_türkkahvesi_abd_doypack-2.pdf: MİRAS, finely ground, 100g, 100% Arabica.
+250gr_çekirdej_filtrekahve_abd_flatbottom-2.pdf: whole-bean drip, 250g, South America;
+forest fruits/vanilla; medium acidity/body; small-batch wording.
+250gr_öğütülmüş_filtrekahve_abd_flatbottom-2.pdf: ground drip, same notes and size.
+500gr_espresso_ABD_flatbottom-2.pdf: whole-bean espresso, 500g; dark chocolate/dried
+fruit; medium acidity/body. No espresso or drip species/blend claim is established.
+All four explicitly state roasting/packing in Turkey using imported coffee beans.
+These files are primary brand materials, not independent sensory certification.
+Extracted text rechecked directly in work/packaging/turkish100.txt,
+filter250-whole.txt, filter250-ground.txt and espresso500.txt; the earlier visual PDF
+audit remains the layout/context check. Manufacturer is Galata Kahve Sanayi ve
+Ticaret Limited Şirketi, with a Nilüfer/Bursa address. This does not establish that
+EKÜP owns the roasting plant or uses a unique supplier network.
+
+P2 — Existing Turkish website's About page; brand-authored primary material, not
+independent product research. Existing extracted body rechecked October 18, 2026.
+It describes E³ Coffee, Bursa-based Burak İzgi Enerji San. ve Tic. A.Ş., Turkish
+roasting and everyday accessibility; its featured product is Espresso Barista
+Selection 1000g. This differs from the supplied EKÜP US artwork and is not a source
+for missing US SKU composition, flavor, acidity/body or freshness specifications.
+https://ekupcoffee.com/about-us-3/
+
+B1 — Preparation distinctions, for animation accuracy rather than more homepage text.
+UNESCO's official Turkish-coffee heritage description supports finely ground coffee
+prepared in a pot. SCA's espresso material describes extraction with hot water under
+pressure. Filter brewing has its own branch; it should not be routed through an
+espresso portafilter. Steam for milk is separate from espresso extraction. The
+consumer's machine alone does not establish the quality of the supplied coffee.
+https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645
+UNESCO's accompanying article explicitly distinguishes the preparation method from
+coffee being produced in Türkiye. Its heritage summary supports fine grinding,
+pot preparation and social meaning; it does not certify agricultural or brand quality.
+The article was accessible in this refresh; the main inscription page's automated
+text rendering was limited, so no new full-page reading claim is made for that page.
+https://www.unesco.org/en/articles/turkish-coffee-not-just-drink-culture
+https://sca.coffee/sca-news/25-magazine/issue-3/defining-ever-changing-espresso-25-magazine-issue-3-zyx36
+
+BACKOFFICE EVIDENCE REQUIRED FOR STRONGER EKÜP CLAIMS
+
+No reviewed study establishes EKÜP-specific superiority, extra minerals, superior
+Turkish soil, a special supplier advantage, uniquely favorable molecules, better
+roasting than US competitors, greater freshness, or lower like-for-like prices.
+Both “premium because Turkish” and “American beans are inferior” remain unsupported.
+
+To convert educational chapters into brand proof, request:
+1. SKU/lot origin, cultivar/species and processing records.
+2. Ripeness/defect selection specifications and actual QC records.
+3. Roast profiles, roast-color measurements and repeatable sensory assessments.
+4. Packaging barrier/seal specifications, gas/valve facts if claimed, and tests.
+5. Roast/production/pack/import dates, US storage conditions and stock turnover.
+6. Approved sensory notes and any dated, controlled comparison supporting price/value.
+
+The printed drip “small batches” claim is limited to those bags; it is not itself
+scientific proof of superior flavor. Production date is not automatically roast date.
+Never turn a decorative farm image or generated cutout into documentary provenance.
+
+
+APPENDIX — IMMERSIVE BREW GUIDE COPY / OCTOBER 18, 2026
+
+Purpose: useful, concise preparation guidance over photographic wallpaper. Each
+tab has one headline, one 25–40-word explanation and three practical tips. The
+benefit is learning to reveal a coffee’s character through repeatable preparation,
+not asserting that a machine, national origin or rigid recipe makes it premium.
+
+ESPRESSO
+Headline: Bring chocolate and dried fruit into focus.
+Explanation: Dark chocolate and dried fruit are this coffee’s tasting notes. Grind just before brewing to preserve aroma, then keep dose and output consistent while adjusting grind to explore the balance in your cup.
+Tips:
+- Grind these whole beans just before brewing.
+- Weigh your coffee dose and the espresso in your cup.
+- Keep both weights steady; change grind, then taste.
+
+FILTER
+Headline: Find your balance of fruit and vanilla.
+Explanation: The bag’s forest fruit and vanilla notes are a starting point for tasting. Brewing strength changes which qualities stand out. Keep your recipe consistent, then adjust one variable to find the balance you enjoy.
+Tips:
+- Whole bean: grind for filter. Ground: ready to dose.
+- Weigh coffee and water so you can repeat the cup.
+- Keep water fixed; adjust coffee dose a little, then taste.
+
+TURKISH
+Headline: Fine grind. A slower moment.
+Explanation: MİRAS is finely ground 100% Arabica, ready for the cezve. Its fine particles remain in the cup, giving this unfiltered preparation its distinctive texture. Gentle heating builds foam; a short pause lets the grounds settle.
+Tips:
+- Add the ready-ground coffee and cold water; stir.
+- Heat steadily until foam forms, then pour.
+- Let the grounds settle; sip without stirring the cup.
+
+PRODUCT / GENERAL EVIDENCE BOUNDARY
+
+The espresso and filter tasting notes above come from the supplied US package
+artwork (P1), not independent EKÜP sensory testing. They are tasting vocabulary,
+not added ingredients or a guarantee that every recipe produces identical flavor.
+MİRAS has no documented tasting notes in the reviewed artwork. Its tab therefore
+explains texture, fine grind and pot preparation; do not invent chocolate, fruit,
+caramel or roast-level claims for it.
+
+Espresso is a 500g whole-bean product. Filter has 250g whole-bean and already-ground
+variants; the latter is labelled for drip brewing. MİRAS is 100g finely ground
+100% Arabica. Do not instruct buyers of either ground product to grind again.
+“Medium” on the espresso artwork denotes acidity/body, not a verified roast level.
+
+The tips are practical applications of the general evidence below, not a tested
+EKÜP optimization protocol. Changing only one variable is an editorial recommendation
+for making comparisons. Keep dose and output steady when comparing espresso grind;
+for already-ground filter coffee, adjust dose instead of pretending grind is variable.
+No fixed grams, water temperature, extraction duration or resting window is prescribed.
+The Turkish package specifies cold water, stirring, medium heat until foam and pouring;
+it prints 7g per cup without a cup-water volume. That incomplete ratio is not expanded
+into an invented numerical recipe here. Settling and sipping without stirring are
+practical consequences of serving unfiltered grounds, not a quantified quality claim.
+
+APPENDIX SOURCES / WHAT WAS REVIEWED
+
+BG1 — SCA, “Defining the Ever-Changing Espresso,” reporting its 2017 Barista Guild
+survey of 275 respondents. Article sections on input dose, output weight, brew
+ratios and variable recipes were inspected. Supports measuring coffee in and beverage
+out and treating recipes as adjustable. This historical descriptive survey is not a
+current mandatory standard or a controlled EKÜP trial. Espresso extraction uses hot
+water under pressure; milk steam is a separate step.
+https://sca.coffee/sca-news/25-magazine/issue-3/defining-ever-changing-espresso-25-magazine-issue-3-zyx36
+
+BG2 — SCA, “Coffee Decoded: What is ‘freshly roasted’ coffee?” Science communication
+by Peter Giuliano. Relevant article text inspected: grinding greatly accelerates gas
+and aroma loss. Supports grinding whole beans near brewing. Do not transfer the
+article’s illustrative freshness windows into EKÜP shelf-life claims; sealed ground
+products and whole-bean products do not share identical storage conditions.
+https://sca.coffee/sca-news/coffee-decoded-9-fresh-coffee
+Underlying primary degassing paper: R7 above, https://doi.org/10.1021/acs.jafc.7b03310
+
+BG3 — Frost, Ristenpart and Guinard (UC Davis), “Effects of brew strength, brew yield,
+and roast on the sensory quality of drip brewed coffee,” Journal of Food Science
+85 (2020), 2530–2543. Publisher abstract inspected: 21 of 30 evaluated attributes
+changed significantly with one or more experimental factors. Supports that brew
+strength/extraction can change a cup’s sensory balance. It does not prove the exact
+forest-fruit or vanilla response of EKÜP, nor a universal strength preference.
+https://doi.org/10.1111/1750-3841.15326
+https://ift.onlinelibrary.wiley.com/doi/10.1111/1750-3841.15326
+
+BG4 — Batali, Ristenpart and Guinard (UC Davis), “Brew temperature, at fixed brew
+strength and extraction, has little impact on the sensory profile of drip brew
+coffee,” Scientific Reports (2020). Abstract, discussion and methods inspected.
+Strength and extraction influenced sensory attributes; under the study’s specific
+conditions, changing temperature while holding those equal had little effect. The
+paper explicitly says recipe details depend on brewer and coffee. Supports measuring
+and comparing recipes rather than treating hotter/stronger as automatically better.
+Its findings do not mean temperature never matters, or generalize directly to espresso.
+https://www.nature.com/articles/s41598-020-73341-4
+Official UC Davis research index:
+https://coffeecenter.ucdavis.edu/faculty-research/publications
+
+BG5 — UNESCO, “Turkish coffee, not just a drink but a culture” (2023; updated 2025).
+Preparation and grinding sections inspected. Supports fine grinding, cold water,
+slow pot brewing, foam, small cups and serving with grounds. It explicitly separates
+Turkish preparation from coffee being grown in Türkiye. This is cultural documentation,
+not a controlled comparative sensory study or brand certification. Combined with P1
+for MİRAS-specific format, species declaration and printed preparation instructions.
+https://www.unesco.org/en/articles/turkish-coffee-not-just-drink-culture
+Heritage inscription (automated page text limited in this session):
+https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645
+
+DISPLAY RECOMMENDATION
+
+Use a real-looking preparation scene per tab, a calm gradient behind the text and
+three short tips that remain readable on mobile. Keep the method/format label and
+product link in the same composition. Do not place the research caveats above in
+customer copy; the evidence belongs in this project record. A small optional “Why
+this works” disclosure may link to BG1/BG3/BG5 if desired. Avoid a precise temperature,
+ratio or shot timer presented as EKÜP’s verified ideal until product trials exist.

@@ -1,0 +1,23 @@
+EKÜP — GÜNCEL WEB SİTESİ
+21 Ekim 2026
+
+AÇMAK İÇİN
+1. ZIP gönderildiyse önce ZIP'i çıkar.
+2. EKUP-Website-Guncel.html dosyasını bilgisayarına kaydet.
+3. HTML dosyasına çift tıkla. Metin editörü açılırsa sağ tık → Birlikte Aç →
+   Chrome, Edge veya Safari seç.
+
+Kurulum, internet bağlantısı veya yerel sunucu gerektirmez.
+Tek HTML dosyasını tek başına arkadaşına gönderebilirsin.
+Mesajlaşma uygulamasının önizlemesinden değil, indirilen dosyadan aç.
+
+İÇİNDEKİLER
+Kaydırarak ilerleyen kahve videosu, küre girişi, yeni premium tasarım,
+botanik detaylar, Brew Guide, Our Products sayfası, ürün detayları,
+demo sepeti, örnek sipariş bildirimleri, görseller ve fontlar.
+
+Ödeme, sipariş ve kargo bildirimleri demodur; gerçek sipariş oluşturulmaz.
+
+Kontrol notu: Gömülü dosyalar, kod ve dosya adını koruyan bağlantılar kontrol
+edildi. Tarayıcı aracının yerel dosya açma kısıtı nedeniyle doğrudan çift
+tıklama ile açılış bu ortamda doğrulanamadı.

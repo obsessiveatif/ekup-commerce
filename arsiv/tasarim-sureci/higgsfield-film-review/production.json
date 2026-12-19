@@ -1,0 +1,120 @@
+{
+  "status": "review-video-delivered",
+  "model": "seedance_2_5",
+  "targetDuration": 60,
+  "openingJobId": "9fc6b956-0b65-48f4-8057-95f0d2e49310",
+  "openingParams": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "generate_audio": false,
+    "bitrate_mode": "standard",
+    "count": 1,
+    "medias": [
+      {
+        "role": "image",
+        "value": "06d89cc8-a32d-4348-b1a4-d903d4d34a37"
+      },
+      {
+        "role": "image",
+        "value": "2b46ec93-f3fa-4441-8c4a-84a1f74b30bb"
+      }
+    ],
+    "prompt": "Create the FIRST 30 SECONDS of one continuous, photorealistic luxury coffee film, designed to continue into packaging in the next segment. This is a real cinematic moving scene, never a collage of reference pictures. The two attached images are identity references for the coffee branch and roaster, not flat layers to paste into the video.\n\nOne flowing camera journey moves primarily DOWNWARD, with subtle lateral arcs and measured zooms. Warm cream, deep burgundy, espresso brown, soft copper highlights. Rich photographic textures, controlled studio lighting, believable gravity and consistent object scale. Center the action with calm negative space at the sides. No captions, interface graphics, extra logos, narration or music.\n\n0\u201310 seconds, CHERRY REVEAL: Begin close to a flowering coffee branch with ripe red coffee cherries and glossy natural leaves. One cherry detaches from its real stem, travels gently toward the center and makes a slow quarter turn. An elegant anatomical cutaway reveals the two pale green seeds inside. Keep it comfortably framed, never filling the entire screen. The branch recedes into soft background blur. Keep the same fruit and seeds throughout.\n\n10\u201320 seconds, DESCENT: One green seed separates from the exposed interior and drops downward. Follow it with a smooth downward camera movement while pulling back. Other green beans enter the same downward flow. Reveal the COMPLETE front-facing copper-and-dark-green roasting machine below, based on the supplied roaster. Before landing, the falling beans become exactly the size of the individual beans in its upper hopper. They make visible contact, bounce subtly and settle on the pile. No vanishing, teleporting or giant bean.\n\n20\u201330 seconds, ROAST: Continue the camera slightly downward across the same machine. Its body stays solid and stationary; the stirring arms in the lower cooling tray rotate slowly through already-roasted brown beans. Show tactile copper, brushed steel, a restrained warm heat shimmer and natural highlights. Keep the hopper, cooling tray, lower outlet and feet inside the frame, with the complete machine occupying at most 60 percent of image height. End with roasted beans collected in the cooling tray, the lower discharge gate still CLOSED and ready to release them. Hold the stable medium-wide composition for the last two seconds, with generous space below for the next downward continuation.\n\nAll movements are smooth and physically coherent. Preserve the same scene, lens character and lighting. No hard cuts, sudden dissolves, slideshow transitions, cheap cartoon deformation, machine-body spinning, excessive close-ups or cropped machinery."
+  },
+  "referenceMediaIds": [
+    "06d89cc8-a32d-4348-b1a4-d903d4d34a37",
+    "2b46ec93-f3fa-4441-8c4a-84a1f74b30bb",
+    "6e6d0785-3065-48b4-bf0d-50e4a55735d1",
+    "db0f46c0-4d84-40d5-a941-da076106b62c",
+    "d254a53a-ed36-4b52-9b87-4636ffb97967",
+    "6952184f-7107-45c6-a5d0-bd6095f7e5ca"
+  ],
+  "estimatedCredits": {
+    "opening": 480,
+    "continuation": 480
+  },
+  "scrollPlan": "Five scene advances; later one intentional scroll gesture plays each scene transition. No website changes now.",
+  "continuationPrompt": "Extend the supplied coffee film FORWARD by 30 seconds, continuing from its exact final frame. Preserve the same copper-and-dark-green roaster, camera path, photographic lighting, material detail, object scale and warm cream/burgundy/espresso-brown color world. This is the concluding half of one continuous premium website film, not an independent scene or a collage. The additional images define the REAL EKUP Espresso, Filter and MIRAS packages and their final grouping. Use those exact package designs and recognizable printed artwork, not generic bags.\n\nThe movement continues DOWNWARD throughout, with tasteful slight lateral camera arcs and smooth pullbacks. Calm negative space remains available for editable website text added later. No captions, callouts, interface graphics, added slogans, narration or music.\n\n0\u201311 seconds, THREE PREPARATION LANES: Begin on the roaster's existing cooling tray. Its real lower gate opens and roasted beans visibly spill from the actual outlet. Follow the flow downward, revealing three refined, slightly different front-facing preparation units. All upper hoppers are open and lidless, already holding some beans. Three controlled streams land visibly on the existing piles, bounce and settle. The espresso and whole-bean filter lanes preserve whole roasted beans. Only the Turkish lane mills into fine coffee grounds. Stable machines; motion comes from their internal mechanism and moving coffee, not spinning whole machine bodies.\n\n11\u201323 seconds, FILL AND SEAL: Continue downward from the units' lower outlets to THREE open packages positioned directly underneath. LEFT is the provided cream/burgundy EKUP Espresso 500g whole-bean bag. CENTER is the provided cream/olive-green EKUP Filter Coffee South America 250g whole-bean bag. RIGHT is the provided copper-brown patterned EKUP MIRAS Turkish Coffee 100g bag. Whole beans enter the left and center package mouths; fine grounds enter the right. Make the falling material visibly cross each opening, accumulate inside and stop before sealing. The packages close with realistic flexible foil and neat sealed top edges. Keep their shape and supplied artwork consistent.\n\n23\u201330 seconds, PRODUCT FINALE: The camera pulls back gently into a beautifully lit premium still-life of the SAME three sealed packages, front-facing and evenly spaced on warm stone against a softly graduated cream/espresso background. Preserve relative sizes: 500g Espresso largest, 250g Filter medium, 100g MIRAS smallest. Keep all package edges inside the frame, with breathing room and clear negative space for future purchase controls. Hold a stable final hero composition for the last five seconds, with only very subtle lighting and atmospheric motion.\n\nMaintain contact, gravity, persistent coffee piles and natural motion. No hard cuts, scene resets, sudden scale changes, impossible appearing/disappearing objects, toy-like animation, generic replacement packaging or invented captions. Finish at the packages; no shipping or brewing scene.",
+  "sceneChapters": [
+    {
+      "name": "Cherry reveal",
+      "plannedStart": 0
+    },
+    {
+      "name": "Bean descent",
+      "plannedStart": 10
+    },
+    {
+      "name": "Roast",
+      "plannedStart": 20
+    },
+    {
+      "name": "Preparation and filling",
+      "plannedStart": 30
+    },
+    {
+      "name": "Sealed package finale",
+      "plannedStart": 53
+    }
+  ],
+  "openingResultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3LL8COHVnkRvzepEqe0O8Qy9ckm/hf_20261120_032355_9fc6b956-0b65-48f4-8057-95f0d2e49310.mp4",
+  "continuationJobId": "76f751d9-4147-410a-8c67-8c113e497b3b",
+  "continuationParams": {
+    "model": "seedance_2_5",
+    "mode": "video_extension",
+    "extension_mode": "forward",
+    "duration": 30,
+    "resolution": "1080p",
+    "generate_audio": false,
+    "bitrate_mode": "standard",
+    "count": 1,
+    "medias": [
+      {
+        "role": "video",
+        "value": "9fc6b956-0b65-48f4-8057-95f0d2e49310"
+      },
+      {
+        "role": "image",
+        "value": "6e6d0785-3065-48b4-bf0d-50e4a55735d1"
+      },
+      {
+        "role": "image",
+        "value": "db0f46c0-4d84-40d5-a941-da076106b62c"
+      },
+      {
+        "role": "image",
+        "value": "d254a53a-ed36-4b52-9b87-4636ffb97967"
+      },
+      {
+        "role": "image",
+        "value": "6952184f-7107-45c6-a5d0-bd6095f7e5ca"
+      }
+    ],
+    "prompt": "Extend the supplied coffee film FORWARD by 30 seconds, continuing from its exact final frame. Preserve the same copper-and-dark-green roaster, camera path, photographic lighting, material detail, object scale and warm cream/burgundy/espresso-brown color world. This is the concluding half of one continuous premium website film, not an independent scene or a collage. The additional images define the REAL EKUP Espresso, Filter and MIRAS packages and their final grouping. Use those exact package designs and recognizable printed artwork, not generic bags.\n\nThe movement continues DOWNWARD throughout, with tasteful slight lateral camera arcs and smooth pullbacks. Calm negative space remains available for editable website text added later. No captions, callouts, interface graphics, added slogans, narration or music.\n\n0\u201311 seconds, THREE PREPARATION LANES: Begin on the roaster's existing cooling tray. Its real lower gate opens and roasted beans visibly spill from the actual outlet. Follow the flow downward, revealing three refined, slightly different front-facing preparation units. All upper hoppers are open and lidless, already holding some beans. Three controlled streams land visibly on the existing piles, bounce and settle. The espresso and whole-bean filter lanes preserve whole roasted beans. Only the Turkish lane mills into fine coffee grounds. Stable machines; motion comes from their internal mechanism and moving coffee, not spinning whole machine bodies.\n\n11\u201323 seconds, FILL AND SEAL: Continue downward from the units' lower outlets to THREE open packages positioned directly underneath. LEFT is the provided cream/burgundy EKUP Espresso 500g whole-bean bag. CENTER is the provided cream/olive-green EKUP Filter Coffee South America 250g whole-bean bag. RIGHT is the provided copper-brown patterned EKUP MIRAS Turkish Coffee 100g bag. Whole beans enter the left and center package mouths; fine grounds enter the right. Make the falling material visibly cross each opening, accumulate inside and stop before sealing. The packages close with realistic flexible foil and neat sealed top edges. Keep their shape and supplied artwork consistent.\n\n23\u201330 seconds, PRODUCT FINALE: The camera pulls back gently into a beautifully lit premium still-life of the SAME three sealed packages, front-facing and evenly spaced on warm stone against a softly graduated cream/espresso background. Preserve relative sizes: 500g Espresso largest, 250g Filter medium, 100g MIRAS smallest. Keep all package edges inside the frame, with breathing room and clear negative space for future purchase controls. Hold a stable final hero composition for the last five seconds, with only very subtle lighting and atmospheric motion.\n\nMaintain contact, gravity, persistent coffee piles and natural motion. No hard cuts, scene resets, sudden scale changes, impossible appearing/disappearing objects, toy-like animation, generic replacement packaging or invented captions. Finish at the packages; no shipping or brewing scene."
+  },
+  "continuationResultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3LL8COHVnkRvzepEqe0O8Qy9ckm/hf_20261120_032911_76f751d9-4147-410a-8c67-8c113e497b3b.mp4",
+  "finalFile": "~/Documents/Codex/2026-10-18/974382/outputs/higgsfield-film-review/EKUP-Cinematic-Review-01.mp4",
+  "finalUploadMediaId": "2eb9bf1d-a085-4b4a-94bd-8886c5682212",
+  "durationSeconds": 60,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "codec": "H264",
+  "audio": false,
+  "bytes": 31701713,
+  "sha256": "e63fcde5104d6f8472b54dc80c2d7ea4272572ea477ce2cfa8c3d9c103602272",
+  "actualCreditsSpent": 960,
+  "remainingCreditsAfter": 250,
+  "validation": {
+    "fullDecode": "passed",
+    "join": "same roaster composition checked on both sides",
+    "packageIdentity": "supplied package designs recognisable; fine typography requires production review",
+    "knownIssue": "whole beans become too pale in the generated processing/filling section"
+  },
+  "websiteModified": false,
+  "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3LL8COHVnkRvzepEqe0O8Qy9ckm/2eb9bf1d-a085-4b4a-94bd-8886c5682212.mp4",
+  "previewDisplayed": true
+}

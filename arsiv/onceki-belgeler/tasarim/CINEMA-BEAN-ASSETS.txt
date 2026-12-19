@@ -1,0 +1,107 @@
+EKÜP USA — VISUALLY INHERITED COFFEE ASSET LINEAGE
+Revised October 18, 2026
+
+CURRENT METHOD
+These three assets were produced through three SERIAL built-in ImageGen EDIT
+calls with transparent_background=true. Each stage received actual prior images
+through referenced_image_paths. They were not three independent text-only
+generations. No CLI/API fallback, stock-photo download, manual raster retouching,
+Python image editing, vector substitute or application-code change was used.
+The generated PNGs were copied byte-for-byte into public/assets/cinema/.
+
+The earlier independent drafts are preserved outside the public tree:
+  work/v3-asset-drafts/cherry-open.png
+  work/v3-asset-drafts/green-bean.png
+  work/v3-asset-drafts/roasted-bean.png
+Their previous provenance log is preserved as:
+  work/v3-asset-drafts/CINEMA-BEAN-ASSETS-original.txt
+
+ACTUAL IMAGE-INPUT CHAIN
+1. Existing public/assets/cinema/branch.png:
+   Identity/lighting reference, visually inspected before the first edit.
+   The central ripe rounded red cherry, skin freckles, surface and light direction
+   guided the revised cutaway. This source was not changed by this task.
+   Existing public/assets/cinema/cherry-open.png:
+   The first edit target. The supplied input was the older cutaway, now preserved
+   at work/v3-asset-drafts/cherry-open.png.
+   Both image paths were passed to the first built-in edit.
+
+2. The first newly generated cutaway was the SOLE image input for the second
+   edit. The prompt selected its RIGHT-HAND seed, removed fruit/flesh/left seed,
+   centered and enlarged that selected seed, then represented a dry pale green
+   surface while retaining its shape, crease and orientation.
+
+3. The second newly generated green seed was the SOLE image input for the third
+   edit. The prompt transformed its material to chestnut roasted coffee while
+   preserving silhouette, scale, camera, center crease and light direction.
+
+This records actual reference inheritance. The editing model can redraw details;
+the files are not claimed to be pixel-identical extractions or documentary
+photographs of one physical specimen. They remain synthetic photographic-style
+demonstration illustrations, not verified botanical specimens, EKÜP farm samples,
+or evidence of a product's species, origin, processing or roasting specification.
+
+VERIFICATION ACTUALLY PERFORMED
+- Both local source images were viewed before editing.
+- Every generated output was visually inspected in the tool result.
+- Read-only Pillow/NumPy checks confirmed PNG/RGBA, alpha 0–255, all four corner
+  alpha values 0, and full substantive subject bounds inside the frame.
+- Green versus roasted substantive silhouettes (alpha >=128) have intersection
+  over union 97.97%. This checks visual registration only, not scientific accuracy.
+- Exact dimensions, hashes and alpha statistics follow.
+- No raster cleanup, resampling, compositing or re-encoding was applied.
+- Website compositing and animation QA remain with integration.
+
+FINAL OUTPUTS
+
+cherry-open.png
+Destination: public/assets/cinema/cherry-open.png
+Generated source: ~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-8a9cc217-1c5a-46f1-a811-c87aedc9e9bd.png
+Dimensions: 1254 × 1254 pixels; PNG / RGBA
+Bytes: 1,909,264
+SHA-256: 0f0c76ff7eac538c4a0de7ffdd8b0811fc7108bbeddef9388db5c2bcb54b1d22
+Alpha range: 0–255
+Corner alpha: 0, 0, 0, 0
+Fully transparent pixels: 50.9%
+Alpha >=250 among visible pixels: 96.54%
+Substantive alpha >=128 bounding box: 149, 61, 1153, 1177
+Visual inspection: More compact rounded red fruit with golden freckles and warm directional light; exactly two moist seeds. The right-hand seed is the designated continuing subject.
+
+green-bean.png
+Destination: public/assets/cinema/green-bean.png
+Generated source: ~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-1efec3f3-5497-47bb-8f36-1669cff8415a.png
+Dimensions: 1254 × 1254 pixels; PNG / RGBA
+Bytes: 1,317,698
+SHA-256: 4b7c1ca0be4ae6a3df21c8a7a86ad706294abc1ed8506afb051876a6a93b475b
+Alpha range: 0–255
+Corner alpha: 0, 0, 0, 0
+Fully transparent pixels: 67.44%
+Alpha >=250 among visible pixels: 96.18%
+Substantive alpha >=128 bounding box: 359, 91, 981, 1170
+Visual inspection: One isolated seed derived from that right-hand seed, with pale olive/beige-green dry-looking parchment texture; asymmetric elongated outline and off-center curved crease.
+
+roasted-bean.png
+Destination: public/assets/cinema/roasted-bean.png
+Generated source: ~/.codex/generated_images/01a15169-9d76-77b3-b7b5-e42a5eb6592d/exec-6713de84-98d2-4d14-938a-b23e35f57407.png
+Dimensions: 1254 × 1254 pixels; PNG / RGBA
+Bytes: 1,471,689
+SHA-256: 2611cc342a616a38e6cd405e0d8138619a6da6b72ea409060259807535a3134a
+Alpha range: 0–255
+Corner alpha: 0, 0, 0, 0
+Fully transparent pixels: 67.06%
+Alpha >=250 among visible pixels: 97.38%
+Substantive alpha >=128 bounding box: 356, 89, 991, 1173
+Visual inspection: The same elongated asymmetric outline and curved crease, now chestnut-brown with porous wrinkles, fissures and tan traces in the crease. The crop/angle align closely with the green image.
+
+EXACT EDIT PROMPTS
+Each call additionally set transparent_background=true.
+
+STAGE 1: cherry-open.png
+Use case: precise-object-edit / identity-preserve. Image 1 is the identity and lighting reference: the existing coffee branch photograph. Image 2 is the edit target: the existing transparent cut-open coffee cherry. Refine Image 2 into the SAME ROUND, RIPE RED COFFEE CHERRY seen near the center of Image 1, opened for an educational macro close-up. Inherit that central cherry's compact rounded proportions, deep natural ruby-burgundy skin, tiny golden-brown freckles, real uneven pores, and warm upper-left directional light. The existing cutaway is too elongated: make the fruit convincingly round like the branch fruit, with only a short natural stem. Preserve the existing realistic photographic style and isolated composition. Open the front skin carefully, exposing exactly TWO moist pale cream/sage coffee seeds nestled inside a thin translucent flesh/mucilage layer. Anatomically credible pair, not two giant nuts in a thick shell; keep the specimen joined and coherent. Make the RIGHT-HAND seed identifiable: naturally asymmetric plump oval, a gentle longitudinal crease, upright with a slight clockwise slant. Keep natural moist seed surfaces and subtle irregularity. This same right-hand seed will be isolated and dried in the next edit, so show its entire identifiable contour clearly within the open fruit. Do not create a new unrelated illustration or style. Do not include any branch, leaves, background, diagram labels, text, arrows, border, extra fruit or props. One whole specimen centered with comfortable clear padding, full edges visible. Genuinely transparent alpha background; no black or colored backdrop, no checkerboard or floor. Real macro photograph appearance, never a CGI/plastic/game object.
+
+STAGE 2: green-bean.png
+Use case: precise-object-edit / identity-preserve. Edit the supplied cut-open coffee cherry image into an isolated view of exactly its RIGHT-HAND coffee seed. This is a continuation of that same specimen, not a new generic bean. Remove the red fruit skin, stem, flesh, mucilage, connecting fibers and the left-hand seed completely. Keep only the right-hand seed, maintaining its distinctive naturally asymmetric elongated oval outline, its exact slight slant, its longitudinal crease, the perspective and the warm directional upper-left illumination. Move that same seed to the center and uniformly enlarge it to about 75 percent of the square frame height, preserving its aspect ratio; comfortable transparent margin on every side. Depict it after drying: change only its wet/mucilaginous surface into a naturally dry, pale muted sage-green coffee seed with warm beige-green undertones and fine parchment-like striations. No flesh remaining and no wet gloss. Keep real irregular botanical texture and the identity of the selected seed. Do not turn it into a rounder or differently oriented stock bean, peanut, stone or cartoon. Real macro product photography matching the input, not CGI. Genuinely transparent alpha outside the one seed. No other seeds, fruit, fragments, props, ground shadow, background, text, diagram, outline, arrows, logo or watermark.
+
+STAGE 3: roasted-bean.png
+Use case: precise-object-edit / identity-preserve. Edit this exact isolated green coffee seed into the SAME PHYSICAL SEED after roasting. This is a material transformation only. Preserve the input image's silhouette, asymmetry, dimensions in frame, precise long-axis angle, camera perspective, curved longitudinal crease positioned toward the right, center position, scale, upper-left light direction and transparent alpha boundary as closely as possible. Do not replace it with a different rounder generic coffee bean. Change only the pale green/parchment surface into realistic medium chestnut-brown roasted coffee, with subtly uneven warm roast coloration, finely porous dry wrinkles, tiny natural roasting fissures and restrained tan silver skin in the existing crease. Keep photographic microtexture, a dry-to-satin finish and natural dimensional shading, not wet oil or glossy chocolate. No burned-black areas, smoke, glow, particles, fracture or change of orientation. Keep one bean only, same crop and clear margin as input. Genuinely transparent background outside the seed; no floor, backdrop, text, labels, props, diagram, logo, watermark or new objects. Maintain this exact image lineage and photographic visual identity; do not create an unrelated asset.
+

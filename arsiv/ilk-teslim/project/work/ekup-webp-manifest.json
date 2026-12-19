@@ -1,0 +1,72 @@
+[
+  {
+    "source": "espresso.png",
+    "file": "public/assets/espresso.webp",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "before": 1848197,
+    "after": 102362,
+    "savedPercent": 94
+  },
+  {
+    "source": "filter-ground.png",
+    "file": "public/assets/filter-ground.webp",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "before": 1997005,
+    "after": 114000,
+    "savedPercent": 94
+  },
+  {
+    "source": "filter-whole.png",
+    "file": "public/assets/filter-whole.webp",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "before": 1998665,
+    "after": 114296,
+    "savedPercent": 94
+  },
+  {
+    "source": "origin.png",
+    "file": "public/assets/origin.webp",
+    "width": 1600,
+    "height": 900,
+    "alpha": false,
+    "before": 2104862,
+    "after": 140840,
+    "savedPercent": 93
+  },
+  {
+    "source": "rituals.png",
+    "file": "public/assets/rituals.webp",
+    "width": 1600,
+    "height": 900,
+    "alpha": false,
+    "before": 2200914,
+    "after": 164566,
+    "savedPercent": 93
+  },
+  {
+    "source": "roast.png",
+    "file": "public/assets/roast.webp",
+    "width": 1600,
+    "height": 900,
+    "alpha": false,
+    "before": 2049428,
+    "after": 134366,
+    "savedPercent": 93
+  },
+  {
+    "source": "turkish.png",
+    "file": "public/assets/turkish.webp",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "before": 2218991,
+    "after": 156918,
+    "savedPercent": 93
+  }
+]

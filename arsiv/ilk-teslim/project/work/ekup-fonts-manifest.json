@@ -1,0 +1,66 @@
+[
+  {
+    "file": "public/assets/fonts/cormorant-garamond-italic-latin-ext.woff2",
+    "family": "Cormorant Garamond",
+    "style": "italic",
+    "weight": "400 500",
+    "subset": "latin-ext",
+    "bytes": 34444,
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtGmSqn7B6DxjY.woff2"
+  },
+  {
+    "file": "public/assets/fonts/cormorant-garamond-italic-latin.woff2",
+    "family": "Cormorant Garamond",
+    "style": "italic",
+    "weight": "400 500",
+    "subset": "latin",
+    "bytes": 39304,
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2"
+  },
+  {
+    "file": "public/assets/fonts/cormorant-garamond-normal-latin-ext.woff2",
+    "family": "Cormorant Garamond",
+    "style": "normal",
+    "weight": "400 600",
+    "subset": "latin-ext",
+    "bytes": 33740,
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKky2F7i6C.woff2"
+  },
+  {
+    "file": "public/assets/fonts/cormorant-garamond-normal-latin.woff2",
+    "family": "Cormorant Garamond",
+    "style": "normal",
+    "weight": "400 600",
+    "subset": "latin",
+    "bytes": 37776,
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2"
+  },
+  {
+    "file": "public/assets/fonts/manrope-normal-latin-ext.woff2",
+    "family": "Manrope",
+    "style": "normal",
+    "weight": "400 700",
+    "subset": "latin-ext",
+    "bytes": 15240,
+    "source": "https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2"
+  },
+  {
+    "file": "public/assets/fonts/manrope-normal-latin.woff2",
+    "family": "Manrope",
+    "style": "normal",
+    "weight": "400 700",
+    "subset": "latin",
+    "bytes": 24576,
+    "source": "https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSvfedN4.woff2"
+  },
+  {
+    "file": "public/assets/fonts/cormorantgaramond-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+    "bytes": 4387
+  },
+  {
+    "file": "public/assets/fonts/manrope-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "bytes": 4387
+  }
+]

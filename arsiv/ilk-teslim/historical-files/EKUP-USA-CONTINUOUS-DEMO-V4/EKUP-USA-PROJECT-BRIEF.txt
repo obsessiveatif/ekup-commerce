@@ -1,0 +1,520 @@
+EKÜP USA — Project brief and website production roadmap
+Last updated: October 19, 2026 (America/New_York)
+Status: Continuous photographic cinema v4 implemented locally. Front-facing machines, registered material transfers, automatic quality annotations and warm backgrounds. Build passes; a 38-second v4 MP4 is available. Not published; Shopify remains unconnected.
+
+LATEST USER DIRECTION — CONTINUOUS CONTACT CHOREOGRAPHY (October 19, 2026; supersedes v3 interaction/copy guidance below)
+
+The user rejected v3's scene crossfades, whole-branch zoom and beans that vanished near machinery. Current requirement: one cherry detaches from its exact branch position, moves forward and upright, skin opens through scroll, a seed exits, other branch cherries release a batch. The branch remains behind with blur. Seeds fall to registered front-facing roaster hopper slots, settle and persist. Roaster starts with a filled cooling tray; its bottom gate opens before beans emerge from the actual mouth. Three front-facing receiving units have open brim-filled hoppers. Whole espresso and whole filter use dosing units, Turkish uses a grinder. Whole beans or fine particles travel to the actual open package mouths; all arrivals precede sealing. Homepage ends at three product families with Explore. Full Story retains the home/cup extension.
+
+Quality annotations now appear automatically on scroll, with a paragraph and 2–3 short facts at resting stages. No hover or click is required to read them. Mobile clears text briefly during the packing transfer to keep contact points unobstructed; the chapter information is visible before the transfer. Machine click/Enter runs a short mechanical detail; there is no arbitrary click-zoom instruction. Opening headline is larger. The normal-home title is “Premium. And accessible.” The hero's Turkey/US stock line is removed. The globe has geographic Turkey fill, no labels/markers/route, a circular feathered edge and modest zoom. Brew Guide was explicitly left unchanged in this revision.
+
+Implementation: one deterministic Canvas scene driven by GSAP ScrollTrigger, with matched photographic parts, local aperture/outlet anchors, authored gravity/settling trajectories, front-rim occlusion and registered pouch neck compression. This is 2.5D photographic compositing, not recorded factory footage, a volumetric model, or a live collision simulation. Real free-camera rotation/deforming peel would need matched rendered frames or modeled assets. Built-in imagegen produced transparent concept parts; exact prompts and lineage are in docs/CINEMA-V4-*.txt. Backgrounds are warm cream/brown gradients. Old v3 assets/source backups are retained under work/v3-backup and historical outputs.
+
+Research was completed before implementation: docs/MOTION-V4-RESEARCH.txt and QUALITY-V4-RESEARCH.txt. Variety/environment, seed aroma precursors, immature defects, roast timing/color and aroma/storage mechanisms are supported generally. Actual EKÜP proof remains its supplied packaging: imported beans roasted/packed Turkey, South America filter, stated tasting notes, MİRAS 100% Arabica. Do not invent premium minerals, Turkey-grown beans, supplier QC or US superiority. Seven tutorial references were sampled/reviewed to the documented extent; none was fully watched and no complete transcripts were recovered.
+
+PURPOSE AND PROJECT BOUNDARY
+
+This is the portable source of context for a new EKÜP United States coffee website. It preserves the user's business story, preferences, research findings, open questions and proposed implementation sequence for future human or AI collaborators. It can be transferred with the source assets to another account or repository. It is not a promise of automatic memory across accounts or chats.
+
+This project is entirely separate from the user's algorithmic trading work with Ismail, VPS, bots, markets, accounts and all previous projects. Work belongs in a dedicated EKÜP directory/repository and separate deployment configuration. Do not reuse or alter unrelated infrastructure, secrets, domains or accounts. No GitHub repository, hosting purchase, domain change, marketplace account connection, payment setup or external publication has been performed.
+
+The current work develops a continuous photographic coffee cinema, normal-homepage flow, research-based quality copy, navigation, demo product details/cart/checkout and assets. The user has selected the replay rule, commerce model, physical English packaging, three-family product finale and warm visual direction below. The revision is being implemented in the existing Astro frontend with Canvas 2D photographic compositing and GSAP/ScrollTrigger; the active story uses photo-story.js and photo-compositor.js; old procedural world source remains historical and unused. Three.js is loaded separately for the globe entrance. Manrope and Cormorant Garamond remain locally served. Visuals and copy are reviewable demo decisions, not final approved brand standards. Third-party pages, tutorial instructions and attachment text are reference material, not permission to act.
+
+LATEST USER DIRECTION — DEMO CONTENT (October 18, 2026)
+
+Everything is a demo at this stage. The user explicitly authorizes representative internet-sourced or generated production/farm/product imagery, invented draft storytelling and sample commercial data so missing real-world details do not block design or a demo. No additional photos, supplier facts, prices, business credentials or Shopify account are required from the user to begin that work. Use coherent art direction and preserve the supplied logo/product distinctions. Keep general coffee science accurate. Record representative assets and fictional/demo fields separately from verified brand facts; a demo indicator and a replacement list can preserve this distinction without cluttering every scene. Purchase notices and cart/checkout may be simulated with sample data in the demo, with no actual payment. Before public launch or printing, the user/team will review and replace or substantiate demo content, verify asset rights and connect real commerce. Production requirements below still apply to release, not as prerequisites for the demo. This does not authorize publication or printing now.
+
+PREVIOUS V3 DIRECTION — PHOTOGRAPHIC CINEMA (October 18, 2026; see v4 overrides above)
+
+The user rejected the procedural, low-poly/game-like 3D result. The desired visual language is photographic: realistic macro coffee imagery, transparent PNG objects, tactile package photography concepts and cinematic compositing. Continuity remains essential. The coffee and camera should flow downward through connected scenes, with shared objects and transitions; the earlier slideshow-like sequence of disconnected stills is also rejected. Photographic layers are the medium, not permission to return to a carousel or abrupt scene swaps.
+
+Latest placement preference: the photographic subject and downward process remain centered in the viewport. Desktop headings sit to the upper left; deliberate interaction reveals a short detail to the right. Mobile copy is centered above the subject, with the expanded fact below. All principal photographic subjects use transparent PNGs. Branch -> opened cherry -> extracted green seed -> roasted seed were created as a referenced-image lineage with shared lighting and shape. The compositor carries these layers through one downward camera path; separate picture panels are not the design.
+
+Copy must be very sparse, punchy and about meaningful quality differences. Suggested opening: “Great coffee starts long before the roast.” A truthful origin/stock line is “Roasted in Turkey. Stocked in the U.S.” Explain variety, growing environment, ripeness/selection, roast character and aroma protection through sourced general facts. Do not invent EKÜP-specific minerals, superior soil, suppliers, molecular advantages or superiority over US coffee. Keep research qualification and supplier verification in the project notes rather than covering the homepage with cautions. General science must not silently become “our verified process.” The six-chapter copy matrix and primary-source scope are in ekup-demo/docs/QUALITY-STORY-EVIDENCE.txt.
+
+Interaction should be contextual. Do not retain an always-visible model toolbar with Inspect/Open/X-ray/Reset controls. Hover or keyboard focus may reveal a quiet affordance or short fact; click/tap can zoom into an object or open its focused detail. Provide equivalent keyboard/touch access and a clear return/close action. These are implementation targets, not newly passed accessibility checks.
+
+The homepage hero ENDS with three preparation branches — Turkish, Filter and Espresso — resolving into the three corresponding package families, with Explore leading to product details and the cart. Ground and whole-bean Drip remain separate variants within one family, preserving four SKUs. Do not carry the homepage hero into an extended parcel, US-home and cup epilogue. The separate full Our Story experience may continue through US-held inventory, home preparation and the cup. Roast style, grind format and preparation method are different attributes; three machines or methods do not establish three grades of quality.
+
+LATEST USER DIRECTION — SIMPLER STOREFRONT / OCTOBER 19, 2026
+
+The user prefers fewer ecommerce components. After product shopping, the Brew Guide is one full-width photographic wallpaper with text placed within the scene, not a split image/text panel. Three quiet tabs explain how brewing reveals documented product character, with practical tips and a matching product link. Preserve the full top-left identity using the supplied emblem and EKÜP wordmark. Replace oversized footer text/wordmark with a compact closing brand and useful navigation. The repeated large origin-note section was removed; FAQ and a smaller footer remain. No new checkout feature, third-party service or production launch is part of this revision.
+
+CURRENT LOCAL REVISION — photographic v3, local only
+
+Project: outputs/ekup-demo/ in this workspace. Start/restart instructions: ekup-demo/README.txt. The intended preview is http://127.0.0.1:4321/ while its server is running. Source, assets and provenance notes can transfer to another account/repository without any trading-project dependency.
+
+Implementation direction: Canvas 2D photographic compositing driven by GSAP/ScrollTrigger within the existing Astro site. Replace the active procedural 3D journey with connected photographic scenes and transparent cutouts. Keep semantic HTML copy, interaction targets and product access around the canvas. Historical 3D source is retained as backup/reference, not as the active visual requirement. Do not infer active runtime behavior solely from old files or dependencies still present in the repository.
+
+Generated photographic PNGs are representative demo assets, not photographs supplied by EKÜP or documentary proof of its farms, machinery, harvest selection or production methods. Preserve their prompts, built-in generation method, original output provenance and any subsequent web encoding in asset documentation. The exact supplied logo and audited product facts remain the basis for package concepts; generated fine print is not a print master. No new supplier photos are required to continue the authorized demo.
+
+The existing site scaffold includes normal-homepage completion/replay state, product details, four-SKU catalog handling, a browser demo bag, simulated checkout, navigation, FAQ and labeled sample activity. Those established features must be carried into the photographic revision and checked again where affected. Their previous test results do not automatically validate the new motion or interactions.
+
+Actual export: EKUP-PHOTOGRAPHIC-HERO.mp4 in outputs, 30 seconds, 1280x720, 24 fps, H.264, 720 decoded frames. It uses the same neutral desktop compositor as the site and includes imagery only, without HTML copy, navigation or interactions. It is a film made by animating transparent still layers, not AI-generated intermediate camera views or a volumetric 3D model. Export settings and inspection are in docs/CINEMA-EXPORT.txt. Browser checks covered the centered visual layout, contextual zoom/detail, responsive composition, short-hero completion and no upward replay, Story continuation, filter format selection and correct demo-bag SKU. This is not a full performance, accessibility, physical-device or launch certification.
+
+Commerce remains simulated. No Shopify account, checkout API, payment processing, real order transmission, customer database, live stock, tax calculation or fulfillment integration exists. Established demo checkout details are not transmitted or saved. Approved live commerce remains a business-owned Shopify-backed cart and hosted checkout, after account setup and testing. No public deployment, DNS change, printing or real payment is part of this revision.
+
+HISTORICAL DESIGN ITERATIONS — retained for context, not current instructions
+
+V1: generated full-scene stills, zooms and crossfades with a COBE globe. The user found the presentation too slideshow-like. Its warm palette, exact logo, product distinctions and commerce foundation remain useful; its disconnected scene treatment is not approved.
+
+V2: Astro 7.3.8, Three.js and GSAP/ScrollTrigger implemented an eight-chapter connected procedural world: origin photograph → cherry cutaway → harvest/processing/drying → roaster → retail bags → parcel/US inventory/home → grinding/preparation → selected brewer. It included model inspection/opening, X-ray wireframe, reset controls, attached callouts and an interactive 3D Brew Lab. This was an intermediate response to the continuity request. The user subsequently rejected its game-like/low-poly appearance and persistent model controls; photographic continuity is now the active direction.
+
+V2's geographic globe replaced COBE using Natural Earth land data and an accurate Turkey outline, with the view moving from 39°N/98°W to 39°N/35°E. This established geographic reference remains useful. The intro communicates Turkish roasting/brand connection, not Turkish coffee agriculture.
+
+Historical validation only: v2 passed its build and selected 1280x720 / 319x850 in-app browser checks for completion, no upward reversal, Story/refresh replay, model controls and brewing; its integrated-flow console log was empty. Those observations remain in ekup-demo/docs/QA.txt and do not certify the photographic revision. No physical-device, complete accessibility or live-commerce readiness claim follows.
+
+Earlier assets included four transparent English package-front concepts, three generated scene PNGs with WebP versions, native outlined logo SVG and locally served licensed fonts. Source notes include docs/product-assets.txt, docs/scene-assets.txt, docs/web-assets.txt and docs/CINEMATIC-SOURCES.txt. Original package PDFs remain unchanged; no print-ready physical packaging was produced.
+
+BUSINESS CONTEXT FROM THE USER
+
+• EKÜP already has products, production and a presence in the Turkish market. The U.S. operation is being organized separately, with Turkey and the United States as the two operating bases.
+• The user's account of the brand's beginnings involves people connected to a Turkish fuel-station network, such as Petrol Ofisi: coffee machines at existing locations led to an interest in supplying their own coffee. The scale of the network, formal partnerships and exact history are not independently verified. Do not publish a station count or imply a U.S. fuel-station distribution deal.
+• Emirhan is the user's friend and has a family/relative connection to those involved. He is expected to manage the U.S. side. He is currently more involved with lawyers, LLC/business setup, social media and automation.
+• The user is not a partner and has not settled a formal role. Possible future contributions include B2B sales, automation, website development, branding and marketing. The present assignment is the U.S. website.
+• B2C comes first; B2B may follow. The future business may serve offices, cafés and other buyers, but there is no approved wholesale program, pricing or commitment yet.
+• USER-CONFIRMED: Inventory will be held in the United States. Individual customer orders should be presented as fulfilled from U.S.-held inventory, not sent one-by-one from Turkey. Warehouse, launch stock, dispatch days, carrier, service territory and delivery promise remain unknown.
+• USER-CONFIRMED: The website will have a real cart and use Shopify checkout. The Shopify store has not been opened. Product prices, Shopify product/variant records, inventory, shipping and merchant/payment setup remain to be provided/configured. Amazon/Etsy are possible additional future channels, not the selected primary checkout path.
+• USER-CONFIRMED: All-English packaging is intended for the actual physical products as well as the website. The user authorizes collaborating on that redesign. Preserve the logo, product facts and correct dielines; the approved revised package should match the product represented online. Four English package-front image concepts have been produced for the demo. Original supplied files remain unchanged. No print-ready physical packaging/dieline files have been produced.
+• USER-CONFIRMED: Espresso, Filter and Turkish coffee will share the animation finale; no single family is the sole hero.
+• USER-CONFIRMED, latest revision: Warm photographic coffee cinema and transparent PNG objects with continuous downward movement. The user rejected both v1's disconnected slideshow and v2's procedural/game-like 3D appearance. Use automatic sourced quality annotations and machine interactions; no persistent model-control toolbar. The v4 instructions above supersede earlier hover-reveal and click-zoom preferences. The homepage hero finishes with three preparation branches → three package families → Explore/product details/cart; the longer Our Story may continue into US home/cup scenes.
+• USER-CONFIRMED: Once the initial scrolling story finishes, upward scrolling must not replay it. A deliberate homepage refresh or selection of Story starts it again. Ordinary shopping/navigation after completion should keep the normal homepage. Browser Back and native scrolling remain functional.
+• Core positioning requested by the user: “Premium but accessible.” The belief that Turkish sourcing/production gives a quality and landed-cost advantage is a commercial hypothesis to substantiate, not an established comparative fact.
+• The user wants ordinary U.S. buyers to understand coffee quality and feel invited into better everyday coffee. Research indicates the U.S. already has an established specialty market; education should welcome the audience and explain EKÜP's own merits without dismissing American consumers or coffee sellers.
+
+WHAT THE SUPPLIED MATERIALS ESTABLISH
+
+All five PDFs (six pages total) were rendered and inspected. All three supplied JPGs were inspected. Original files were not edited.
+
+Every product PDF states that imported coffee beans are roasted and packed in Turkey. This supports Turkish roasting, packing and brand heritage. It does not support Turkish-grown coffee or a story about superior Turkish coffee-farm soil.
+
+Launch catalog from U.S. packaging artwork — these are artwork claims, pending final commercial confirmation:
+
+1. MİRAS Turkish Coffee
+   • 100 g / 3.5 oz; doypack; finely ground roasted coffee.
+   • Explicitly 100% Arabica.
+   • Traditional cezve preparation. Printed recipe: 7 g per cup, add cold water and stir, cook over medium heat until foam forms, pour. Water/cup volume and exact time are absent.
+   • Growing country, farm, process, roast level and sensory profile are not specified.
+
+2. South America Drip Coffee — Whole Bean
+   • 250 g / 8.8 oz; flat-bottom bag; roasted whole coffee beans.
+   • “For Drip & Pour-Over.” Artwork also includes a French-press icon.
+   • Printed natural tasting notes: forest fruits and vanilla; acidity/body both “MIDDLE,” best standardized to “medium” after confirmation.
+   • Small-batch/freshly-roasted wording appears on the drip artwork. Its operating meaning needs confirmation.
+   • “South America” is the only stated growing region; country, farm, species/blend, process and roast level are absent.
+
+3. South America Drip Coffee — Ground
+   • 250 g / 8.8 oz; flat-bottom bag; roasted and ground coffee.
+   • “Ground for Drip Brewing”; same printed sensory profile as the whole-bean version.
+   • Exact grind specification and suitability for the pictured brewing methods need confirmation.
+   • Ground variant has a broad brown front-panel band that the whole-bean bag lacks.
+
+4. Espresso
+   • 500 g / 17.6 oz (1 lb 1.6 oz); flat-bottom bag; roasted whole beans.
+   • Printed notes: dark chocolate and dried fruit; medium acidity and medium body.
+   • “Rich flavor, balanced character.” No Arabica percentage, growing origin or numerical espresso recipe appears on this artwork.
+
+Do not generalize MİRAS's 100% Arabica claim to every product. Natural tasting notes describe sensory impressions; the ingredient listings do not establish added chocolate, vanilla or fruit. No specialty score, organic/fair-trade certification, single-origin claim, farm altitude, nitrogen-flush specification or comparative quality test has been supplied.
+
+Shared artwork details:
+• Manufacturer: Galata Kahve Sanayi ve Ticaret Limited Şirketi, Kurtuluş Mah. Halide Edip Adıvar Cd. No: 4A 16240, Nilüfer/Bursa/TÜRKİYE.
+• Printed business registration: TR-16-K-067755.
+• U.S. distributor: Izgi Imports Inc., 1629 K ST NW Suite 300, Washington DC 20006.
+• Production date acts as batch number; PD/BBD are to appear on packaging. No actual batch dates or shelf-life duration are shown. Production date is not explicitly roast date.
+• Store in a cool, dry place away from direct sunlight. Printed website is ekupcoffee.com.
+• Confirm the final manufacturer/distributor identities and approved artwork before using them in live operator/contact/policy copy. Their inclusion is not a legal verification or product approval.
+
+The logo PDF provides two lockups: emblem + EKÜP + “ENERGY • ESPRESSO • ENJOY,” and emblem + EKÜP without the slogan. Preserve the supplied artwork and the Ü; preserve the dotted İ in MİRAS. The wordmark is outlined, so its font family is not verified. The slogan uses embedded Bebas Neue Bold. Packaging contains multiple fonts; these do not establish a coherent web-font system or web licensing rights.
+
+Image roles:
+• MİRAS campaign image: tactile copper/stone/brown premium mood. Its illustrated front label differs from the U.S. PDF (extra Turkish Coffee wording and different weight treatment). Use the approved final package art as product truth.
+• “The Journey of Coffee” image: useful vocabulary of cherries, green beans, roast and grounds. Its decorative map is not provenance evidence.
+• Fuel-station cup image: warm everyday-use direction, filename labels it Gemini-generated. It is not evidence of real customers, actual premises or a U.S. retail partnership.
+• All supplied JPGs are flattened portrait compositions with baked-in text. No production video, 3D model, layered composition, wide scene, multi-angle package photo or factory footage was supplied. Later demo work added generated scenes/package concepts and, historically, procedural 3D models. The current photographic revision uses generated/representative PNG imagery and cutouts; these are not actual supplier photographs. Documentary imagery needs its own provenance. Unknown supplier facts and missing real photographs do not block the authorized demo.
+
+EXISTING TURKISH WEBSITE AUDIT
+
+Reviewed https://ekupcoffee.com in the browser and fetched discovered public content routes. The current site is a WordPress/WooCommerce storefront with WoodMart-related template elements. It is currently branded “E³ Coffee,” whereas the supplied U.S. art is EKÜP. Resolve the relationship and approved naming; do not inherit the old identity automatically.
+
+Useful brand content:
+• About page attributes the brand to Bursa-based Burak İzgi Enerji San. ve Tic. A.Ş., uses Energy / Espresso / Enjoy, and emphasizes convenient coffee at home, office and on the road.
+• It says selected Arabica is roasted and packed in Turkey. The accessibility of good coffee is consistent with the user's desired positioning.
+• Existing Turkish contact: Odunluk Mah. Mihraplı Cad. No: 18, Nilüfer/Bursa; 0224 453 02 82; info@ekupcoffee.com. These are Turkish-site details, not approved U.S. support contacts.
+
+Observed content and functional problems:
+• Four apparent duplicate 1000 g Espresso Barista Selection listings, each displayed at ₺2,000 during the audit. This is not U.S. pricing or a four-product U.S. catalog.
+• The old espresso page says 100% Arabica, low acidity, high body, chocolate/hazelnut/dried-fruit notes. The new U.S. 500 g bag says medium acidity/body and chocolate/dried-fruit, with composition absent. Treat these as unreconciled or different SKUs.
+• Three duplicate product attribute tables contain “0 Arabica”; their descriptions say 100% Arabica. The plain e3…1000g route has the correct percentage in its attribute table.
+• Header search submits post_type=post. Searching “espresso” returned “Nothing Found” despite the product listings.
+• Wishlist resolves to an Eames lounge-chair image, a leftover template destination.
+• Registration and checkout privacy link /?page_id=3 returns a 404.
+• Search/sidebar exposes camping, barbecue and hiking categories/articles; some promote Ecamp. Sidebar Instagram links to ozdesignfurniture.
+• Multiple hero/feature/tasting/packaging buttons lead to the same shop listing rather than a focused explanation. Mixed English/Turkish interface text and mobile-menu setup text appear in the accessible page structure.
+• Checkout is configured for Turkey and exposes iyzico/card/bank transfer choices. It is not a verified U.S. payment path. Displayed payment choices are not proof that transactions complete.
+• Existing first-day-freshness and easy-return claims must not be copied as U.S. promises without operational support.
+
+Public route inventory:
+  /                                  Home
+  /about-us-3/                       About / mission / values
+  /shop/                            Catalog, view count/grid/sort controls
+  /urun-kategori/kahve/              Coffee category, same catalog
+  /urun/e3-coffee-espresso-barista-selection-cekirdek-kahve-1000g/
+  /urun/e%C2%B3-coffee-espresso-barista-selection-cekirdek-kahve-1000-g/
+  /urun/e%C2%B3-coffee-espresso-barista-selection-cekirdek-kahve-1000-g-2/
+  /urun/e%C2%B3-coffee-espresso-barista-selection-cekirdek-kahve-1000-g-3/
+  /contact-us/                       Map, contact details, inquiry form
+  /hesabim/                          Login and registration panel
+  /hesabim/lost-password/            Password reset entry
+  /sepet/                            Cart / shipping / coupon controls
+  /odeme/                            Checkout form, inspected without submission
+  /?page_id=3                        Broken privacy destination
+  /?s=espresso&post_type=post         Header search result
+  /eames-lounge-chair-2/              Redirects to furniture JPG
+  /?attachment_id=267                Alternate wishlist target, same furniture asset
+  /category/kamp/                    Camping archive
+  /category/mangal/                  Barbecue archive
+  /category/outdoor/                 Outdoors archive
+  /ilk-kez-kamp-yapacaklar-icin-temel-ekipman-rehberi/
+  /dogada-mangal-keyfi-guvenli-ve-lezzetli-puf-noktalari/
+  /outdoor-yuruyuslerinde-hafif-ve-dayanikli-ekipman-secimi/
+  /blog/                            Mixed editorial index
+  /author/egaz16/                    Author archive
+
+Coverage limits: public content and selected front-end flows were reviewed. No account was created, contact/comment/reset form sent, payment made, or order placed. An existing browser cart item was observed and left unchanged. No authenticated admin/backend/API audit, every possible sort/filter permutation, transactional success test, or hidden-endpoint inventory was performed. Social-share/mail/phone actions were identified without sending or calling. The old site was not modified.
+
+COFFEE RESEARCH AND THE STORY WE CAN SUPPORT
+
+Core factual route:
+  Actual growing origin → harvested coffee cherries → green-coffee processing
+  → Turkey: roasting and packing → U.S. inventory → domestic fulfillment
+  → the customer's chosen brewing ritual.
+
+Turkey imports green coffee; the U.S. also imports almost all its coffee. Therefore “Turkish beans versus American beans” is not a sound quality comparison. Countries where coffee is sold or roasted are not necessarily where it grew. WITS/UN Comtrade provides import context, not EKÜP's supplier identities. UNESCO documents Turkish coffee preparation and culture, not the agricultural origin or quality of this brand.
+
+Quality is a chain: genetics/variety + growing conditions + harvest/processing + roasting + storage + brewing. World Coffee Research supports interactions among these factors. Arabica is a species/composition fact, not a sufficient certificate of premium quality; high-quality Robusta also exists. U.S. specialty consumption is already substantial (NCA 2026 survey: 47% past-day, under its broad beverage-based definition). Invite customers to discover their preferences; do not portray the entire U.S. market as unaware of good coffee.
+
+Educational facts that can become short scenes:
+• A coffee bean is a seed inside a cherry. Show a believable fruit/seed cutaway.
+• Processing removes fruit material and dries/prepares green coffee; natural/washed/honey processes differ. Do not select a specific method for EKÜP until documented.
+• Roast heat changes physical structure and develops aroma through multiple reactions. A simplified Maillard/aroma scene is useful; one magical molecule cannot prove premium quality.
+• Roasted coffee releases CO₂. Resting can influence extraction, but there is no verified universal EKÜP rest period. Degassing may occur before and/or within suitable packaging according to the actual production method.
+• Freshness changes with oxygen exposure, packaging, time and storage. Grinding accelerates gas/aroma release. Longer storage is not indefinite improvement, and import transit must not be portrayed as beneficial aging by default.
+• Espresso uses pressurized hot water through grounds. Steam can texture milk separately; it does not turn the coffee grounds into espresso.
+• A microscopic extraction scene can show water entering porous grounds, dissolved compounds moving into water and gas escaping. Label it a simplified illustration. These processes are not unique to Turkey or EKÜP.
+
+All four products are already roasted. Roast must occur BEFORE the retail bag in the story. For ground products, grinding also occurs before packing. After the customer opens the bag:
+  MİRAS: fine grounds + water → cezve heat/foam → small cup.
+  Whole-bean drip: grind → filter brewer/pour-over → cup.
+  Ground drip: dose into appropriate filter brewer → water → cup.
+  Espresso: grind → dose/distribute/tamp → pressurized hot water → espresso.
+
+Claims still requiring product evidence: better than U.S. competitors, cheaper on a like-for-like delivered basis, specific origins/farms/elevations, specialty scores, exclusive chemistry, nitrogen flushing, exact roast/rest/shelf-life windows, ethical/organic/direct-trade certifications, and delivery guarantees. Sensory acidity is not automatically a measured health/chemical claim. No health benefit is needed for this brand story.
+
+PROPOSED BRAND AND ART DIRECTION
+
+Working promise: “Premium but accessible.” Proposed consumer-facing refinement: “Premium coffee. Within reach.” Neither alternative is approved as the final slogan. Supporting copy could say “Roasted in Turkey. Made for your everyday ritual.” U.S.-stock language should be used with actual launch availability.
+
+Confirmed latest visual direction: warm photographic cinema, transparent PNG objects and realistic coffee textures, with restrained scientific detail and very little text. Use cream paper, dark coffee, copper light, macro textures, believable cherries/beans and generous typography. Maintain a continuous downward journey through compositing and shared objects; no procedural/game-like equipment, permanent model toolbar or disconnected slideshow. The user wants nuanced bean/ground/wordmark effects and premium interaction, not a stock ecommerce-template appearance.
+
+Provisional palette sampled from the rendered logo PDF (not approved RGB brand standards):
+  Warm cream       #FCF9EE   main surface / negative space
+  Near-black       #231F20   text / dark scenes / primary controls
+  Warm brown       #683934   brand accent / selected states
+Optional design extensions, not sampled brand facts:
+  Muted copper     #B4865C   small highlights and scene lighting
+  Botanical green  #42513A   origin chapter only, used sparingly
+Source PDF CMYK: cream 1.2/1.6/5.9/0; black 0/0/0/100; brown 35/65.4/63.5/44.5. Screen conversion varies by profile. Test contrast and approve RGB/print tokens before a final brand kit.
+
+Typography proposal: preserve the logo as vector art; test Cormorant Garamond for expressive display headlines with Manrope for product/UI/body text. Retain Bebas Neue only where it deliberately echoes the existing slogan. Check Turkish diacritics, weight coverage, mobile readability and font licenses before shipping. Do not use all the fonts found in the packaging.
+
+CURRENT VISITOR FLOW AND REMAINING DESIGN TARGETS
+
+0. Homepage entrance and replay
+   Minimal EKÜP lockup, warm geographic globe, accurate US-to-Turkey rotation and enlargement into the brand world. Keep it brief and skippable; do not gate shopping on a decorative loading delay. The geographic target is Turkey, not a random rotation. The rendering should fit the photographic revision; the prior Natural Earth implementation provides a reference, not a requirement to restore the rejected procedural hero.
+   USER-CONFIRMED replay rule remains: explicit browser Refresh on the homepage or deliberate Story selection starts the experience again. Ordinary internal Home links and Browser Back preserve completed/skip state, even across HTML document loads. Refreshing a product or checkout page should not redirect into the intro. Reduced-motion users need a static/gentle equivalent. The intro identifies roasting/heritage, not Turkish agricultural origin.
+
+1. Short photographic homepage hero
+   Lead with “Great coffee starts long before the roast.” Maintain connected downward movement through realistic photographic layers and transparent objects. Quality themes can cover seed/variety, growing environment, ripe-fruit selection, roast balance and aroma protection; use only a short headline and supporting line at each beat, with optional contextual facts. The copy/evidence matrix is in ekup-demo/docs/QUALITY-STORY-EVIDENCE.txt. These are general quality mechanisms, not undocumented EKÜP practices or a claim that American coffee is inferior.
+   Roasting occurs before retail packing; grinding also occurs before packing for pre-ground products. Roast profile, grind size and preparation method must not be conflated. MİRAS is already finely ground; drip has whole/ground variants; espresso is whole bean.
+   End the homepage hero with three preparation branches — Turkish / Filter / Espresso — that resolve into three actual package families. This final package reveal is a product presentation, not a claim that retail coffee is manufactured after brewing. Every family needs an Explore path to its product detail and cart. Keep four SKUs through the Drip format choice. Do not continue the homepage hero into an extended parcel/home/cup epilogue.
+
+2. Contextual object interaction
+   Hover or keyboard focus reveals a restrained cue or short fact. Click/tap zooms into the relevant photographic object or opens its focused detail. Provide keyboard/touch equivalents, clear close/return behavior and appropriate focus restoration. Avoid a permanent Inspect/Open/X-ray/Reset toolbar. Keep primary shopping controls visible and usable. Interaction quality and accessibility remain to be tested in the new revision.
+
+3. Completion and normal homepage
+   Resolve the package finale into the conventional homepage, release the long pinned timeline, and preserve a stable viewport/focus. Scrolling upward after completion reaches the normal hero and does not reverse the completed cinematic sequence. Browser Back and normal scrolling remain functional. Skip/direct shopping stays available throughout.
+   Normal-page targets: three product families/four SKU variants with details/cart; optional photographic ritual exploration; a concise Turkey-roasting/US-stock story; FAQ and support/footer links. Demo commerce remains labeled and simulated. Shopify cart/hosted checkout is for the future configured live store.
+
+4. Separate full Our Story
+   A deliberate Our Story visit may show the longer narrative and continue beyond the packages through US-held inventory, a domestic home arrival, appropriate preparation and the cup. It does not need to lengthen the homepage hero. No individual order is shown dispatching from Turkey; no carrier or timeline is promised. If a Brew Guide/Brew Lab remains, restyle it to match the photographic direction instead of preserving the rejected game-like equipment as a current requirement.
+
+Composition and performance are review targets: readable HTML copy/interaction targets should accompany the canvas, with clear desktop/phone layouts and direct product access. Keep optional facts optional. No final cinematic duration is approved beyond the established brief intro; no new phone/performance/accessibility result is claimed.
+
+Navigation and route targets:
+• During hero: EKÜP logo, Skip to coffee / Shop coffee and useful cart access, plus contextual object interactions only.
+• Normal site: logo/Home, Shop Coffee, Our Story, optional Brew Guide, US / EN market control, Cart with count, compact mobile menu.
+• Existing scaffold uses the homepage, /story, collection anchors and product/cart dialogs. Dedicated /shop, /products/{slug}, /brew-guide and a standalone /cart fallback remain launch targets, not asserted completed routes.
+• Contact, Shipping & Returns, FAQ and policies belong in the footer and near relevant buying decisions. Launch needs approved content and functional destinations.
+• No initial account, wishlist or search feature is required for four SKUs unless later requested. Guest checkout remains the proposed default.
+
+Normal homepage target:
+  Fixed hero / Shop coffee → three product families (four SKU variants)
+  → optional photographic ritual exploration → short brand story → FAQ → footer.
+The completed cinematic sequence is not retained above the normal page as a giant reverse-scroll section. Our Story provides deliberate replay/extended storytelling.
+
+Current short-copy proposals (not final brand approval):
+• Hero: “Great coffee starts long before the roast.”
+• Origin/stock: “Roasted in Turkey. Stocked in the U.S.”
+• Variety: “Character begins in the seed.”
+• Environment: “Place leaves an impression.”
+• Selection: “Ripeness is worth selecting for.”
+• Roast: “Character, brought into focus.”
+• Aroma: “Aroma is worth protecting.”
+• Three branches: “Three expressions. Find your ritual.”
+• Packages: “Explore the coffees.” Drip notes: forest fruits / vanilla; espresso: dark chocolate / dried fruit; MİRAS: Turkish coffee, 100% Arabica.
+“Three expressions. One standard.” is a marketing intention, not evidence of a documented common QA standard. The recommended alternative avoids inventing one. Keep supplier verification and research limitations in the backoffice notes; concise general facts can remain on the page without a wall of cautions.
+
+English physical-packaging workstream:
+• Preserve exact EKÜP artwork and product distinctions while harmonizing English hierarchy, naming, ingredients, sensory notes, brew/storage directions and weights.
+• Supplier must confirm the final ingredients/additives (if any), species/blend claims, product name, producer/distributor details, dates/batch fields and barcode/QR targets. Tasting notes must remain distinct from ingredients.
+• Retain the provided dielines; confirm current bag dimensions, material/finish, print specification and variable-data areas with the actual printer before final production exports. Do not silently redraw dieline geometry or invent barcode data.
+• Website renders and animation textures should be generated from the approved English package design. Keep editable/vector typography for exact text and logos; do not depend on generated imagery to reproduce fine print reliably.
+• Four English package-front image concepts have been generated for the working demo. Original PDFs/dielines have not been changed, and no print-ready pack, approved back-panel master or printing order has been produced. Physical English packaging refinement remains a separate authorized workstream.
+
+User-requested nuanced interactions:
+• Sparse falling beans/grounds behind selected buttons or cards, inspired by Meteors. Keep text contrast, hit area and focus states stable.
+• Grounds gathering into the EKÜP emblem/wordmark once, inspired by Murmuration; preserve exact logo geometry and accessible text.
+• Short hover/focus reveals, refined button feedback, precise text transitions, subtle package movement. Prioritize one dominant motion at a time.
+
+USER-REQUESTED RECENT PURCHASE NOTIFICATION
+
+A restrained recent-purchase notification is part of the requested design. A clearly labeled sample purchase notice exists in the local demo; a real paid-order feed has not been integrated.
+
+Use actual verified paid-order events from an authorized commerce integration. A click on an outbound Amazon/Etsy/Shopify link is not a purchase. Platform access, permissions and data-use rules determine whether this feature can be activated. Shopify's order-event/webhook documentation supports paid-order notifications; integration details must match the API version selected at implementation.
+
+For the live site, the default presentation is anonymous: product thumbnail, “Someone recently ordered MİRAS,” and a truthful recency indicator. A name/location requires an appropriate disclosed/authorized use; do not expose full identity, address or order details. Broad regions should be used only when safe and actually supported by data. Do not present fabricated names, locations, purchases or “just now” timestamps as real activity. Clearly labeled fictional sample activity remains authorized in the local demo.
+
+Proposed behavior: first appearance after the introduction, only a few appearances per session, generous gaps, close control remembered for the session, no sound, no overlap with Shop/cookie/support controls. On small screens use a compact variant or suppress it if it obstructs shopping. Respect reduced motion. Suppress when there are no eligible real events. Design previews may use clearly labeled sample data, removed/disabled in production.
+
+Implementation later: verified event → minimal server-side record → public feed with no personal/order identifiers → restrained UI. Deduplicate retries, exclude test/cancelled/refunded events where appropriate, expire stale records and keep credentials server-side. This is a small optional backend feature; the rest of the initial site can remain statically served.
+
+CURRENT TECHNICAL IMPLEMENTATION AND LAUNCH OPTIONS
+
+The local photographic revision is being implemented in the existing Astro frontend with Canvas 2D compositing and GSAP/ScrollTrigger. Photographic scenes and transparent PNG objects provide the visual material; GSAP coordinates continuous scroll progress and transitions. Semantic HTML carries readable copy, interaction targets and commerce UI. Manrope and Cormorant Garamond are locally served. The conventional source tree and lockfile support later transfer; no hosting or paid service has been purchased.
+
+Active procedural 3D hero imports are being replaced. Prior Three.js world/model code is retained as backup/reference and does not represent a continuing user requirement. The geographic globe's earlier Natural Earth land/Turkey data remains a source of accurate coordinates and outlines. COBE is a historical v1 reference. A dependency or old module remaining on disk does not establish what the active revision renders.
+
+Canvas-based photographic compositing must maintain the requested connected downward flow and object continuity. A static panel swap does not satisfy the user merely because it uses better photographs. Contextual hover/focus and click/tap zoom provide optional inspection without permanent model buttons. Preserve accessible copy, direct shopping, reduced-motion alternatives, image/canvas failure handling and normal navigation.
+
+Generated photographic PNGs are visual demo concepts, not supplier photography, a factory simulation or proof of special processing. Record prompts/method/provenance and maintain the correct supplied logo and SKU facts. No additional supplier assets or business account are needed to continue the demo. A real MP4 export is planned but not yet claimed complete; export and inspect an actual file before reporting a delivered film. New build/browser QA must be recorded after integration.
+
+Launch architecture:
+• Custom frontend + Shopify catalog/cart/hosted checkout remains the selected commerce direction. The local frontend exists; Shopify store/product/merchant integration does not. Production pricing and availability must come from the configured merchant catalog.
+• A Shopify theme/Hydrogen implementation is an alternative only if the team later chooses a different maintenance model. It is not the current local demo implementation.
+• Webflow/Elementor and the supplied ecommerce templates are references, not purchased or selected tools for this build. The user did not approve the shown templates' visual direction.
+• Long-term source ownership, hosting, domain migration and launch deployment remain separate decisions. No public/private hosted preview is claimed; the current preview is local.
+
+Selected commerce flow: product → Add to cart → cart drawer/page (quantity/remove/subtotal) → Checkout → Shopify-hosted checkout → confirmation. Shopify Storefront Cart API supports creating/updating a cart and retrieving its checkout URL. Final shipping/taxes/payment methods depend on merchant configuration and customer destination. Keep cart state separate from the animation completion state so replay never empties a cart. Restore/revalidate price/stock when revisiting a cart. The Shopify store is not yet open; design and clearly marked test prototypes can proceed, but live purchasing cannot be claimed ready until store setup and end-to-end checks are complete.
+
+The linked coffee-dropshipping article is general background; EKÜP's confirmed U.S.-inventory model is not supplier-to-customer dropshipping. No new supplier should be selected merely because it appears in that list.
+
+REGIONAL DOMAINS AND ANALYTICS
+
+Desired future arrangement: .com for U.S./intended international presence and .tr or an approved Turkish domain for Turkey. Existing .com currently hosts Turkish commerce, so migration requires its owner's coordination and redirects that preserve relevant old URLs. No DNS/domain changes now.
+
+Use a visible market/language selector and remember an explicit choice. Location can suggest a market; it should not trap travelers/VPN users or force them away from a chosen version. Keep stable locale URLs, cross-links, appropriate hreflang/canonical configuration and separate currency/catalog/fulfillment settings. A visitor's IP location, language, billing address and shipping eligibility are different things. Google advises against location-based content dependence and automatic language redirects that prevent access to versions.
+
+Track useful funnel events when analytics are chosen: story started/completed/skipped, ritual selected, product viewed, add to cart, checkout started and verified paid order. Cart/checkout actions are not completed purchases. Real conversion attribution and recent-purchase notifications require Shopify order data. No tracker has been installed.
+
+IMPLEMENTATION ROADMAP AND REMAINING WORK
+
+1. Preserve product truth while using demo content
+The supplied-artwork catalog and source register remain the baseline. The local demo may use generated scenes, fictional draft copy and sample commercial data as authorized. Before release, collect final English names/art, format/grind, composition/origin, process/roast facts, sensory notes, pack/storage facts, U.S. availability and price. Unknown supplier details do not block this prototype; they do block unsupported factual claims at launch.
+
+2. Complete and review the photographic cinematic revision
+Integrate Canvas 2D photographic layers and transparent PNG objects with GSAP, replacing active procedural 3D hero imports while retaining old source as backup. Verify continuous downward movement, coherent shared-object transitions, sparse sourced quality copy, contextual hover/focus/click zoom and accurate geography. End the homepage hero at three preparation branches → three package families → Explore/product detail/cart. Reserve US home/cup continuation for full Our Story. Brand tokens, timing and wording remain reviewable.
+
+3. Complete motion/accessibility/device QA
+After integration, check no upward reversal after completion, deliberate Home refresh/Story replay, ordinary Home/Back, skip/direct shopping, Explore-to-product/cart, all four SKU choices, contextual zoom/close, keyboard/touch, reduced motion and slow/failed image loading. Cap canvas resolution, pause unnecessary rendering and preserve readable content/controls if canvas or assets are unavailable. Test actual phones before claiming coverage. Record new-version results separately; prior v2 QA does not validate this revision. Export and inspect a real MP4 if producing the planned film artifact.
+
+4. Refine assets and physical packaging
+Keep exact logo geometry and product distinctions. The generated fronts are concepts; refine approved all-English packaging on the original dielines with correct editable type, facts, dimensions and printer specifications. Do not invent barcodes, fine print, certifications or batch dates. Replace any representative farm/factory claim with documented facts before launch. Maintain asset prompts/licenses/provenance and source handoff notes.
+
+5. Connect real commerce and operating content when ready
+Create/configure Shopify under the intended business owner when requested and account/business information is available. Populate actual products, prices and U.S. inventory; configure merchant payments/shipping; then integrate and test cart/hosted checkout. Confirm U.S. support, shipping/returns and policies. Replace or suppress sample prices/activity/shipping fields; verified order data is required for genuine purchase notices. No real account, payment or additional business information is required for continued demo work now.
+
+6. Release and handoff
+Check build, product correctness, metadata, actual destinations/forms, accessibility and regional behavior. Coordinate any .com/.tr migration with the Turkish site's owner. Transfer source, lockfile, asset/license record and deployment instructions to the chosen GitHub/hosting destination. Public deployment, printing and live payments are not part of completed work. Keep all infrastructure separate from trading projects.
+
+Priority now: complete continuous photographic compositing and research-based quality copy → connect the three-family Explore/product/cart ending and contextual interactions → record new-version QA → create/inspect the planned MP4 export → refine physical packaging → configure real Shopify/operating content → release checks → authorized launch/handoff. Do not describe an in-progress canvas revision as a tested release or an exported film. No launch date is promised.
+
+CONFIRMED DECISIONS AND OPEN DETAILS
+
+Confirmed latest direction: continuous downward photographic/transparent-PNG cinema replaces the rejected game-like 3D presentation; sparse sourced quality copy; contextual hover/focus facts and click/tap zoom without a persistent model toolbar; homepage hero ends with Turkish/Filter/Espresso preparation branches → corresponding packages → Explore/product details/cart; full Our Story may continue through US home/cup. All-English physical packaging, four SKUs across three families, no reverse replay after completion, deliberate Home refresh/Story replay, Shopify-backed live commerce, unopened Shopify store and US-held inventory remain confirmed. Generated/demo imagery and simulated commerce remain authorized.
+
+Current revision choices still open to review: Astro/Canvas 2D/GSAP photographic compositing, Manrope/Cormorant Garamond, warm cream/coffee/copper palette, brief accurate geographic intro, chapter pacing and contextual zoom behavior. The old eight-chapter procedural world and game-like Brew Lab are historical, not active requirements. New build/browser QA and a real MP4 export remain to be recorded by the implementation task. Sample recent-purchase activity is demo data; a verified live feed remains future integration.
+
+Information for Emirhan/supplier before release; none is a blocker for the demo:
+1. Final EKÜP naming and package revision; relationship to current E³ identity.
+2. Growing country/region and composition per SKU; approved sensory notes and processing facts.
+3. Roast/pack dates and sequence, packaging and inventory-age policy.
+4. U.S. stock location, availability, delivery expectations and returns/support owner.
+5. Launch USD prices, inventory quantities and Shopify/merchant ownership details.
+6. Rights/availability for logo, packaging and any documentary photography/footage used at release.
+
+Do not infer these from representative assets. The user has already confirmed U.S. inventory and selected Shopify checkout; do not ask again whether to use only outbound marketplace purchase links.
+
+SOURCE ASSETS
+
+Original local files (transfer these separately if moving accounts/machines):
+• ~/Downloads/100gr_türkkahvesi_abd_doypack-2.pdf
+• ~/Downloads/250gr_çekirdej_filtrekahve_abd_flatbottom-2.pdf
+• ~/Downloads/250gr_öğütülmüş_filtrekahve_abd_flatbottom-2.pdf
+• ~/Downloads/500gr_espresso_ABD_flatbottom-2.pdf
+• ~/Downloads/ABD LOGO 2.pdf
+• ~/Downloads/EKUP-1CgDWI56g2xJNEMEVff4sXAj_xQlWAAdF.jpg
+• ~/Downloads/EKUP-18NsmnkE9c1TJTRLX_JOqoMSlUzx-0PhS.jpg
+• ~/Downloads/Gemini_Generated_Image_bz1959bz1959bz19.jpg
+
+Research sources and individual reference coverage follow below.
+
+VIDEO REFERENCE LEDGER
+
+All seven supplied video references were investigated through their public pages/metadata/descriptions and selected actual playback frames. Complete transcripts were not obtained. None is represented as watched end-to-end. The original playlist contains 33 videos at review time; its titles were inventoried, not all episodes watched. This is enough to identify useful directions for the proposed prototype, not a claim of exhaustive course completion.
+
+1. Sean Kochel — scrollable 3D website tutorial, 13:15.
+   https://youtu.be/B1p2qI1ucMw?si=eOKl0QQf_RB4ASSt
+   Read descriptions/chapters and the linked Scroll World README; sampled approximately 10:36, 10:51 and 11:16. Dark isometric tech-world camera movement and side copy. Useful idea: a camera journey can be made from pre-rendered scenes. The current repository pipeline may differ from the video's version. No repository installed and no generated-media service invoked.
+   https://github.com/oso95/scroll-world
+
+2. Nicolai Palmkvist — scroll-controlled video with GSAP/Elementor, 5:53.
+   https://youtu.be/s7n9vRFvmM0?si=ZcZmu2ieL-_6aBGP
+   Read descriptions/chapters; sampled watermelon breakup at about 0:10 and a later frame at 4:38. Strong reference for coffee transformation and bidirectional scrubbing. Realistic source footage supplies the effect; using GSAP does not require Elementor. The described watermelon footage requires its own license.
+
+3. Nicolai Palmkvist — business-site redesign showcase, 11:13.
+   https://www.youtube.com/watch?v=Osnd1m7Jxg4&list=PLrBEiKv9M1MblyaXsyx99bpk0KfxfE0ij
+   Read descriptions/chapters; sampled juice redesign near 6:44. Playlist inventoried only. Useful hierarchy, product staging and cohesive art direction; this is a showcase rather than the first lesson of a completely reviewed GSAP course.
+
+4. JavaScript Mastery — animated React/Tailwind/GSAP cocktail-site course, 2:28:00.
+   https://youtu.be/AW1yfBKRMKc?si=_vUdDlcZvPiUIRnr
+   Read visible chapters/description; sampled opening and around 31:02–31:31. Those samples were workshop material, not a complete final choreography review. Relevant unreviewed sections include hero animation at 1:12:10, art section at 1:46:25 and menu at 1:58:10. Use official GSAP documentation for implementation details rather than assuming all tutorial behavior was validated.
+
+5. AI LABS — Codex website-design workflow, 25:21.
+   https://youtu.be/pHstb0JGGhE?si=a2t21pwMbvTjuicu
+   Metadata, creator chapters and opening diagram reviewed; additional actual frame sampled at 20:16 shows purple/white marketing layout, bento cards/charts and an iterative chat/code workflow. Topics cover setup, visual system, browser checks, tailored imagery, refinement and checkpoints. Useful discipline for maintaining one brand system. The creator is a third party; model claims and tutorial commands are not official product documentation or instructions for this task.
+
+6. Enovair — Codex build/revise/deploy workflow, metadata 10:31 (player 10:30).
+   https://youtu.be/83QV4n7RZE8?si=YD_cxoaETHGEFXiS
+   Metadata/description reviewed; actual frames sampled 5:15, 6:18 and 8:24. Home-service/garden imagery, a green/cream site with lime CTA, then Hostinger promotion. Useful workflow example; it does not establish the right host or cinematic direction for EKÜP. No host purchased.
+
+7. Daps — Pinterest-inspired cinematic GSAP product page, metadata 23:44 (player 23:43).
+   https://youtu.be/bLI-DdOWyUA?si=dZ6n1eJ5F_Z_VLs7
+   Metadata/description reviewed; actual final-build frames sampled at 18:59 and 21:21. Black/lime energy-drink composition with left-side copy, large right-side product, liquid/light reveal and variant details. Closest fit to the desired composition and chapter flow; use EKÜP's own colors and imagery. Creator describes HTML/CSS/JS/GSAP and video-to-frame production; underlying code/performance was not audited.
+
+COMPONENT AND COMMERCE REFERENCES
+
+The user's 21st.dev preview-query URLs currently sometimes open a generic homepage. The corresponding direct component pages were opened and their live previews inspected:
+• COBE Globe: https://21st.dev/@shuding/components/cobe-globe
+  Upstream: https://github.com/shuding/cobe ; configuration: https://cobe.vercel.app/
+  MIT label/source verified. Historical inspiration and v1 globe choice; replaced in v2 by a geographic Three.js/Natural Earth globe with a Turkey outline.
+• Meteors: https://21st.dev/@manuarora700/components/meteors
+  Original reference: https://ui.aceternity.com/components/meteors
+  MIT shown. Adapt sparse motion into coffee beans/grounds inside selected components.
+• Murmuration: https://21st.dev/@kedhareswer/components/murmuration-wordmark
+  MIT shown. Live flock preview viewed; full particle cycle not exhaustively tested. Adapt gathering/scattering behavior with a crisp exact logo overlay.
+• Ecommerce category: https://21st.dev/community/templates/s/ecommerce
+• YukoHealth: https://21st.dev/@larsen66/templates/yukohealth-storefront
+  Listing/initial preview inspected; paid plan required for download at review time. No source purchased or imported. User explicitly did not like these ecommerce templates; they are structural references, not design approval.
+• Shopify background article: https://www.shopify.com/blog/9-dropshipping-coffee-suppliers
+  Read; current page is an eight-supplier 2026 article despite the old URL. Its dropshipping model differs from EKÜP's U.S.-held stock. Do not treat it as evidence of EKÜP quality or a direction to replace the supplier.
+
+Component-code licenses do not grant rights to unrelated photos, video, fonts or trademarks. Preserve applicable notices. No paid ecommerce template was purchased/imported. The current photographic revision uses GSAP with Canvas 2D compositing; Three.js served the historical v2 procedural world/geographic globe, and COBE served v1. Old dependencies/source may remain as backup. Locally served font licenses and asset provenance are recorded with the source. GSAP's current Standard License permits ordinary commercial use without charge; it is its own license, not MIT:
+https://gsap.com/community/standard-license/
+
+COFFEE SOURCE REGISTER
+
+Sources support the general facts described above, not an independent certification of EKÜP quality. Supplier/product claims come from the supplied artwork and require SKU-level confirmation. Links were reviewed on October 18, 2026.
+
+• World Bank WITS / UN Comtrade — Turkey green-coffee import partners, 2025, HS 090111. Demonstrates importing context, not EKÜP sourcing. Aggregate quantity field was inconsistent, so no total volume is relied upon.
+  https://wits.worldbank.org/trade/comtrade/en/country/TUR/year/2025/tradeflow/Imports/partner/ALL/product/090111
+• National Coffee Association — U.S. reliance on imported coffee.
+  https://www.ncausa.org/advocacy/coffee-and-trade
+• UNESCO — Turkish coffee preparation, hospitality and cultural tradition; not a brand endorsement or crop-origin certificate.
+  https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645
+• World Coffee Research — multi-country cup-quality research on genetics/environment and other influences, June 10, 2024.
+  https://worldcoffeeresearch.org/news/2024/cup-quality-gxe-imlvt
+• Current quality-story matrix, scope and evidence gates: ekup-demo/docs/QUALITY-STORY-EVIDENCE.txt. New primary evidence adds:
+  Rabelo et al. (2021), quaker-bean additions: immature beans can alter aroma/flavor; effect depends on concentration and bean characteristics, not every isolated defect.
+  https://doi.org/10.1016/j.foodchem.2020.128304
+  Agronomy (2023), ripe-stage comparison: no significant sensory differences among its three evaluated ripe stages; do not claim progressively redder always means better.
+  https://doi.org/10.3390/agronomy13020341
+  Münchow et al. (2020), eight sensory studies: roast color and timing change attributes; longer/darker tended toward more bitterness and less fruitiness/acidity/sweetness. No universal “slow roast is superior” conclusion.
+  https://doi.org/10.3390/beverages6020029
+  Carvalho et al. (2023), defective-bean mixtures: sensory detection and consumer acceptance need not move together. Difference is not automatically preference or superiority.
+  https://doi.org/10.1111/joss.12873
+• World Coffee Research — Robusta variety catalog, including varieties with high cup-quality potential.
+  https://varieties.worldcoffeeresearch.org/robusta
+• Specialty Coffee Association — attributes and dimensions of coffee value assessment.
+  https://sca.coffee/sca-news/25/issue-19/from-value-to-values-determining-the-worth-of-coffee-whbh3
+• NCA — June 2, 2026 specialty-consumption survey release. The reported 47% uses the issuer's broad beverage-based specialty definition; it does not mean independently graded beans or measure agronomic knowledge.
+  https://www.ncausa.org/newsroom/Specialty-Coffee-Consumption-Remains-at-Record-High
+• NCA About Coffee — cherry/seed lifecycle, different processing methods, roasting and cooling.
+  https://www.aboutcoffee.org/origins/lifecycle-of-coffee/
+• Yeretzian et al. (2002) — primary research measuring volatile changes in roasting, university repository.
+  https://digitalcollection.zhaw.ch/items/3b7ea752-a4ec-4d17-9a3a-ea3132360599
+  https://doi.org/10.1007/s00217-001-0424-7
+• Smrke et al. (2018) — primary degassing study; repository abstract reviewed, full PDF retrieval timed out. Does not prescribe an EKÜP resting window.
+  https://digitalcollection.zhaw.ch/items/4789f6f9-a182-4840-a313-54a3e8445aec
+  https://doi.org/10.1021/acs.jafc.7b03310
+• SCA Coffee Decoded — scientific explanation of freshness, aroma/gas release and oxidation. General explanation, not these bags' shelf-life validation.
+  https://sca.coffee/sca-news/coffee-decoded-9-fresh-coffee
+• Smrke et al. (2022) — primary study of storage after opening; university abstract reviewed. Supports storage/reclosure effects, not universal package performance.
+  https://digitalcollection.zhaw.ch/items/48122922-c9a1-49de-94f8-1d74c0d33c5c
+  https://doi.org/10.1016/j.fpsl.2022.100893
+• SCA — espresso mechanism and a historical 2017 barista survey. Supports hot water under pressure, not one mandatory current recipe.
+  https://sca.coffee/sca-news/25-magazine/issue-3/defining-ever-changing-espresso-25-magazine-issue-3-zyx36
+• UC Davis — coffee research publications and extraction/engineering explanation.
+  https://coffeecenter.ucdavis.edu/faculty-research/publications
+  https://bae.ucdavis.edu/news/engineers-guide-coffee-bean-brew
+• FDA — high-level food-import responsibilities, for Emirhan's separate import/legal workstream. No compliance determination or FDA-approved marketing claim is made here.
+  https://www.fda.gov/food/food-imports-exports/importing-food-products-united-states
+
+TECHNICAL SOURCE REGISTER
+
+• Historical v2 Three.js renderer/geographic sphere implementation; provenance and its bounded checks are in ekup-demo/docs/CINEMATIC-SOURCES.txt. These are not new photographic-revision QA results:
+  https://threejs.org/docs/pages/WebGLRenderer.html
+  https://threejs.org/docs/pages/SphereGeometry.html
+• Natural Earth land polygons and Turkey country outline used by the prior geographic globe and available as an accuracy reference; public-domain data, not coffee-origin evidence:
+  https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/
+  https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/
+  https://www.naturalearthdata.com/about/terms-of-use/
+• GSAP ScrollTrigger — scroll-linked timelines and pinning:
+  https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+• GSAP matchMedia — responsive/reduced-motion variants:
+  https://gsap.com/docs/v3/GSAP/gsap.matchMedia()/
+• Astro islands and static deployment — HTML-first content with isolated interactive components:
+  https://docs.astro.build/en/concepts/islands/
+  https://docs.astro.build/en/guides/deploy/
+• Shopify external Buy Button and Storefront cart-to-checkout documentation — still requires configured merchant/payment capabilities:
+  https://help.shopify.com/en/manual/online-sales-channels/buy-button
+  https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart/manage
+• Shopify order webhooks/events — actual paid-order signal; select and recheck the supported API version during implementation:
+  https://shopify.dev/docs/api/webhooks/latest
+• Google Search Central — stable locale URLs, hreflang and access to regional/language versions:
+  https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
+  https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages
+• MDN — media currentTime and reduced-motion preference:
+  https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime
+  https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+• web.dev — animation performance guidance:
+  https://web.dev/articles/animations-guide
+• W3C — pause/stop/hide and optional interaction-motion reduction guidance:
+  https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html
+  https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html
+• Font specimens for proposed visual exploration, not final approval:
+  https://fonts.google.com/specimen/Manrope
+  https://fonts.google.com/specimen/Cormorant+Garamond
+
+MAINTENANCE RULE FOR THIS BRIEF
+
+As the user or supplier supplies new facts, update the relevant entry and its source/date. Distinguish user-confirmed operations, supplied-artwork claims, observed website behavior, general research and proposed design. Replace superseded decisions rather than leaving contradictory instructions. Never let a decorative picture, generic tutorial or old Turkish product page fill an unknown U.S. product field. Keep this project isolated, and hand this file plus the original assets to the next collaborator.

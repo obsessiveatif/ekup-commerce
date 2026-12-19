@@ -1,0 +1,29 @@
+EKÜP V4 — FRONT MACHINES AND MATCHED CHERRY PARTS
+2026-10-19
+Built-in image_gen used; generated concept assets, not documentary factory or farm photography.
+Original source PNGs are retained; v4 files copied byte-for-byte from the tool outputs.
+
+roaster-front.png
+Reference: public/assets/cinema/roaster.png
+Exact prompt:
+Use case: precise-object-edit. Asset type: transparent photographic animation part for EKÜP coffee scroll film. Input image: existing roaster is the identity/material reference. Rephotograph this same premium small industrial coffee roasting machine in an EXACT STRAIGHT-ON FRONT VIEW, symmetrical centered vertical composition, camera looking straight at front, no three-quarter perspective. Keep brushed stainless steel, muted deep olive housing, restrained copper front drum, realistic screws/dials. Single machine only. Top center open steel hopper, no lid, visible GREEN unroasted beans filled near its brim. Lower front circular cooling tray is FILLED with roasted brown coffee beans near its brim; realistic shallow ellipse visible at top of cooling tray. At the very center of the cooling tray's bottom front, a SHORT OPEN DOWNWARD DISCHARGE CHUTE with dark open mouth. It must pour vertically downward into open empty space below. Two slender side legs leave center beneath the chute unobstructed. No platform, cup or tray below outlet. This will be animated with incoming beans landing on existing top pile and outgoing beans from lower mouth, so both contact points must be clear. Photoreal commercial machinery photograph, tactile metal, soft warm studio key light upper left, no cartoon, no drawing. Entire machine with 5% transparent padding, square framing. True alpha transparent background, no backdrop, no floor, no cast shadow outside machine, no text, no arrows, no loose flying beans, no people. Preserve sophisticated reference materials but change viewpoint and outlet geometry as specified.
+
+preparer-front.png
+Reference: public/assets/cinema/three-paths.png
+Exact prompt:
+Use case: precise-object-edit. Asset type: single photographic front-facing preparation machine cutout for an animation. Input image: existing three coffee machines is material/design reference. Create ONE premium compact industrial coffee hopper / grinder / dosing unit, dead straight-on frontal view, centered symmetrically, not a three-quarter view. It has a clear glass bean hopper with NO LID and NO lid knob; its elliptical OPEN TOP is fully accessible to falling beans. Hopper already filled to the very brim with rich roasted coffee beans, small natural heap above rim, no loose floating beans. Under hopper a compact desaturated dark olive motor body with brushed stainless steel and restrained copper circular adjustment dial on front. At the very bottom CENTER a short DOWNWARD discharge nozzle with clearly visible dark open mouth. Two slender metal side legs support it with open transparent empty space under center nozzle. NO cup, collection container, portafilter, tray, or base plate blocking downward output. Keep photoreal metal and glass, tactile premium machinery, sophisticated soft warm studio light from upper left. Entire single tall machine, square framing with transparent padding. True transparent alpha background, no floor/shadow/backdrop, no arrows, no labels or text. Match reference materials but make the hopper genuinely open and discharge vertically down.
+
+cherry-parts.png
+Reference: public/assets/cinema/cherry-open.png
+Exact prompt:
+Use case: precise-object-edit. Asset type: two-part matched photographic sprite sheet for a coffee cherry opening animation. Input image is the exact coffee cherry identity and cutaway anatomy reference. Create a wide transparent PNG with TWO isolated equally sized coffee cherries side by side, same upright pose, same stem, exact same silhouette, camera and lighting and scale. LEFT: this exact cherry with the front red skin entirely CLOSED, intact ripe glossy red skin, not sliced. RIGHT: same cherry with front skin peeled aside like the input reference, but REMOVE BOTH pale green coffee seeds, exposing their moist cream colored two empty seed cavities. Do not leave any seeds inside. Preserve realistic red shell, cream flesh, fine delicate membrane. Both views must register when overlaid at the same center, same top and bottom. Each cherry fits its half of image with generous transparent gap around it and no overlap. No labels, text, arrows, ground, shadows, additional fruits or seeds. Photographic macro quality, not illustration, matching exact reference warm upper-left lighting and biological surfaces. Truly transparent background. The closed left cherry will split into left/right skin panels in code, the empty right interior will remain underneath and two separate seeds will be placed into it.
+
+Anchors are registered in src/scripts/photo-compositor.js CONTACTS. The cherry atlas is cropped at [82,26,770,827] and [889,26,770,827] so both matched views share a local frame. Runtime Canvas masking, splitting and translation animate the supplied photographic parts. This is authored 2.5D motion, not volumetric footage or a live physical simulation.
+
+SHA-256 (copied final PNG files):
+roaster-front.png dcc539b9c92ca9182085b69dd86c9e8063f73c80cdb11c5fa2a04e79fa8e52ab
+preparer-front.png 4d6ae25b9db678c6966d55061ab7e1b0e42b25f6a2b3fbda1b902a16d49456f4
+cherry-parts.png a404e3a33ebb763dd375ba09a54eff36b5967988f5f61971f9897c11e858cfb0
+
+Further matched parts: CINEMA-V4-BRANCH.txt, CINEMA-V4-PACKS.txt,
+CINEMA-V4-DISPENSER.txt. New generated parts preserve their tool-provided alpha.

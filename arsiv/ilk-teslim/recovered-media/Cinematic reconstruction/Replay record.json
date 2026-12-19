@@ -1,0 +1,173 @@
+{
+  "title": "Photographic hero editorial reconstruction",
+  "date": "2026-11-22",
+  "historicalEditDate": "2026-11-20",
+  "historicalStatus": "The 16s pre-retry timing proof is an original preserved file. The gate prefix and edited ending were built on Nov 20. The session ended before the final original-plus-retry master was exported.",
+  "replayStatus": "Assembled locally for handoff on Nov 22 with the dated source edits. No generation request, site integration or deployment was made.",
+  "master": {
+    "file": "recovered-media/Cinematic reconstruction/EKUP-Cinematic-Hero-16s-reconstructed.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 384,
+    "durationSeconds": 16.0,
+    "codec": "h264",
+    "hasAudioStream": false,
+    "bytes": 20356200,
+    "sha256": "9f4e17a0b16265b175bcc6dacf76ed6793cae033a2106757cb42c151cbdbaf12",
+    "sourceOrEditSettings": "384 frames. Original November 20 finishing script using frames 0–230 of the prefix followed by frames 63–215 of the editorial ending. Brand grade, silent H.264 4:2:0 BT.709 HD, GOP 12, fast-start, CRF 17, medium preset.",
+    "archivalClass": "Local handoff reconstruction on 2026-11-22"
+  },
+  "provenance": "The originals of the two 30s Seedance takes came from the project. The 9s retry is the actual original provider output. Intermediate files in this folder were reproduced from archived scripts and inputs. Exact bit identity to expired November 20 temporary intermediates cannot be asserted.",
+  "sequence": [
+    {
+      "framesInclusive": [
+        0,
+        211
+      ],
+      "action": "Photographic branch → cherry → seed → working roaster. Original photographic opening retimed and placed under the website layout."
+    },
+    {
+      "framesInclusive": [
+        212,
+        230
+      ],
+      "action": "Registered release from the fresh gate-to-shelf generation. Fresh source frames 44–62."
+    },
+    {
+      "framesInclusive": [
+        231,
+        247
+      ],
+      "action": "Continue into the falling batch from fresh source frames 63–79."
+    },
+    {
+      "framesInclusive": [
+        248,
+        341
+      ],
+      "action": "Original photographic downstream coverage, including three-lane shot, corrected colors, right-lane fine grounds, pouch filling and foil closure."
+    },
+    {
+      "framesInclusive": [
+        342,
+        383
+      ],
+      "action": "Fresh three-pack stone shelf, optically aligned to closed bags. Center-framed final purchase composition."
+    }
+  ],
+  "verification": {
+    "fullDecode": "FFmpeg -xerror decode of the 384-frame master passed.",
+    "randomSeeksSeconds": [
+      0,
+      2.083333,
+      4.25,
+      7,
+      11.5,
+      15.958333,
+      2.083333
+    ],
+    "faststart": true,
+    "registration": "The historic roaster scale and offsets were reproduced (scale 1.0130069256, x +4.0226707458 px, y +3.7348268032 px).",
+    "seam": "Image-difference check 5.44/255 at the junction, 7.45/255 at the adjacent step.",
+    "generatedCredits": 0
+  },
+  "replayIntermediates": [
+    {
+      "file": "recovered-media/Cinematic reconstruction/01-Opening-retime-7s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 168,
+      "durationSeconds": 7.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 22849879,
+      "sha256": "6c4aaf36089342f412bffe69d4b7dca2bdda8a5789a4faf796536b0b24120c18",
+      "sourceOrEditSettings": "First 168-frame retime of the original Seedance opening.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/02-Opening-for-web-7s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 168,
+      "durationSeconds": 7.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 20751458,
+      "sha256": "ba115ac418d0a85dc6b90484aa6f57536aa96496200b1fadc96a5b74cab86d53",
+      "sourceOrEditSettings": "Opening retime reframed for website negative space with tracked botanical masks.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/03-Three-lane-coverage-9s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 216,
+      "durationSeconds": 9.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 15697121,
+      "sha256": "e907703270d46366e4c5295c3e453cca55f72372d727406573736912df3618eb",
+      "sourceOrEditSettings": "Original photographic continuation retimed and corrected for downstream bean colors and fine grind in the right lane. Backup worked out before the two-frame retry.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/04-Opening-and-gate-231f.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 231,
+      "durationSeconds": 9.625,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 31787121,
+      "sha256": "6bf85c120d32cc1d6ceeb9acab0543dcb7c0a137f7c734262f6fe8d006da670a",
+      "sourceOrEditSettings": "212 frames of original Seedance photographic motion staged for web, then 19 registered fresh gate frames from the retry (44–62).",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/05-Edited-ending-216f.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 216,
+      "durationSeconds": 9.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 18930235,
+      "sha256": "333e1a620a23f6e6f0afdbbe14803937f9ecf9c3dab52d69a5ef68a7ef33c384",
+      "sourceOrEditSettings": "Local edit of original source and the nine-second retry. The associated editing map gives the source at each frame.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/Long-opening-timing-study-212f.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 212,
+      "durationSeconds": 8.833333,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 27019414,
+      "sha256": "64ba7279a5d783626e63b6bd0594ec1e9fec3155f58adfcd14aaf14fe665e0f1",
+      "sourceOrEditSettings": "Revised 212-frame original photographic opening retime, upstream of the web stage and gate match.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    }
+  ],
+  "editingSources": "recovered-authoring/",
+  "sourceAssets": [
+    "project/outputs/higgsfield-film-review/opening.mp4",
+    "project/outputs/higgsfield-film-review/continuation.mp4",
+    "recovered-media/Higgsfield-Cinematic-Gate-to-Shelf-9s.mp4"
+  ],
+  "visualInspection": "Filmstrip.jpg",
+  "knownReviewPoints": [
+    "Side hoppers contain beans already and the center receives the moving batch.",
+    "The foil tops close in the coverage. The scene does not document an actual sealing machine.",
+    "Product fronts were generated and may differ in fine lettering from print-ready packaging. Final web overlay geometry is pending approval."
+  ]
+}

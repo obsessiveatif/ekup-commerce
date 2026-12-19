@@ -1,0 +1,198 @@
+EKÜP USA — Offline photographic hero video export
+Prepared October 18, 2026
+
+PURPOSE AND CURRENT STATUS
+
+tools/export-cinema.mjs exports the same photographic canvas composition used by
+the website to a real H.264 MP4. This is animation/compositing of generated still
+PNG/image assets: movement, scaling, layering and transitions supplied by the
+compositor. It is not AI-generated motion footage, optical-flow interpolation,
+documentary footage, a recorded factory, or a continuous physical 3D simulation.
+
+The final local hero MP4 was exported on October 18, 2026 after the centered
+composition/timing was approved. It contains the photographic visual sequence
+only, without an extra copy overlay or audio. JavaScript syntax, help output,
+--check-runtime and --check passed on Node 22.17.0/macOS before export.
+
+FINAL EXPORT RESULT
+
+File: ~/Documents/Codex/2026-10-18/974382/outputs/EKUP-PHOTOGRAPHIC-HERO.mp4
+Size: 9,468,940 bytes (9.03 MiB)
+Container duration: 00:00:30.00
+Video: H.264 High profile, progressive yuv420p, 1280 x 720, 24 fps
+Frames: 720, all successfully decoded; no audio stream
+Timeline: 672 animated frames, progress 0 -> HERO_END 0.745, then 48 held frames
+Encoder: FFmpeg 6.0 / libx264, CRF 20, medium preset
+Measured render/encode elapsed time: 6.2 seconds on this local runtime
+Faststart verified: moov atom offset 32, before mdat offset 9246
+MP4 SHA-256:
+  2ec6fecd096773d09d2fba5a10984043894962df976444bc05bc54ea94c6ad2e
+Compositor source SHA-256 at export:
+  4a21d6f70a8d92d031cc5350702a7941d4d685db4476d2c7f111881f4c154b3a
+
+The source at export used focalX = width * 0.5 and roaster center 2.9 + lower.
+Full video decode and frame-count/format checks passed. Six decoded frames at
+0, 5.8, 10.7, 16.2, 21.2 and 28.5 seconds were visually inspected: origin branch,
+cherry cutaway, falling green beans, centered roaster, three expressions and the
+three-package finale. No accidental black alpha background or missing principal
+subject appeared in these samples. The moving off-screen cherry at the selection
+transition is intentional. The final three packages are fully visible.
+
+This verifies encoding and sampled visual composition. It is not a frame-by-frame
+art review, a full interactive-browser/device audit or a public-hosting claim.
+Re-export if the compositor/assets change; the MP4 is a fixed source snapshot.
+
+Subsequent readiness check: --check passed with the actual compositor, all 11
+local images decoded, and HERO_END=0.745. An in-memory benchmark rendered 120
+frames at 1280 x 720 over progress 0 -> 0.745 after 8 warmup frames. No movie or
+frame files were written. This benchmark includes composition and raw RGBA pixel
+readback, and excludes FFmpeg encoding, browser work, network and file output.
+
+Measured on this local Node 22.17.0/native canvas runtime:
+  Asset decoding: 38.06 ms (11 images)
+  Per-frame process CPU time (user + system): median 6.54 ms; p95 13.84 ms
+  Per-frame elapsed wall time: median 6.39 ms; p95 13.84 ms
+  Total benchmark elapsed: 879.11 ms for 120 measured frames
+  Peak process RSS reported by Node: 631.2 MiB
+
+These are bounded offline rendering costs, not browser frame-rate measurements
+or a device-performance guarantee. Native threads contribute to process CPU
+time. This benchmark predates the final centered-layout export and should not be
+substituted for its render/encode time. The completed movie remains visuals-only;
+no extra typography overlay was added.
+
+No browser automation, hosting, external account or rendering subscription is
+used. The app package.json/package-lock.json are unchanged by this export setup.
+The three photographic bean/cherry originals are never rewritten by this tool.
+
+SOURCE API
+
+The tool imports src/scripts/photo-compositor.js as an ES module. It requires:
+
+  ASSET_URLS: { name: '/assets/local-image.png', ... }
+  HERO_END: a number in (0, 1]
+  renderPhotoFrame(ctx, assets, width, height, progress, options)
+
+assets is a dictionary with the same keys as ASSET_URLS and decoded canvas Image
+values. The current planned HERO_END is 0.745. The export reads the actual value
+from the module rather than duplicating it in the exporter.
+
+The compositor also exposes CHAPTER_STOPS for the site. The exporter does not
+depend on that array or COPY; it samples the same continuous progress input.
+The callback return value, including hit targets and chapter, is not needed by
+the offline movie. It calls with hover:0, zoom:0, tilt:0, reduced:false.
+
+Only local /assets/ URLs under public/ are loaded. No remote asset fetch occurs
+during export. The pure compositor must not require a window/document or browser
+image decoder at import/render time. It should contain only visual composition;
+this exporter adds no title, typography, controls or audio on top of that output.
+
+RUNTIME ISOLATION
+
+Workspace runtime directory:
+  work/media-render/
+
+Installed exact versions:
+  @napi-rs/canvas 1.0.11
+  ffmpeg-static 5.3.0
+
+The npm runtime contains its own package.json, package-lock.json and node_modules.
+The package supplies the platform FFmpeg binary; the current macOS binary reports
+FFmpeg 6.0. Canvas and FFmpeg binaries are platform-specific. Use npm ci in the
+runtime directory after moving the project to another platform; do not copy a
+foreign node_modules tree. The exporter uses Node 22 or later.
+
+To recreate the separate runtime from the workspace root if it is absent:
+
+  mkdir -p work/media-render
+  npm install --prefix work/media-render --no-audit --no-fund --save-exact @napi-rs/canvas@1.0.11 ffmpeg-static@5.3.0
+
+With the existing runtime lockfile:
+
+  npm ci --prefix work/media-render --no-audit --no-fund
+
+Do not add these native export dependencies to the website's package.json.
+After transferring only the project directory, install an independent runtime
+elsewhere and pass its absolute path with --runtime.
+
+COMMANDS
+
+From outputs/ekup-demo/:
+
+  node tools/export-cinema.mjs --check-runtime
+
+Checks dependency resolution, native canvas creation and FFmpeg execution.
+It does not import the compositor, decode assets, draw a video frame or encode.
+
+  node tools/export-cinema.mjs --check
+
+Also imports the compositor, validates its API and decodes all local assets.
+It does not draw or encode a frame. A missing module or image fails explicitly.
+
+Once the composition and timing are approved:
+
+  node tools/export-cinema.mjs
+
+Default final output, relative to the project:
+  ../EKUP-PHOTOGRAPHIC-HERO.mp4
+
+In this workspace that is:
+  ~/Documents/Codex/2026-10-18/974382/outputs/EKUP-PHOTOGRAPHIC-HERO.mp4
+
+Default encoding/timeline:
+  1280 x 720 pixels; 24 frames per second
+  28 seconds of progress 0 -> actual HERO_END (672 frames)
+  2 additional seconds holding the final composition (48 frames)
+  Total 30 seconds / 720 frames
+  libx264 / H.264, CRF 20, medium preset, yuv420p, +faststart, no audio
+
+The last animated frame reaches HERO_END exactly; every hold frame uses the same
+progress and neutral interaction state. Progress is linear; the compositor owns
+any internal movement easing and chapter timing. Fractional duration overrides
+are rounded to whole frames. Width/height must be even for yuv420p.
+
+The tool fills a warm opaque canvas backing, calls the compositor, reads raw RGBA
+pixels and streams them directly to FFmpeg with backpressure. It does not create
+a folder of temporary PNG frames or alter the source images. It does not depend
+on a running dev server, browser viewport, network playback or real-time speed.
+
+Examples for subsequent deliberate variants:
+
+  node tools/export-cinema.mjs --output ../EKUP-PHOTOGRAPHIC-HERO-v2.mp4
+  node tools/export-cinema.mjs --width 1920 --height 1080 --fps 24 --duration 28 --hold 2 --output ../EKUP-PHOTOGRAPHIC-HERO-1080p.mp4
+  node tools/export-cinema.mjs --runtime /absolute/path/to/media-render
+
+Existing exports are preserved unless --overwrite is explicitly supplied.
+A render encodes into a temporary .partial.mp4 beside the destination and renames
+it only after successful encoding. Failures remove that partial file. Final file
+size, actual duration/frame count and elapsed render time print on completion.
+No successful-process message alone establishes acceptable visual quality.
+
+CHECKS FOR FUTURE EXPORTS
+
+Inspect the opening, cherry cutaway, processing/roast transitions, package scene,
+HERO_END and two-second hold. Check that transparent cutouts have clean edges,
+natural size/movement, no clipped subjects and no accidental black backgrounds.
+Confirm 30-second playback, dimensions/frame rate and start-of-file fast playback
+on the actual saved MP4. Review the movie separately from the interactive website:
+pointer inspection, click targets, scrolling and commerce are not in the movie.
+
+Record changed timing/format and new visual/encoding findings here after any
+subsequent export. Keep generated-image disclosure and per-asset provenance
+in docs/CINEMA-BEAN-ASSETS.txt and the corresponding scene-asset records.
+
+PRIMARY IMPLEMENTATION REFERENCES
+
+@napi-rs/canvas — native canvas, createCanvas and loadImage:
+  https://github.com/Brooooooklyn/canvas
+ffmpeg-static — platform FFmpeg executable distribution through npm:
+  https://github.com/eugeneware/ffmpeg-static
+FFmpeg rawvideo/MP4 format options, including faststart:
+  https://ffmpeg.org/ffmpeg-formats.html
+
+These references support the export mechanism, not coffee-brand factual claims.
+
+Post-export source refinement: mobile package sizing and full-Story cup pairing
+were updated after the recorded render. Neither changes the neutral desktop
+0..HERO_END frames of this export. Package hit-testing also changed only the
+interactive metadata. The export source hash identifies the render-time file.

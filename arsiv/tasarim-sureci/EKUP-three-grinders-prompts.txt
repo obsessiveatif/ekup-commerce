@@ -1,0 +1,35 @@
+EKÜP — Three open grinders
+Created: 2026-10-21
+Method: Built-in image generation tool (image_gen.imagegen), referenced_image_paths, transparent_background=true.
+Final asset: EKUP-three-grinders-open.png
+Canvas: 1774 x 887, PNG RGBA, true alpha transparency.
+Reference: EKUP-SWISS-VISUALS/01-story-images/08-grinder-front.png
+Intended order: Filter / Espresso / Turkish.
+These are concept machine visuals, not photographs of verified EKÜP equipment.
+
+EXACT IMAGE GENERATION PROMPT
+
+Use case: product-mockup. Generate one high-resolution landscape PNG with a TRUE TRANSPARENT BACKGROUND, containing exactly THREE different premium photographic coffee grinding machines in a single evenly spaced row. Use the attached grinder as a reference for realistic material detail and especially the useful engineering layout: open upper hopper, motor body, central downward discharge nozzle, and two side support legs leaving an unobstructed vertical path below the outlet.
+
+Composition: straight-on front view of all three, at the same scale, with a very slight elevation only sufficient to see inside the open hopper rims. Full machines including feet and outlets, all completely within frame. Align their bases and hopper heights. Each machine occupies around 62% of the image height. Generous transparent margin above and below and clean visible gaps between machines. No overlap. No floor, pedestal, scene, background color, checkerboard, or cast background shadow.
+
+The machines must look subtly different but form one exceptionally refined real-world industrial product family. LEFT, filter grinder: a wide rounded dark espresso-brown motor housing with restrained brushed copper adjustment dial, broad shallow clear hopper with stainless rim. CENTER, espresso grinder: an elegant slightly squared deep burgundy housing, smaller steel adjustment dial, tapered clear hopper and restrained stainless panels. RIGHT, Turkish grinder: a narrower cylindrical matte charcoal-black housing with fine-machined brushed metal grind-adjustment ring and a slightly taller straight-sided clear hopper. Every machine is mechanically plausible, sculptural, premium, photoreal, meticulously detailed and free of branding. Shared understated copper accents and brushed stainless steel side supports; absolutely no toy-like proportions or futuristic fantasy equipment.
+
+CRITICAL TOP GEOMETRY: all three hoppers are completely OPEN, uncovered and LIDLESS. Nothing above the opening: no cap, lid, floating lid, dome, axle or bridge. Put a modest visible pile of realistic small whole roasted brown coffee beans inside each hopper, with room to receive incoming beans. The three open mouths must be plainly visible and usable from directly above. No beans floating or falling in this still.
+
+CRITICAL BOTTOM GEOMETRY: on EVERY machine, the grinding chamber terminates in one short CENTRAL VERTICAL stainless discharge tube that points STRAIGHT DOWN toward the bottom edge of the image. The outlet is located beneath the motor body, not on its front face. No forward-facing chute. The nozzle hangs between two slender side legs. The space directly below each nozzle stays completely clear to the bottom of the image: NO catch tray, cup, bowl, portafilter, bottom crossbar, base plate, drawer or container underneath. Show the empty dark underside opening of each tube. These outlets will discharge vertically in a later animation, but must be EMPTY in this still.
+
+NO coffee powder, NO grounds, NO dust, NO pouring stream, NO steam, NO motion blur, NO output product. Grinding has not begun. This is a pristine ready-to-receive-beans reference frame.
+
+Lighting: controlled neutral studio softboxes, refined metal highlights, subtle realistic glass transparency, sharp natural photographic textures with consistent lighting across all three. Preserve object transparency and crisp alpha edges. No words, letters, numbers, labels, logos, arrows, interface, border or watermark. The finished image must be a reusable premium ecommerce cinematic asset, with realistic photographic rendering instead of an illustration.
+
+FLOW VIDEO PROMPT
+
+Use the supplied image as the exact reference for all three grinders. Keep their different designs, open lidless hoppers and downward-facing outlets unchanged.
+
+Place the complete machines side by side against the warm beige background of the Swiss poster reference. Use only its background color, without its lettering or airplane. Keep a wide, fixed front view with generous empty space above and below.
+
+Small roasted coffee beans fall from above into each hopper. Match their size to the beans already inside. They land directly on the existing pile, bounce gently and settle visibly. Keep the incoming amount modest so the hoppers do not overflow.
+
+Only the beans move. The grinders remain inactive, and all lower outlets remain empty. No grinding, powder, dust or discharge yet. No lids, text, logos, cuts, machine morphing or cropped parts. End with the beans settled.
+

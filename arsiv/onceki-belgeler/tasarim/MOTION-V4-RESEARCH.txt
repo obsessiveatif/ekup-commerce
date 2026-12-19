@@ -1,0 +1,241 @@
+EKÜP MOTION V4 — RESEARCH AND DESIGN RECOMMENDATION
+2026-10-19 | Research only; no implementation changed by this research task.
+
+DECISION
+
+Keep the current shared Canvas photo compositor as the practical V4 foundation,
+but replace generic falling sprites with registered contact geometry, separate
+occlusion layers, and a deterministic material-transfer sequence. GSAP supplies
+timing and scroll control. It does not manufacture missing imagery, turn a flat
+photo into a volumetric object, or solve collisions automatically.
+
+For a frontal, directed camera, a carefully built 2.5D scene can achieve the
+requested story. Genuine out-of-plane cherry rotation, deforming peel, freely
+rotating machinery, or physically colliding bean piles require additional art:
+matched rendered views, an offline rendered sequence, or modeled 3D assets.
+Moving the same single PNG more elaborately cannot reveal its absent surfaces.
+
+CURRENT IMPLEMENTATION FINDING
+
+Read-only review: src/scripts/photo-compositor.js, photo-story.js and main.js.
+The shared renderPhotoFrame(progress) foundation is useful for browser/offline
+consistency. However, rain() at line 181 distributes sprites with sinusoidal
+horizontal offsets and interpolated vertical travel. It has no receiving mouth
+polygon, front-rim occlusion, or arrival/settled state. Its fade near the end of
+travel hides beans rather than establishing a material handoff. The existing
+cherry-open still, single roaster still, combined three-path image, and closed
+package stills also lack the moving parts needed for this exact choreography.
+
+photo-story.js line 72 already smooths progress with a per-frame lerp. Adding
+numeric ScrollTrigger scrub on top would create two lagging controllers. Use
+one clock and one smoothing method.
+
+WHAT THE PRIMARY DOCUMENTATION ESTABLISHES
+
+GSAP Timeline supports labels, exact relative positioning, nested sequences,
+seeking and reversing. Keep autoRemoveChildren false for a reversible story;
+removing completed children prevents backward playback. [1]
+
+ScrollTrigger scrub:true maps scroll to animation progress. Numeric scrub adds
+catch-up time. Render on the animation's onUpdate when using numeric scrub,
+because its animation can continue after scroll stops. Pin a stable wrapper;
+animate its children. Scrubbed durations allocate scroll distance, not promised
+seconds of viewing. Callback-only state is unsafe for jumps: onToggle can be
+skipped when a large jump crosses both boundaries. [2]
+
+GSAP's default ease is power1.out. Explicitly use ease:none for the master
+progress/frame mapping; apply intentional easing within local movements. [3]
+seek() normally suppresses callbacks between the old and new times. Persistent
+scene state therefore must not depend on every callback having fired. [4]
+
+MotionPath can interpolate points/Bezier paths and align rotation to a tangent.
+It is useful for trajectories, not a guarantee that a bean enters a hopper. [5]
+Physics2D provides velocity, acceleration, gravity and friction, but explicitly
+does not provide collision detection or a full physics simulation. [6]
+
+PROPOSED SCENE CONTRACT
+
+1. One progress value and one stage table.
+   Define stateAt(progress, layout, assetManifest) as a pure function. The same
+   value must produce the same cherry pose, gates, streams, pile and bag fill
+   whether approached forward, backward, or by a direct chapter jump. GSAP
+   drives a linear progress proxy; browser and offline export consume that
+   state. Stage labels, copy and chapter links share the same table.
+
+   Use labels such as detach, upright, open-fruit, extract, reveal-batch,
+   hopper-fill, roast, outlet-open, route, grind-or-bypass, fill, seal. Start
+   with direct scrub, then evaluate one short catch-up interval if desired.
+   Do not run a second independent transform timeline over the compositor.
+
+2. Register geometry in each asset's own coordinates.
+   Store normalized anchors and polygons: stem attachment, fruit center,
+   shell pivots, seed exit, hopper aperture, rim, bottom outlet, three receiving
+   mouths, pouch mouths, interior fill regions and seal lines. Apply exactly
+   the same object/camera transform to both the art and its geometry. This
+   keeps particle contact correct when scaled, moved or rearranged for phones.
+
+3. Required matched layers before fine animation.
+   - Branch plate without the selected cherry; a detached intact cherry that
+     initially registers exactly over that attachment point. Otherwise the
+     source fruit remains visible and appears duplicated.
+   - Fruit interior and separately movable shell portions, with consistent
+     size, lighting and pivots. Use a rotation sprite sequence or a 3D render
+     if upright means changing the viewed surface; a 2D rotation only turns
+     the existing image in its plane.
+   - Roaster rear/body, frontal open hopper interior, independent front lip,
+     bottom outlet interior and a separately movable gate.
+   - Three separate receiving paths with their own openings and front lips;
+     grinder machinery only on paths that actually produce ground coffee.
+   - Each pouch's back/interior/front lip and open neck, plus a registered
+     sealed state. Preserve approved label artwork throughout the motion.
+
+   Cutting a dark ellipse onto a closed machine/package is not sufficient
+   if its perspective and underlying surface still read as closed. Prepare
+   all states with the same camera and register their anchors before coding.
+
+4. Direct every particle to an explicit destination.
+   Give each bean a stable ID, fixed seed, departure/arrival progress, path,
+   size, rotation, settled slot and later destination. Evaluate these records
+   from progress; never spawn using Math.random(), wall time or frame count.
+
+   A curved path must enter the actual aperture and continue into an interior
+   deposit slot. Check the whole entry segment, accounting for particle size;
+   targeting the mouth's center at one frame alone is insufficient. Its final
+   tangent must point into the opening. Use precomputed curves and small
+   authored landing motions rather than attempting live collision simulation.
+
+   Draw back body/interior first, then beans and their accumulating pile, then
+   the front rim. Clip interior contents to the relevant region. Canvas clip()
+   and compositing support this; save/restore isolate each mask. [7]
+   Disappearance should come from physical occlusion inside the mouth, not
+   from fading sprites while they visibly miss the machine.
+
+5. Maintain causal order.
+   The same fruit detaches, turns upright, opens, then releases its seed.
+   Transition from this representative seed to a batch with a deliberate
+   widening composition; do not depict one seed literally multiplying.
+   Keep real processing stages and anatomy consistent with the separate
+   coffee-evidence review; this is an illustrative sequence, not verified
+   footage of EKÜP's factory.
+
+   Beans enter the hopper and accumulate. After the roasting chapter, the
+   bottom gate opens before the output stream starts. The stream uses the
+   outlet geometry, and the visible stored quantity decreases as it leaves.
+   Give the three destinations actual receiving mouths. Show whole beans
+   continuing into the espresso pouch; route ground filter and fine Turkish
+   coffee through their respective processing paths. Filter also has a whole
+   bean SKU, so three product families must not erase that fourth product.
+   Contents enter open pouches, fill rises, flow stops, then the pouch seals.
+   Show enough hold time to read each contact; avoid camera movement hiding it.
+
+   Quantities are a visual conservation model, not an assertion that all SKUs
+   share one blend/roast or leave EKÜP's real production line simultaneously.
+
+3D, RENDERED SEQUENCE, OR PHOTO COMPOSITOR
+
+Photo compositor: strongest fit for this existing portable site and controlled
+frontal story; quick asset replacement, readable HTML copy and deterministic
+export. Limits are fixed viewpoints and authored, rather than simulated, depth.
+
+Offline 3D/rendered sequence: preferable if convincing self-shadowing, changing
+viewpoint, shell deformation and colliding piles are non-negotiable. Model the
+mouths and gates, bake the scene, then export frames. Scroll controls frame
+selection, not physics. Video currentTime seeking is another option, but smooth
+random seeking must be measured on phones; changing currentTime merely requests
+a seek. [8] A video cannot repair physically incoherent source frames.
+
+Live Three.js: useful if users need free viewpoint/product interaction. Supply
+modeled parts, materials, animation clips, collision geometry and fallbacks.
+Seek baked animation using AnimationMixer.setTime(), rather than integrating
+an unbounded physics simulation backward during scroll. [9] GSAP can control
+the time/camera; it does not replace that asset or simulation work.
+
+PERFORMANCE AND VERIFICATION
+
+Decode/reuse images and masks. Precompute particle records, packed landing
+slots and reusable small sprites. Cull inactive layers, cap canvas pixel ratio,
+and render when progress/layout changes. Avoid regenerating large buffers or
+blurred art every frame. If using a sequence, keep a bounded decode window and
+responsive dimensions: 300 decoded 1280x720 RGBA frames alone are about 1.1 GB,
+before browser/GPU overhead. Do not preload an unlimited full-frame cache.
+
+Use matchMedia for mobile and reduced-motion variants with cleanup. [10]
+Reduced motion should expose meaningful static stages and direct product links.
+Keep text and controls as accessible HTML, not text painted into the canvas.
+Refresh ScrollTrigger after layout-affecting assets/fonts settle, not per frame.
+
+Acceptance checks before expanding polish:
+- Direct seek, forward travel and reverse travel give the same state at equal
+  progress. Test jumps across multiple stages and resize while mid-transfer.
+- The selected fruit is never duplicated. Every bean enters its target mouth;
+  no stream crosses a closed gate or solid rim. Piles rise/deplete consistently.
+- Ground/whole product paths remain correct; sealing occurs after final arrival.
+- Inspect dense frame samples around detachment, aperture entry, outlet opening
+  and sealing on desktop and mobile. A good final screenshot is insufficient.
+- First prove one cherry-to-hopper contact segment with debug anchors visible.
+  Then extend the same mechanism to outlet, three paths and pouches.
+
+VIDEO COVERAGE — HONEST LIMITS
+
+These are prior direct page/description reviews and playback samples from
+2026-10-18, consolidated with the 2026-10-19 documentation review. None of the
+seven videos was watched end to end. No complete transcript was recovered.
+YouTube text fetching was thin/throttled; the first transcript panel stalled.
+Additional-video caption tracks existed but returned empty bodies. Do not claim
+the complete tutorial series has been learned or every implementation audited.
+
+- B1p2qI1ucMw: Sean Kochel, Create Scrollable 3D Websites in 10 Minutes, 13:15.
+  Description/chapters read; sampled 10:36, 10:51, 11:16: neon isometric world
+  with camera flight and side copy. Linked Scroll World README also reviewed.
+  Shows why pre-rendered imagery can appear 3D; not evidence for live physics.
+  https://youtu.be/B1p2qI1ucMw?si=eOKl0QQf_RB4ASSt
+- s7n9vRFvmM0: Nicolai Palmkvist, PLAY VIDEO ON SCROLL, 5:53. Description and
+  chapters read; watermelon breakup around 0:10 and optimization at 4:38 sampled.
+  Most relevant distinction: separately produced/licensed footage supplies the
+  realism; GSAP supplies scroll-driven forward/reverse timing.
+  https://youtu.be/s7n9vRFvmM0?si=ZcZmu2ieL-_6aBGP
+- Osnd1m7Jxg4: Nicolai Palmkvist, I Redesigned Your Ugly Websites (Sorry…),
+  11:13. Chapters read; juice design sampled near 6:44. Composition reference.
+  Playlist's 33 titles inventoried, not its complete videos watched.
+  https://www.youtube.com/watch?v=Osnd1m7Jxg4&list=PLrBEiKv9M1MblyaXsyx99bpk0KfxfE0ij
+- AW1yfBKRMKc: JavaScript Mastery, Master Web Animations in 2 Hours, 2:28:00.
+  Description/chapters read; introduction/workshop samples 0:15 and 31:02–31:31.
+  Creator specifies React/Tailwind/GSAP and scroll-synced video. Final cocktail
+  choreography not sufficiently sampled. Relevant chapters remain hero 1:12:10,
+  art 1:46:25 and menu 1:58:10; these are not completed viewing claims.
+  https://youtu.be/AW1yfBKRMKc?si=_vUdDlcZvPiUIRnr
+- pHstb0JGGhE: AI LABS, How To Use Codex To Build Insanely Beautiful Websites
+  Using GPT 5.6 Sol, 25:21. Metadata/chapters read; opening diagram around 0:03
+  sampled by prior agent. Relevant workflow: art direction, generated imagery,
+  browser verification and refinement. No final sequence reviewed.
+  https://youtu.be/pHstb0JGGhE?si=a2t21pwMbvTjuicu
+- 83QV4n7RZE8: Enovair, Codex Makes Building Beautiful Websites This Easy,
+  about 10:31. Prior parent samples at 5:15, 6:18 and 8:24 show garden website
+  build/revisions and hosting promotion. No advanced material-flow evidence.
+  https://youtu.be/83QV4n7RZE8?si=YD_cxoaETHGEFXiS
+- bLI-DdOWyUA: Daps, From Pinterest Design to LIVE Website With Crazy GSAP
+  Scroll Animations (With Codex), about 23:44. Prior parent samples at 18:59
+  and 21:21 show black/lime energy-drink hero, rendered can and product details.
+  Description identifies HTML/CSS/JS/GSAP. Linked video-to-PNG tooling suggests
+  an asset-sequence approach; source implementation was not audited. It is the
+  closest product-composition reference, not proof that one image becomes 3D.
+  https://youtu.be/bLI-DdOWyUA?si=dZ6n1eJ5F_Z_VLs7
+
+PRIMARY SOURCES
+
+[1] GSAP Timeline: https://gsap.com/docs/v3/GSAP/Timeline/
+[2] ScrollTrigger: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+[3] Easing: https://gsap.com/docs/v3/Eases/
+[4] Timeline.seek: https://gsap.com/docs/v3/GSAP/Timeline/seek()/
+[5] MotionPath: https://gsap.com/docs/v3/Plugins/MotionPathPlugin/
+[6] Physics2D: https://gsap.com/docs/v3/Plugins/Physics2DPlugin/
+[7] Canvas clip: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/clip
+    Canvas compositing: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation
+[8] Media seeking: https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime
+[9] Three.js mixer: https://threejs.org/docs/pages/AnimationMixer.html
+[10] Responsive cleanup: https://gsap.com/docs/v3/GSAP/gsap.matchMedia()/
+     Layout refresh: https://gsap.com/docs/v3/Plugins/ScrollTrigger/static.refresh()/
+
+The stage contract, asset plan, performance budget and acceptance checks above
+are engineering recommendations for EKÜP, inferred from these APIs and the
+current compositor. They are not claims that the tutorials implement them.

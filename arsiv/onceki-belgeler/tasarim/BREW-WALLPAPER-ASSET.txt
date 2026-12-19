@@ -1,0 +1,52 @@
+EKÜP USA — Brew Guide photographic wallpaper
+Prepared October 18, 2026
+
+ASSET
+
+Destination:
+  ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/brew-wallpaper.png
+
+PNG, 1672 × 941 pixels (approximately 16:9), RGB, fully opaque.
+Size: 2,098,346 bytes.
+SHA-256: 5eaa4cd23bb294084a0a9bff6e91588f725abe89e7ff6e9f4d3d7bef1cd97807
+
+METHOD AND SOURCE
+
+One built-in image_gen referenced-image edit with transparent_background=false.
+No CLI/API fallback, manual raster editing, image cropping or code-drawn substitute.
+The generated output was copied byte-for-byte to the destination; the original
+reference and generated source remain unchanged.
+
+Inspected edit reference, passed as the only referenced_image_paths entry:
+  ~/Documents/Codex/2026-10-18/974382/outputs/ekup-demo/public/assets/rituals.png
+
+Native generated output:
+  ~/.codex/generated_images/01a15143-ba22-7451-9f2f-79106591c19f/exec-ce437b3c-f912-4e45-a194-27c45876f75d.png
+
+The source rituals image was already generated demo artwork. This derivative
+remains a representative photoreal illustration, not documentary photography
+of EKÜP premises, a real customer's drinks or verified preparation results.
+
+VISUAL CHECK
+
+Generated result visually inspected. The same three drink subjects are retained:
+cream ceramic espresso cup/saucer on the left, clear filter glass in the center,
+and Turkish cup with copper holder/cezve on the right. All vessel bases, rims and
+handles are inside the image. Warm copper, cream ceramics and natural stone
+remain consistent with the original family. The upper central region is quiet
+dark warm brown plaster, suitable for centered cream HTML copy; cups and table
+sit toward the bottom. The cezve handle rises at the lower right edge of that
+negative space. There is no rendered text, added logo, frame or transparency.
+
+The image is a full-width photographic background, not a side-panel composition.
+Responsive cropping and final text contrast still need checking in the page.
+No application code was changed for this asset task.
+
+EXACT EDIT PROMPT
+
+Use case: compositing.
+Asset type: full-bleed photographic Brew Guide website wallpaper, wide 16:9 landscape.
+Edit the supplied ritual photograph into a wider, more spacious composition for centered cream-colored website copy. Keep the same photographic family, authentic warm copper, cream ceramics, clear glass and tactile natural stone. Preserve the exact three drink subjects from the reference: LEFT the speckled cream ceramic espresso cup and saucer with golden crema; CENTER the clear handled glass of black filter coffee; RIGHT the small white-rimmed Turkish coffee cup in its ornate copper holder together with its hammered copper cezve. Preserve their recognizable shapes, material finish and realistic proportions. Do not add extra cups, brewing equipment, garnishes, beans, linen, hands or other objects.
+Composition change: move/scale the complete existing still life into the BOTTOM approximately 40 percent of the frame, with the tabletop occupying the lowest portion and every cup/cezve fully visible. Keep comfortable margins, no cropped rims, saucers, handles or vessel bases. The cezve handle may angle toward the right within the lower subject band so it does not intrude into the text area. The UPPER approximately 60 percent of the frame must be quiet uninterrupted dark warm brown with muted olive undertones: beautiful softly lit plaster wall, very restrained natural tonal texture, no distracting objects, hard window-shadow lines, bright spots or patterned detail. Especially keep the upper central 60 percent horizontally clean and dark enough for readable cream text that will be added in HTML later. Do NOT render any text.
+Lighting and photographic quality: preserve warm late-afternoon upper-left light on the drinks and stone, soft natural shadows and rich believable microtexture. Wall light is dimmer and diffuse, with a subtle warm gradient. Premium editorial food photograph, no CGI/plastic look, no exaggerated blur, no excessive bloom. Full-bleed real background with no transparency. No captions, lettering, added logos, watermark, frame, collage or decorative graphics. The result is one coherent wide photograph, not an image panel beside a blank panel.
+

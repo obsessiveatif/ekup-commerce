@@ -1,0 +1,617 @@
+{
+  "project": "EKÜP USA storefront",
+  "scope": "Durable project movies, supplied Flow clips, recovered successful Higgsfield continuation and its reference images. Standalone video files listed once per canonical media path plus the current-site alias for Atelier. Static copies in dist/ and release archives are also indexed elsewhere in the package. Prices are the historical charges recorded for these jobs.",
+  "jobs": [
+    {
+      "jobId": "9fc6b956-0b65-48f4-8057-95f0d2e49310",
+      "title": "Photographic cherry to roast gate",
+      "status": "completed",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 30,
+        "resolution": "1080p",
+        "aspect_ratio": "16:9",
+        "generate_audio": false,
+        "bitrate_mode": "standard",
+        "count": 1,
+        "medias": [
+          {
+            "role": "image",
+            "value": "06d89cc8-a32d-4348-b1a4-d903d4d34a37"
+          },
+          {
+            "role": "image",
+            "value": "2b46ec93-f3fa-4441-8c4a-84a1f74b30bb"
+          }
+        ],
+        "prompt": "Create the FIRST 30 SECONDS of one continuous, photorealistic luxury coffee film, designed to continue into packaging in the next segment. This is a real cinematic moving scene, never a collage of reference pictures. The two attached images are identity references for the coffee branch and roaster, not flat layers to paste into the video.\n\nOne flowing camera journey moves primarily DOWNWARD, with subtle lateral arcs and measured zooms. Warm cream, deep burgundy, espresso brown, soft copper highlights. Rich photographic textures, controlled studio lighting, believable gravity and consistent object scale. Center the action with calm negative space at the sides. No captions, interface graphics, extra logos, narration or music.\n\n0–10 seconds, CHERRY REVEAL: Begin close to a flowering coffee branch with ripe red coffee cherries and glossy natural leaves. One cherry detaches from its real stem, travels gently toward the center and makes a slow quarter turn. An elegant anatomical cutaway reveals the two pale green seeds inside. Keep it comfortably framed, never filling the entire screen. The branch recedes into soft background blur. Keep the same fruit and seeds throughout.\n\n10–20 seconds, DESCENT: One green seed separates from the exposed interior and drops downward. Follow it with a smooth downward camera movement while pulling back. Other green beans enter the same downward flow. Reveal the COMPLETE front-facing copper-and-dark-green roasting machine below, based on the supplied roaster. Before landing, the falling beans become exactly the size of the individual beans in its upper hopper. They make visible contact, bounce subtly and settle on the pile. No vanishing, teleporting or giant bean.\n\n20–30 seconds, ROAST: Continue the camera slightly downward across the same machine. Its body stays solid and stationary; the stirring arms in the lower cooling tray rotate slowly through already-roasted brown beans. Show tactile copper, brushed steel, a restrained warm heat shimmer and natural highlights. Keep the hopper, cooling tray, lower outlet and feet inside the frame, with the complete machine occupying at most 60 percent of image height. End with roasted beans collected in the cooling tray, the lower discharge gate still CLOSED and ready to release them. Hold the stable medium-wide composition for the last two seconds, with generous space below for the next downward continuation.\n\nAll movements are smooth and physically coherent. Preserve the same scene, lens character and lighting. No hard cuts, sudden dissolves, slideshow transitions, cheap cartoon deformation, machine-body spinning, excessive close-ups or cropped machinery."
+      },
+      "creditsCharged": 480,
+      "file": "project/outputs/higgsfield-film-review/opening.mp4"
+    },
+    {
+      "jobId": "76f751d9-4147-410a-8c67-8c113e497b3b",
+      "title": "Roaster to the three-package stone finale",
+      "status": "completed",
+      "params": {
+        "model": "seedance_2_5",
+        "mode": "video_extension",
+        "extension_mode": "forward",
+        "duration": 30,
+        "resolution": "1080p",
+        "generate_audio": false,
+        "bitrate_mode": "standard",
+        "count": 1,
+        "medias": [
+          {
+            "role": "video",
+            "value": "9fc6b956-0b65-48f4-8057-95f0d2e49310"
+          },
+          {
+            "role": "image",
+            "value": "6e6d0785-3065-48b4-bf0d-50e4a55735d1"
+          },
+          {
+            "role": "image",
+            "value": "db0f46c0-4d84-40d5-a941-da076106b62c"
+          },
+          {
+            "role": "image",
+            "value": "d254a53a-ed36-4b52-9b87-4636ffb97967"
+          },
+          {
+            "role": "image",
+            "value": "6952184f-7107-45c6-a5d0-bd6095f7e5ca"
+          }
+        ],
+        "prompt": "Extend the supplied coffee film FORWARD by 30 seconds, continuing from its exact final frame. Preserve the same copper-and-dark-green roaster, camera path, photographic lighting, material detail, object scale and warm cream/burgundy/espresso-brown color world. This is the concluding half of one continuous premium website film, not an independent scene or a collage. The additional images define the REAL EKUP Espresso, Filter and MIRAS packages and their final grouping. Use those exact package designs and recognizable printed artwork, not generic bags.\n\nThe movement continues DOWNWARD throughout, with tasteful slight lateral camera arcs and smooth pullbacks. Calm negative space remains available for editable website text added later. No captions, callouts, interface graphics, added slogans, narration or music.\n\n0–11 seconds, THREE PREPARATION LANES: Begin on the roaster's existing cooling tray. Its real lower gate opens and roasted beans visibly spill from the actual outlet. Follow the flow downward, revealing three refined, slightly different front-facing preparation units. All upper hoppers are open and lidless, already holding some beans. Three controlled streams land visibly on the existing piles, bounce and settle. The espresso and whole-bean filter lanes preserve whole roasted beans. Only the Turkish lane mills into fine coffee grounds. Stable machines; motion comes from their internal mechanism and moving coffee, not spinning whole machine bodies.\n\n11–23 seconds, FILL AND SEAL: Continue downward from the units' lower outlets to THREE open packages positioned directly underneath. LEFT is the provided cream/burgundy EKUP Espresso 500g whole-bean bag. CENTER is the provided cream/olive-green EKUP Filter Coffee South America 250g whole-bean bag. RIGHT is the provided copper-brown patterned EKUP MIRAS Turkish Coffee 100g bag. Whole beans enter the left and center package mouths; fine grounds enter the right. Make the falling material visibly cross each opening, accumulate inside and stop before sealing. The packages close with realistic flexible foil and neat sealed top edges. Keep their shape and supplied artwork consistent.\n\n23–30 seconds, PRODUCT FINALE: The camera pulls back gently into a beautifully lit premium still-life of the SAME three sealed packages, front-facing and evenly spaced on warm stone against a softly graduated cream/espresso background. Preserve relative sizes: 500g Espresso largest, 250g Filter medium, 100g MIRAS smallest. Keep all package edges inside the frame, with breathing room and clear negative space for future purchase controls. Hold a stable final hero composition for the last five seconds, with only very subtle lighting and atmospheric motion.\n\nMaintain contact, gravity, persistent coffee piles and natural motion. No hard cuts, scene resets, sudden scale changes, impossible appearing/disappearing objects, toy-like animation, generic replacement packaging or invented captions. Finish at the packages; no shipping or brewing scene."
+      },
+      "creditsCharged": 480,
+      "file": "project/outputs/higgsfield-film-review/continuation.mp4"
+    },
+    {
+      "jobId": "19e1dfe3-df36-4384-8dd7-f82a9be066d9",
+      "title": "Text-only Swiss specimen experiment",
+      "status": "completed",
+      "params": {
+        "model": "flux_3_video",
+        "duration": 15,
+        "resolution": "720p",
+        "count": 1,
+        "aspect_ratio": "16:9",
+        "generate_audio": false,
+        "prompt": "15-second widescreen homepage hero for EKÜP coffee. One descending camera, five clean resting poses. Swiss industrial-design maquette on seamless ivory paper, burgundy light shifting to warm sand. Small sculptural objects, tactile surfaces, generous empty margins for future web copy.\nAn oxblood botanical drawing at upper right gains depth. One crimson coffee cherry detaches, turns upright at center and opens around two pale green seeds. Follow one seed down-left into a brushed-copper roaster hopper; pull back until it lands at true bean scale. The drum turns, its lower gate opens, an already-roasted chestnut batch immediately tumbles out. Follow that same stream down through turning steel burrs in cutaway. Fine matte brown grounds flow from the spout into an open patterned cocoa-brown MİRAS pouch. Flow stops; pouch seals. Pull back to a centered travertine shelf with two sealed whole-bean pouches, ivory/burgundy Espresso and ivory/olive Filter, beside MİRAS. Hold. Brisk easing, steady horizon, no captions or interface."
+      },
+      "creditsCharged": 90,
+      "file": "project/outputs/ekup-higgsfield-specimen/EKUP-Specimen-15s.mp4"
+    },
+    {
+      "jobId": "2ab5a2df-743b-4c06-a3b1-e2dcc77caf19",
+      "title": "Rejected video-extension input",
+      "status": "failed",
+      "providerReason": "Input video is too large or took too long to process. Please try a smaller video.",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1080p",
+        "generate_audio": false,
+        "count": 1,
+        "model": "seedance_2_5",
+        "mode": "video_extension",
+        "extension_mode": "forward",
+        "duration": 9,
+        "bitrate_mode": "high",
+        "medias": [
+          {
+            "role": "video",
+            "value": "9fc6b956-0b65-48f4-8057-95f0d2e49310"
+          },
+          {
+            "role": "image",
+            "value": "6e6d0785-3065-48b4-bf0d-50e4a55735d1"
+          },
+          {
+            "role": "image",
+            "value": "db0f46c0-4d84-40d5-a941-da076106b62c"
+          },
+          {
+            "role": "image",
+            "value": "d254a53a-ed36-4b52-9b87-4636ffb97967"
+          },
+          {
+            "role": "image",
+            "value": "6952184f-7107-45c6-a5d0-bd6095f7e5ca"
+          }
+        ],
+        "prompt": "Continue forward from the final copper roaster frame, in live-action luxury tabletop cinematography. In the FIRST frame the cooling arms turn, the lower gate opens, dark chestnut roasted coffee pours out and the camera tracks DOWN with it immediately. One brisk continuous descent, natural speed, a steady lens. Three aligned open metal hoppers catch the beans. Espresso at left and Filter in the middle release glossy whole roasted beans. At right, rotating steel burrs crush the MİRAS beans; only dark, dry, finely ground coffee pours from its outlet. Open matching EKÜP pouches directly beneath catch their own stream INSIDE. Show contact. Streams stop, mouths pinch closed and seal. Ease back to the three sealed reference packages on pale travertine, steady final second. Use the provided package artwork. Warm ivory studio sweep, wine-red edge light, chestnut shadows, real copper glints. Leave quiet space at the sides for website type. Real photography throughout; no sketch, miniature, slow motion, captions or interface."
+      },
+      "creditsInitiallyDebited": 144,
+      "creditsRefunded": 144,
+      "netCredits": 0,
+      "file": null
+    },
+    {
+      "jobId": "fdc5f5ab-27f9-4d6d-9a95-65f4d5710ff1",
+      "title": "Photographic roaster gate to shelf, two-frame retry",
+      "status": "completed",
+      "params": {
+        "aspect_ratio": "16:9",
+        "resolution": "1080p",
+        "generate_audio": false,
+        "count": 1,
+        "model": "seedance_2_5",
+        "mode": "omni_reference",
+        "duration": 9,
+        "bitrate_mode": "high",
+        "medias": [
+          {
+            "role": "start_image",
+            "value": "8c4c668d-d8f3-4d09-bbde-db9639891702"
+          },
+          {
+            "role": "end_image",
+            "value": "6a8affb9-ef07-418b-9a65-21683a5b8f7d"
+          }
+        ],
+        "prompt": "Photograph one continuous downward studio camera move from the exact copper roaster in the opening frame to the exact EKÜP packages on travertine in the closing frame. Brisk luxury coffee commercial, physical contact, warm ivory set, wine edge light, chestnut roast and copper. Start moving immediately: the stirring arms turn, the cooling tray's bottom gate lifts and dark roasted beans tumble through three short metal channels into three open hoppers below. Track down the working equipment. Left and center dose dark whole roasted beans into the ivory Espresso and Filter pouches. On the right steel burrs grind the beans; a narrow stream of fine dark coffee powder falls inside the brown MİRAS pouch. Give the pour a clear beat. All three outlets stop, the three foil tops pinch flat and seal. Pull back to the final shelf, leave the last second still. True photographic surfaces, real gravity, crisp natural speed, level horizon. Silent, no captions or added graphics."
+      },
+      "creditsCharged": 144,
+      "file": "recovered-media/Higgsfield-Cinematic-Gate-to-Shelf-9s.mp4"
+    }
+  ],
+  "savedMovieFiles": [
+    {
+      "file": "project/outputs/EKUP-PHOTOGRAPHIC-HERO.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 720,
+      "durationSeconds": 30.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 9468940,
+      "sha256": "2ec6fecd096773d09d2fba5a10984043894962df976444bc05bc54ea94c6ad2e",
+      "sourceOrEditSettings": "Local 2.5D still-image compositor. 28s motion + 2s held packshot; libx264 CRF 20 medium. See project/outputs/ekup-demo/docs/CINEMA-EXPORT.txt."
+    },
+    {
+      "file": "project/outputs/EKUP-CONTINUOUS-STORY-V4.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 912,
+      "durationSeconds": 38.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 7087300,
+      "sha256": "c6a78e8fee15ab8916ddcff52934231303ebfc781a462288966a00f1a8de459c",
+      "sourceOrEditSettings": "Local v4 photographic-layer compositor, 36s motion + 2s hold. 14 assets. See project/outputs/ekup-demo/docs/CINEMA-V4-EXPORT.txt."
+    },
+    {
+      "file": "recovered-media/Flow originals/Coffee_cherry_opening_animation_20261021102657.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 240,
+      "durationSeconds": 10.0,
+      "codec": "h264",
+      "hasAudioStream": true,
+      "bytes": 2627841,
+      "sha256": "efbc3e1f9fe5d336560d02e3849f40ec1ba919c3b13f2892607290be1a7eccdb",
+      "sourceOrEditSettings": "User-supplied generated Flow source clip. Exact submitted prompt, model settings and seed unavailable. For matching described direction see Film history and open issues.md and the visual-direction guide."
+    },
+    {
+      "file": "recovered-media/Flow originals/Coffee_grinders_filling_bags_20261021102734.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 240,
+      "durationSeconds": 10.0,
+      "codec": "h264",
+      "hasAudioStream": true,
+      "bytes": 3131467,
+      "sha256": "d16b28d1f528d1c48df6ddcf4d8ca40bd62a3e9a3fa5b9934a066bc5b55932b9",
+      "sourceOrEditSettings": "User-supplied generated Flow source clip. Exact submitted prompt, model settings and seed unavailable. For matching described direction see Film history and open issues.md and the visual-direction guide."
+    },
+    {
+      "file": "recovered-media/Flow originals/Coffee_roaster_filling_grinders_20261021102722.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 240,
+      "durationSeconds": 10.0,
+      "codec": "h264",
+      "hasAudioStream": true,
+      "bytes": 2932933,
+      "sha256": "415e195661eae131fca19a3ae7cfdafbeefee896bfa3cdce7b855bf97a2a58c4",
+      "sourceOrEditSettings": "User-supplied generated Flow source clip. Exact submitted prompt, model settings and seed unavailable. For matching described direction see Film history and open issues.md and the visual-direction guide."
+    },
+    {
+      "file": "recovered-media/Flow originals/Coffee_seed_roasting_animation_20261021102704.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 240,
+      "durationSeconds": 10.0,
+      "codec": "h264",
+      "hasAudioStream": true,
+      "bytes": 2564978,
+      "sha256": "ebc44c9daf56fdd01d4067f1ec670962f5fe99374d717a995fe1c82eaec1d552",
+      "sourceOrEditSettings": "User-supplied generated Flow source clip. Exact submitted prompt, model settings and seed unavailable. For matching described direction see Film history and open issues.md and the visual-direction guide."
+    },
+    {
+      "file": "recovered-media/Flow originals/Three_coffee_grinders_with_beans_20261021102712.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 240,
+      "durationSeconds": 10.0,
+      "codec": "h264",
+      "hasAudioStream": true,
+      "bytes": 2526334,
+      "sha256": "9b8cafa3602b734e202a8da7a7fb40a384db7928ebfeed28afefa38acbdd87d5",
+      "sourceOrEditSettings": "User-supplied generated Flow source clip. Exact submitted prompt, model settings and seed unavailable. For matching described direction see Film history and open issues.md and the visual-direction guide."
+    },
+    {
+      "file": "project/outputs/ekup-demo/public/assets/film/ekup-flow-story.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 948,
+      "durationSeconds": 39.5,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 10186937,
+      "sha256": "6895a2e07e90b5b73b17246c8f06a4e9d7fc93c08546889c87632de8b196dfd0",
+      "sourceOrEditSettings": "Four supplied Flow clips assembled; cut + two short dissolves. FFmpeg H.264, GOP 12, CRF 21 desktop or 23 mobile. See project/outputs/ekup-demo/public/assets/film/chapters.json and project/work/flow-media/encode-command.json."
+    },
+    {
+      "file": "project/outputs/ekup-demo/public/assets/film/ekup-flow-story-mobile.mp4",
+      "width": 960,
+      "height": 540,
+      "fps": 24.0,
+      "frames": 948,
+      "durationSeconds": 39.5,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 4949801,
+      "sha256": "ac9bc37e4552a6d9b90bd03016b334abe6b260ec8d9e2225597b56c783bf72ca",
+      "sourceOrEditSettings": "Four supplied Flow clips assembled; cut + two short dissolves. FFmpeg H.264, GOP 12, CRF 21 desktop or 23 mobile. See project/outputs/ekup-demo/public/assets/film/chapters.json and project/work/flow-media/encode-command.json."
+    },
+    {
+      "file": "project/outputs/higgsfield-film-review/opening.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24.0,
+      "frames": 721,
+      "durationSeconds": 30.0417,
+      "codec": "hevc",
+      "hasAudioStream": false,
+      "bytes": 9706526,
+      "sha256": "370b7eb07225f9d18e2ec87ebbd7330bb1b02dc59c953d250d5f35a1f45a9749",
+      "sourceOrEditSettings": "Original Higgsfield output; exact submitted generation prompt and settings under jobs[]."
+    },
+    {
+      "file": "project/outputs/higgsfield-film-review/continuation.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24.0,
+      "frames": 720,
+      "durationSeconds": 30.0,
+      "codec": "hevc",
+      "hasAudioStream": false,
+      "bytes": 10315939,
+      "sha256": "a05132222b661788e7f4ef8087a7083b68d054025be16f0c0bbff8816fe24fa4",
+      "sourceOrEditSettings": "Original Higgsfield output; exact submitted generation prompt and settings under jobs[]."
+    },
+    {
+      "file": "project/outputs/higgsfield-film-review/EKUP-Cinematic-Review-01.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24.0,
+      "frames": 1440,
+      "durationSeconds": 60.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 31701713,
+      "sha256": "e63fcde5104d6f8472b54dc80c2d7ea4272572ea477ce2cfa8c3d9c103602272",
+      "sourceOrEditSettings": "Assembled the two Seedance 2.5 30s takes. Both exact prompts under jobs. Silent H.264 deliverable, 1080p24."
+    },
+    {
+      "file": "project/outputs/higgsfield-film-review/EKUP-Atelier-18s.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 432,
+      "durationSeconds": 18.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 9278591,
+      "sha256": "7da509490527d356ade1118fdf615c139ae0200cead925ead3c952eb2a6fe9b8",
+      "sourceOrEditSettings": "Local photographic cut from the original Seedance 60s master; editing and rendering recipe in project/work/atelier-cut/. H.264 GOP12, CRF 18 desktop and 20 mobile. Used by current local site."
+    },
+    {
+      "file": "project/outputs/ekup-demo/public/assets/film/ekup-atelier.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 432,
+      "durationSeconds": 18.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 9278591,
+      "sha256": "7da509490527d356ade1118fdf615c139ae0200cead925ead3c952eb2a6fe9b8",
+      "sourceOrEditSettings": "Local photographic cut from the original Seedance 60s master; editing and rendering recipe in project/work/atelier-cut/. H.264 GOP12, CRF 18 desktop and 20 mobile. Used by current local site."
+    },
+    {
+      "file": "project/outputs/ekup-demo/public/assets/film/ekup-atelier-mobile.mp4",
+      "width": 960,
+      "height": 540,
+      "fps": 24.0,
+      "frames": 432,
+      "durationSeconds": 18.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 4595563,
+      "sha256": "cd19fda2abcedc889e7a068e88fb7869ab1c0e4e8b5b12666eb80ca9e59722ce",
+      "sourceOrEditSettings": "Local photographic cut from the original Seedance 60s master; editing and rendering recipe in project/work/atelier-cut/. H.264 GOP12, CRF 18 desktop and 20 mobile. Used by current local site."
+    },
+    {
+      "file": "project/outputs/ekup-higgsfield-specimen/EKUP-Specimen-15s.mp4",
+      "width": 1280,
+      "height": 704,
+      "fps": 24.0,
+      "frames": 361,
+      "durationSeconds": 15.0417,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 8334026,
+      "sha256": "cd48ba1c6e260db366566177c17812463fc4dbb0411cfb973796a587ffba5432",
+      "sourceOrEditSettings": "Original Higgsfield output; exact submitted generation prompt and settings under jobs[]."
+    },
+    {
+      "file": "project/outputs/ekup-higgsfield-specimen/EKUP-Specimen-Hero.mp4",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0,
+      "frames": 360,
+      "durationSeconds": 15.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 7829373,
+      "sha256": "525ebe514361f6da6c767ef5a1795f2bb4ac388cab25c42a9ccc63f735422b19",
+      "sourceOrEditSettings": "Local editorial finish of the 15s Flux take only. Retimed/framed separation, rebuilt hopper/burr handoffs, controlled nozzle/grounds, corrected demo pouch faces. Silent H.264 at 720p24 with frequent keyframes."
+    },
+    {
+      "file": "project/work/cinema-export-qa/EKUP-Photographic-Continuity-Review.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24.0,
+      "frames": 384,
+      "durationSeconds": 16.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 20307618,
+      "sha256": "b12c0f82643f64a4dfb00554f673edb7f63d6a66b19402ab507f35e8d75b9834",
+      "sourceOrEditSettings": "Pre-retry 16s timing proof edited from the original two Seedance takes. Website-oriented crop and negative space, brand grade, corrected downstream bean color and material. Does not include the successful nine-second retry."
+    },
+    {
+      "file": "recovered-media/Higgsfield-Cinematic-Gate-to-Shelf-9s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24.0,
+      "frames": 217,
+      "durationSeconds": 9.0417,
+      "codec": "hevc",
+      "hasAudioStream": false,
+      "bytes": 13671070,
+      "sha256": "5d7490d267fd2f1779ca2e7abe5c9f63a23450be10bcf454eccaafb36a4d11b2",
+      "sourceOrEditSettings": "Original Higgsfield output; exact submitted generation prompt and settings under jobs[]."
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/01-Opening-retime-7s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 168,
+      "durationSeconds": 7.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 22849879,
+      "sha256": "6c4aaf36089342f412bffe69d4b7dca2bdda8a5789a4faf796536b0b24120c18",
+      "sourceOrEditSettings": "First 168-frame retime of the original Seedance opening.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/02-Opening-for-web-7s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 168,
+      "durationSeconds": 7.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 20751458,
+      "sha256": "ba115ac418d0a85dc6b90484aa6f57536aa96496200b1fadc96a5b74cab86d53",
+      "sourceOrEditSettings": "Opening retime reframed for website negative space with tracked botanical masks.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/03-Three-lane-coverage-9s.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 216,
+      "durationSeconds": 9.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 15697121,
+      "sha256": "e907703270d46366e4c5295c3e453cca55f72372d727406573736912df3618eb",
+      "sourceOrEditSettings": "Original photographic continuation retimed and corrected for downstream bean colors and fine grind in the right lane. Backup worked out before the two-frame retry.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/04-Opening-and-gate-231f.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 231,
+      "durationSeconds": 9.625,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 31787121,
+      "sha256": "6bf85c120d32cc1d6ceeb9acab0543dcb7c0a137f7c734262f6fe8d006da670a",
+      "sourceOrEditSettings": "212 frames of original Seedance photographic motion staged for web, then 19 registered fresh gate frames from the retry (44–62).",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/05-Edited-ending-216f.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 216,
+      "durationSeconds": 9.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 18930235,
+      "sha256": "333e1a620a23f6e6f0afdbbe14803937f9ecf9c3dab52d69a5ef68a7ef33c384",
+      "sourceOrEditSettings": "Local edit of original source and the nine-second retry. The associated editing map gives the source at each frame.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/Long-opening-timing-study-212f.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 212,
+      "durationSeconds": 8.833333,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 27019414,
+      "sha256": "64ba7279a5d783626e63b6bd0594ec1e9fec3155f58adfcd14aaf14fe665e0f1",
+      "sourceOrEditSettings": "Revised 212-frame original photographic opening retime, upstream of the web stage and gate match.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    },
+    {
+      "file": "recovered-media/Cinematic reconstruction/EKUP-Cinematic-Hero-16s-reconstructed.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 24,
+      "frames": 384,
+      "durationSeconds": 16.0,
+      "codec": "h264",
+      "hasAudioStream": false,
+      "bytes": 20356200,
+      "sha256": "9f4e17a0b16265b175bcc6dacf76ed6793cae033a2106757cb42c151cbdbaf12",
+      "sourceOrEditSettings": "384 frames. Original November 20 finishing script using frames 0–230 of the prefix followed by frames 63–215 of the editorial ending. Brand grade, silent H.264 4:2:0 BT.709 HD, GOP 12, fast-start, CRF 17, medium preset.",
+      "archivalClass": "Local handoff reconstruction on 2026-11-22"
+    }
+  ],
+  "references": [
+    {
+      "id": "06d89cc8-a32d-4348-b1a4-d903d4d34a37",
+      "file": "recovered-media/Higgsfield references/01-branch.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "bytes": 2504338,
+      "sha256": "c58450a4acf8cf9f75ea2138bc24e9007872fc1f134b826481fa02dd57797037",
+      "provenance": "Actual input file retrieved from the recorded provider media URL"
+    },
+    {
+      "id": "2b46ec93-f3fa-4441-8c4a-84a1f74b30bb",
+      "file": "recovered-media/Higgsfield references/02-roaster.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "bytes": 1330560,
+      "sha256": "dcc539b9c92ca9182085b69dd86c9e8063f73c80cdb11c5fa2a04e79fa8e52ab",
+      "provenance": "Actual input file retrieved from the recorded provider media URL"
+    },
+    {
+      "id": "6e6d0785-3065-48b4-bf0d-50e4a55735d1",
+      "file": "recovered-media/Higgsfield references/03-espresso.webp",
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 102362,
+      "sha256": "e3134c4cd5f227429fb5906990ae00156ea3c41a8319dadc27c4d50daba88d37",
+      "provenance": "Actual input file retrieved from the recorded provider media URL"
+    },
+    {
+      "id": "db0f46c0-4d84-40d5-a941-da076106b62c",
+      "file": "recovered-media/Higgsfield references/04-filter.webp",
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 114296,
+      "sha256": "e8b8d252503214a21a4ac54ca4c237af542ba42839616ddb21ef43682d310820",
+      "provenance": "Actual input file retrieved from the recorded provider media URL"
+    },
+    {
+      "id": "d254a53a-ed36-4b52-9b87-4636ffb97967",
+      "file": "recovered-media/Higgsfield references/05-miras.webp",
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 156918,
+      "sha256": "06846818c834d8a16453b5be3d863e17c1cb196bc904f78c1abd132c25f81b2a",
+      "provenance": "Actual input file retrieved from the recorded provider media URL"
+    },
+    {
+      "id": "6952184f-7107-45c6-a5d0-bd6095f7e5ca",
+      "file": "recovered-media/Higgsfield references/06-pack-group.webp",
+      "width": 1280,
+      "height": 720,
+      "format": "WEBP",
+      "bytes": 44516,
+      "sha256": "c1265a9bb44a4839934f20913c767042bfdb2557b00d408656094557a4134081",
+      "provenance": "Actual input file retrieved from the recorded provider media URL"
+    },
+    {
+      "id": "8c4c668d-d8f3-4d09-bbde-db9639891702",
+      "file": "recovered-media/Higgsfield references/07-gate-frame.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "bytes": 280926,
+      "sha256": "e82ec43cf161202c9b6999878ab4690bbb10bbe81820d01715f648dee31a17bf",
+      "provenance": "Re-extracted with original recipe: supplied first take frame 720 (gate) or supplied second take frame 719 (stone), JPEG quality 93, optimize, no chroma subsampling. Byte count matches original export."
+    },
+    {
+      "id": "6a8affb9-ef07-418b-9a65-21683a5b8f7d",
+      "file": "recovered-media/Higgsfield references/08-stone-frame.jpg",
+      "width": 1920,
+      "height": 1080,
+      "format": "JPEG",
+      "bytes": 297430,
+      "sha256": "d05a5802a4b63480006b1a35ef75b99fe73aa5927985296dedf0a5e25fc4e88c",
+      "provenance": "Re-extracted with original recipe: supplied first take frame 720 (gate) or supplied second take frame 719 (stone), JPEG quality 93, optimize, no chroma subsampling. Byte count matches original export."
+    }
+  ],
+  "flowReferenceStill": {
+    "file": "recovered-media/Flow originals/Coffee_roaster_filling_grinders_kaynağından_20261021102730.jpg",
+    "width": 1920,
+    "height": 1080,
+    "format": "JPEG",
+    "bytes": 259939,
+    "sha256": "4e7b6b999a4671d2f0d0e7da7e3ffd81bdd9e5709d7f229a178bf850eb52d912"
+  },
+  "intendedPhotographicRebuild": {
+    "availableReadyToWatch": "project/work/cinema-export-qa/EKUP-Photographic-Continuity-Review.mp4",
+    "rawNewEnding": "recovered-media/Higgsfield-Cinematic-Gate-to-Shelf-9s.mp4",
+    "intendedName": "EKUP-Cinematic-Hero-16s.mp4",
+    "archivalStatus": "The root project has a preserved 16s timing review. The later original-plus-retry 16s finished master was not exported or confirmed uploaded before interruption; local temporary editing intermediates have expired.",
+    "editPlan": "24fps. Opening-with-gate prefix 231 frames, finishing on new source frame 62. Append local ending-master frames 63 through 215 inclusive. Ending-master frames 0–79 derived from the new render, 80–173 restored original photo coverage, 174–215 newly generated shelf take. This would produce 384 frames, 1920×1080, 16.00s. The final full film was not verified or installed.",
+    "auditableTempIntermediates": [
+      "opening-7s.mp4",
+      "opening-web.mp4",
+      "opening-with-gate.mp4",
+      "EKUP-cinematic-coverage-9s.mp4",
+      "ending-master.mp4"
+    ],
+    "cost": "144 net credits for the successful November 20 retry. One failed extension was refunded. No new render was submitted during handoff.",
+    "finalReconstructedDuringHandoff": "recovered-media/Cinematic reconstruction/EKUP-Cinematic-Hero-16s-reconstructed.mp4",
+    "reconstructionRecord": "recovered-media/Cinematic reconstruction/Replay record.json",
+    "replayVerifiedAtHandoff": "Nov 22, 2026. Replayed locally with the two original takes and recovered retry. Full decode passed, 384 frames at 1080p24. The master from this replay has not been integrated or deployed to the website."
+  }
+}

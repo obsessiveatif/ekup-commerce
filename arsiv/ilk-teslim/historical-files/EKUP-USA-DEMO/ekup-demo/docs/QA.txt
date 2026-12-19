@@ -1,0 +1,91 @@
+EKÜP USA DEMO — QUALITY CHECK RECORD
+Review date: October 18, 2026
+
+AUTOMATED CHECKS ACTUALLY RUN BY THE COMMERCE IMPLEMENTATION AGENT
+
+1. JavaScript syntax — PASS
+   node --check src/scripts/commerce.js
+   node --check src/scripts/products.js
+   node --check src/scripts/main.js
+   All three commands returned exit code 0. These are syntax checks, not browser
+   execution, framework compilation or behavioral tests.
+
+2. Catalog checks using Node's strict assertion library — PASS
+   Imported products.js and verified:
+   - Four products and four unique product IDs.
+   - Demo prices exactly USD 18, 16, 16 and 12 in catalog order.
+   - Every declared product image exists in public/assets.
+   - All required descriptive fields are strings.
+
+3. Persisted-cart normalization using Node's strict assertion library — PASS
+   Imported the actual exported validateCart() function from commerce.js.
+   Explicit cases covered:
+   - Non-array input (including null, undefined, primitives and objects).
+   - Unknown and prototype-like product IDs.
+   - Zero, negative, fractional, string, non-finite and over-limit quantities.
+   - Combining duplicate known IDs, capped at 20 bags per product.
+   - Removing untrusted persisted fields, including injected price/display name.
+
+   Also ran 2,000 deterministic randomized input cases (LCG seed 314159).
+   Assertions checked known IDs, unique resulting entries, integer quantities
+   from 1 through 20, correct capped sums, no mutation of the original input,
+   normalized field shape, and idempotence. All assertions passed.
+
+4. Astro source structure checked with Python HTMLParser — PASS
+   Parsed src/components/Experience.astro and verified:
+   - No duplicate static HTML IDs.
+   - Every commerce dialog/content/button/form mount point is present.
+   - Five native dialogs, each carrying an accessible label reference or label.
+   - Name, email, street address and ZIP inputs are required.
+   - Email uses type=email; ZIP has the intended 5-digit/ZIP+4 pattern.
+   - Demo submit button uses type=submit.
+   - Checkout result has role=status.
+   This is source inspection, not a claim that browser-native validation or
+   assistive technology was exercised.
+
+CODE REVIEW / SMALL CORRECTION
+
+The commerce dialog close handler now checks for any open native dialog before
+releasing the shared background scroll lock. This includes information/science
+dialogs managed by main.js, and prevents queued/interleaved close events from
+unlocking the background while another dialog is open.
+
+No browser, visual layout, keyboard focus, responsive-layout, real device,
+screen-reader, GSAP scrolling or checkout UI test was run by the commerce
+implementation agent. Separate browser checks performed by the root agent are
+recorded below.
+No real order or payment was placed. No form entry was sent to a server.
+
+ACTUAL BROWSER VERIFICATION BY THE ROOT AGENT — PASS
+
+- Desktop: native scrolling completes the story. Scrolling upward afterward
+  does not replay it; the normal homepage remains visible.
+- Our Story deliberately replays the story. Browser Back returns to the normal
+  homepage while preserving the cart.
+- Reloading Home restarts the story, including a reload at /#collection.
+- Product collection filters function.
+- Espresso product details open; adding espresso and increasing quantity to
+  two produces a USD 36.00 subtotal.
+- Submitting the empty checkout exposes four invalid required fields.
+- Synthetic checkout data (DemoVisitor, demo@example.com, 123DemoLane, 10001)
+  produces the local demo-success state and clears the cart.
+- A 390 x 650 CSS iframe preview was used to verify the story, mobile menu,
+  Shop navigation and modal layout/interaction. This is a constrained browser
+  preview, not a test on a physical phone.
+- An earlier browser console-error check returned an empty list ([]).
+
+REMAINING VERIFICATION — NOT CLAIMED AS EXECUTED
+
+- Physical mobile devices and their browser-specific behavior.
+- Reduced-motion runtime: explicit story entry, chapter controls and completion.
+- Screen-reader reading/focus order and a complete keyboard-only walkthrough.
+- Invalid nonempty email/ZIP values and the full native validation matrix.
+- Empty-cart checkout prevention, storage-denied mode, and cross-tab cart UI.
+- Escape, backdrop and explicit close controls work; focus returns appropriately.
+- Information/science dialogs keep background scrolling locked until closed.
+- Broader viewport coverage, orientation changes and extreme text enlargement.
+- Rendering or asset failure leaves navigation and shopping controls usable.
+
+FINAL BUILT-PREVIEW CHECK — October 18, 2026
+
+Final production build passed under Node 24.19.0: three static routes, main JS bundle 148.29 kB (58.89 kB gzip). The built output was served locally with astro preview and checked in the in-app browser. Empty-bag Explore correctly closes the drawer and goes to the collection. Turkish brew tab and ArrowLeft to Filter update panel/selection; Escape closes the market information dialog and restores focus to its opener. Test bag was emptied through the UI. Final preview console error log was empty. Final 390x650 CSS-viewport screenshot confirms mobile story copy spacing and layout after the last markup fix. Desktop and mobile preview screenshots are in the parent outputs folder.

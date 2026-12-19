@@ -1,0 +1,90 @@
+EKUP DEMO WEB ASSETS
+Prepared: October 18, 2026
+
+IMAGE ENCODING
+Method: local Node sharp already installed in this project; WebP quality 86, alpha quality 100, effort 6. No semantic edits. All original PNGs retained. Scenes proportionally reduced to max width 1600; four product cutouts retain original dimensions and transparency.
+Total source PNG bytes: 14418062
+Total WebP bytes: 927348
+Reduction: 93.57%
+
+Encoded files:
+public/assets/espresso.webp | 1024x1536 | alpha=True | 1848197 -> 102362 bytes | source public/assets/espresso.png
+SHA256 e3134c4cd5f227429fb5906990ae00156ea3c41a8319dadc27c4d50daba88d37
+public/assets/filter-ground.webp | 1024x1536 | alpha=True | 1997005 -> 114000 bytes | source public/assets/filter-ground.png
+SHA256 5888a0e489ab1bc6206daa4558f1e21642aaa8f7b2c3478c76ba8b7f0849f52f
+public/assets/filter-whole.webp | 1024x1536 | alpha=True | 1998665 -> 114296 bytes | source public/assets/filter-whole.png
+SHA256 e8b8d252503214a21a4ac54ca4c237af542ba42839616ddb21ef43682d310820
+public/assets/origin.webp | 1600x900 | alpha=False | 2104862 -> 140840 bytes | source public/assets/origin.png
+SHA256 c4bfe826fb0ec7c38e51e53bc55e91909038da0fb48951be82430ec99e9a8bd5
+public/assets/rituals.webp | 1600x900 | alpha=False | 2200914 -> 164566 bytes | source public/assets/rituals.png
+SHA256 06bf85b8d78f716f3fb775fdb05a66f0b6b3e000129a23a129ab7a11cca4386a
+public/assets/roast.webp | 1600x900 | alpha=False | 2049428 -> 134366 bytes | source public/assets/roast.png
+SHA256 03d6767c6ae427aaf5289e8ce099ddd8ac821eda8ab95451d16f88f486233617
+public/assets/turkish.webp | 1024x1536 | alpha=True | 2218991 -> 156918 bytes | source public/assets/turkish.png
+SHA256 06846818c834d8a16453b5be3d863e17c1cb196bc904f78c1abd132c25f81b2a
+
+SELF-HOSTED FONTS
+Requested family/weights: Cormorant Garamond normal 400,500,600; italic 400,500. Manrope normal 400,500,600,700.
+Downloaded official variable WOFF2 subsets. CSS declares Cormorant normal 400 600, Cormorant italic 400 500, Manrope normal 400 700. Latin and Latin-ext subsets cover English and Turkish names/characters; original Google unicode ranges retained.
+Google Fonts CSS request:
+https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400..600;1,400..500&family=Manrope:wght@400..700&display=swap
+WOFF2 files downloaded only from URLs returned by this official CSS endpoint; licenses obtained from the official google/fonts repository. No runtime Google Fonts stylesheet or third-party font URL appears in src/styles/fonts.css.
+Stylesheet: src/styles/fonts.css (six @font-face rules only; root integration imports once).
+Total WOFF2 bytes: 185080
+
+public/assets/fonts/cormorant-garamond-italic-latin-ext.woff2
+Source: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtGmSqn7B6DxjY.woff2
+Bytes: 34444
+SHA256: 06bc9a8c179afaf7dd5d3b4987ad2f4a82ca85a542c9e498b18bf32ad0257d8e
+Family/style/weight/subset: Cormorant Garamond / italic / 400 500 / latin-ext
+
+public/assets/fonts/cormorant-garamond-italic-latin.woff2
+Source: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2
+Bytes: 39304
+SHA256: e6d6d1d73858aa9b66f3a3539f9dec22faab2276e61ad1d813bc04dd59c9c122
+Family/style/weight/subset: Cormorant Garamond / italic / 400 500 / latin
+
+public/assets/fonts/cormorant-garamond-normal-latin-ext.woff2
+Source: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKky2F7i6C.woff2
+Bytes: 33740
+SHA256: 9dc38267bdee93a653200ef3c1e8060e3f1399073432c415c683b419d3b50464
+Family/style/weight/subset: Cormorant Garamond / normal / 400 600 / latin-ext
+
+public/assets/fonts/cormorant-garamond-normal-latin.woff2
+Source: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2
+Bytes: 37776
+SHA256: 5d618c462b7a5b74f442e1548880086af71764d9cc7d35c16ab45353da934621
+Family/style/weight/subset: Cormorant Garamond / normal / 400 600 / latin
+
+public/assets/fonts/manrope-normal-latin-ext.woff2
+Source: https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2
+Bytes: 15240
+SHA256: ce093b341d9c10658ee1eaa85c5f8042ff3307bc6ccfc5f405616eb437f0009e
+Family/style/weight/subset: Manrope / normal / 400 700 / latin-ext
+
+public/assets/fonts/manrope-normal-latin.woff2
+Source: https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSvfedN4.woff2
+Bytes: 24576
+SHA256: e310b55a7fd9677f5e3555e6c6c4d064fa1f1d24393f0ddbe217cea12a8c432f
+Family/style/weight/subset: Manrope / normal / 400 700 / latin
+
+public/assets/fonts/cormorantgaramond-OFL.txt
+Source: https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt
+Bytes: 4387
+SHA256: 60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956
+
+public/assets/fonts/manrope-OFL.txt
+Source: https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt
+Bytes: 4387
+SHA256: 58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b
+
+LICENSES
+Both families use SIL Open Font License 1.1. Copyright notices and full licenses copied alongside font binaries.
+Cormorant Garamond: https://github.com/google/fonts/blob/main/ofl/cormorantgaramond/OFL.txt
+Manrope: https://github.com/google/fonts/blob/main/ofl/manrope/OFL.txt
+
+VERIFICATION
+Decoded WebP metadata checked: all seven files valid, scene dimensions 1600x900, products 1024x1536, product alpha present.
+All four product alpha planes compared pixel by pixel with PNG originals: zero differences. Roast and Turkish WebP previews visually inspected after encoding.
+All six font binaries verified to begin with WOFF2 signature wOF2. All stylesheet URLs resolve to local downloaded files. Stylesheet contains only @font-face rules, no imports or remote URLs.
+Site source beyond src/styles/fonts.css was not modified by this asset task. Root owns stylesheet import, image references and browser integration checks.

@@ -1,0 +1,44 @@
+﻿file,source_name,role,dimensions,mode,bytes,sha256
+01-story-images/01-coffee-branch.png,branch.png,Ana kiraz dalı; mevcut hikâye referansı,1536 x 1024,RGBA,2504338,c58450a4acf8cf9f75ea2138bc24e9007872fc1f134b826481fa02dd57797037
+01-story-images/02-cherry-closed-and-empty-atlas.png,cherry-parts.png,İki durum içeren atlas; tek film karesi değildir,1774 x 887,RGBA,2123758,a404e3a33ebb763dd375ba09a54eff36b5967988f5f61971f9897c11e858cfb0
+01-story-images/03-cherry-open-with-seeds.png,cherry-open.png,Kirazın içi ve iki çekirdek için makro referans,1254 x 1254,RGBA,1909264,0f0c76ff7eac538c4a0de7ffdd8b0811fc7108bbeddef9388db5c2bcb54b1d22
+01-story-images/04-green-bean.png,green-bean.png,Kavrulmamış çekirdek,1254 x 1254,RGBA,1317698,4b7c1ca0be4ae6a3df21c8a7a86ad706294abc1ed8506afb051876a6a93b475b
+01-story-images/05-roaster-front.png,roaster-front.png,Önden kavurma makinesi; üst ve alt hazne görselde doludur,1254 x 1254,RGBA,1330560,dcc539b9c92ca9182085b69dd86c9e8063f73c80cdb11c5fa2a04e79fa8e52ab
+01-story-images/06-roasted-bean.png,roasted-bean.png,Kavrulmuş çekirdek,1254 x 1254,RGBA,1471689,2611cc342a616a38e6cd405e0d8138619a6da6b72ea409060259807535a3134a
+01-story-images/07-whole-bean-dispenser-front.png,dispenser-front.png,Bütün çekirdek dozajlama; espresso / whole-bean filter,1254 x 1254,RGBA,1094702,7800a6f2b74ba539d252518bb9aebaed3d1e02a51c9ebcb8c7d6d2e8419a4af3
+01-story-images/08-grinder-front.png,preparer-front.png,Öğütücü; MİRAS ve uygun öğütülmüş ürün sahneleri,1254 x 1254,RGBA,1248951,4d6ae25b9db678c6966d55061ab7e1b0e42b25f6a2b3fbda1b902a16d49456f4
+01-story-images/09-three-open-pouches-atlas.png,pouches-open.png,Espresso / whole-bean filter / MİRAS; üçlü atlas,1774 x 887,RGBA,2177365,49837edcf60163ef963612c5d864c5e282f21c8179da51940a13e2d519eaf441
+01-story-images/10-shipping-parcel.png,parcel.png,Uzun Story devamı; ana hero sonrası isteğe bağlı,1254 x 1254,RGBA,1784795,2143da3f11dc0164b46c4a0e4a9daec37c4e94cc93e04b1bdc1be2efc58acd04
+01-story-images/11-coffee-cup.png,cup.png,Uzun Story devamı,1254 x 1254,RGBA,1556178,873f9e7538771d36b4811b4716031f0031fbaae243c5247b4c83fbb6151b0c05
+01-story-images/12-branch-without-fruit.png,branch-bare.png,Teknik temiz dal katmanı; ana başlangıç görseli değildir,1536 x 1024,RGBA,2370917,8b05cb188d8e627800439260ab19916e434d5936702448fbebcc766526f9d9bf
+02-products/01-espresso-500g-whole-bean.png,espresso.png,İngilizce demo ambalaj; 500 g bütün çekirdek,1024 x 1536,RGBA,1848197,881f728dbe4ff1ee32b98b51b3718879f7290e6bc977cd3e26ab54f4cd105431
+02-products/02-filter-250g-whole-bean.png,filter-whole.png,İngilizce demo ambalaj; 250 g bütün çekirdek,1024 x 1536,RGBA,1998665,afea2ae443045fc7f89becfeed4cc9b0cd466d39633ec0f23847d5cac6b3c539
+02-products/03-filter-250g-ground.png,filter-ground.png,İngilizce demo ambalaj; 250 g öğütülmüş filtre,1024 x 1536,RGBA,1997005,e9eb37e07f39a7d90206553d431d2d29e81cd817a61d530925cc500e5688a055
+02-products/04-miras-100g-turkish.png,turkish.png,İngilizce demo ambalaj; 100 g ince öğütülmüş Türk kahvesi,1024 x 1536,RGBA,2218991,63d5600fb6e8e44bbab8ceb98d870add99cba0d20b3c48b2d129bf4c01a9c28f
+03-backgrounds-and-editorial/01-brew-guide-wallpaper.png,brew-wallpaper.png,Mevcut Brew Guide tam sahne arka planı,1672 x 941,RGB,2098346,5eaa4cd23bb294084a0a9bff6e91588f725abe89e7ff6e9f4d3d7bef1cd97807
+03-backgrounds-and-editorial/02-origin-editorial.png,origin.png,Önceki tam sahne kiraz dalı kompozisyonu,1672 x 941,RGB,2104862,ae8b993cb28376850fdb0e8c1e91fab8546eb6ef7cad1695d7f67f6eaaa71d94
+03-backgrounds-and-editorial/03-roasted-beans-editorial.png,roast.png,Önceki tam sahne kavrulmuş çekirdek kompozisyonu,1672 x 941,RGB,2049428,244ee2873f61b00fb3e6c9e0129d749b7968c4ec05b4f1161057ec8ac0ed8cab
+03-backgrounds-and-editorial/04-three-coffee-rituals.png,rituals.png,Üç kahve ritüeli natürmortu,1672 x 941,RGB,2200914,fee9ad621c997f833c9b21f8fe7d0e4332b3591b90590ed5a4086d6b614fda94
+04-brand-logo/brand-logo-original.pdf,ABD LOGO 2.pdf,Kullanıcının sağladığı orijinal logo PDF,,,380189,b75e8ae8593c15ea28ef9ae144f783d5fdb2bac9bf28e8e1b1aa707897593596
+04-brand-logo/logo-1.png,logo-1.png,Daha önce kaynak logo PDF dosyasından alınmış sayfa renderı,2200 x 2200,RGB,52913,17d5eb4b0c903347b96c62cc4aa9849f738755faec3baf18ef1d7ab4ee125a14
+04-brand-logo/logo-2.png,logo-2.png,Daha önce kaynak logo PDF dosyasından alınmış sayfa renderı,2200 x 2200,RGB,44912,8cc37177d61531e96c936b5815302c2e942a5e8a61f7fe701f6130e0653bf075
+04-brand-logo/logo.svg,logo.svg,Mevcut web SVG arşivi; ana logo referansı için kaynak PDF/PNG kullanın,,,3774,a0bad4db0e4fcab313e4136cb08defac9d278590bc8fc73815b2206cabd11109
+04-brand-logo/mark.svg,mark.svg,Mevcut web SVG arşivi; ana logo referansı için kaynak PDF/PNG kullanın,,,2001,99c9cdf1a35309432cec3f9fbe5654d3bac0d6c76d3a8acaf29070da522d14c7
+04-brand-logo/wordmark.svg,wordmark.svg,Mevcut web SVG arşivi; ana logo referansı için kaynak PDF/PNG kullanın,,,1846,8f747d8e33f31945b8e00ccb9a6c298b2dc90f3bab7267ac9b43dd102ede3ac3
+05-original-packaging/espresso-500g-original.pdf,500gr_espresso_ABD_flatbottom-2.pdf,Kullanıcının sağladığı orijinal ambalaj PDF,,,3571301,38bdf7eb28fb15e9af49f73f2227931df7bb11c94a8381ae53e9180e1d687307
+05-original-packaging/espresso500-1.png,espresso500-1.png,Daha önce kaynak ambalaj PDF dosyasından alınmış sayfa renderı,2200 x 1766,RGB,792962,e21ab7ef79b02b45acf6ba35cc725092cc2553fa38abfcf5bccea11339e4d2f2
+05-original-packaging/filter-250g-ground-original.pdf,250gr_öğütülmüş_filtrekahve_abd_flatbottom-2.pdf,Kullanıcının sağladığı orijinal ambalaj PDF,,,3932827,f381d9aa40b00f8552af5a99c7f9045d4cf86b523e48d80272a20cdad12b80f8
+05-original-packaging/filter-250g-whole-original.pdf,250gr_çekirdej_filtrekahve_abd_flatbottom-2.pdf,Kullanıcının sağladığı orijinal ambalaj PDF,,,3935945,4e1d5ae12cbdd35fc9e812d44691f9fe37d9e4e4ff0b28d1dcaec4f6e6f49b2d
+05-original-packaging/filter250-ground-1.png,filter250-ground-1.png,Daha önce kaynak ambalaj PDF dosyasından alınmış sayfa renderı,2200 x 1719,RGB,506336,d14bffa97a3a81cabcd9ba9537288e08e957e4c9833f67c3d824100ab81d4de6
+05-original-packaging/filter250-whole-1.png,filter250-whole-1.png,Daha önce kaynak ambalaj PDF dosyasından alınmış sayfa renderı,2200 x 1719,RGB,508078,10c397ebaa7f42596706f8f98650561d84f23522828b7b84219d4dd922110d3c
+05-original-packaging/turkish-100g-original.pdf,100gr_türkkahvesi_abd_doypack-2.pdf,Kullanıcının sağladığı orijinal ambalaj PDF,,,4613000,e12d85f440e0cef0a3cb430a0b09173b8eb5c46871129d5e2000b0d4ea2b6b9f
+05-original-packaging/turkish100-1.png,turkish100-1.png,Daha önce kaynak ambalaj PDF dosyasından alınmış sayfa renderı,1586 x 2200,RGB,631849,456edbc9bd37e1060a66345a8e58ccfe89a3d7687091970ec2a6249dd1fdba7f
+06-user-brand-photos/01-miras-product.jpg,EKUP-1CgDWI56g2xJNEMEVff4sXAj_xQlWAAdF.jpg,Kullanıcının sağladığı MİRAS reklam referansı,896 x 1195,RGB,652045,d02b78467a6750300ff601d96c1c164e0268f704009a10e8d4c7dd40a55836e7
+06-user-brand-photos/02-journey-of-coffee.jpg,EKUP-18NsmnkE9c1TJTRLX_JOqoMSlUzx-0PhS.jpg,Kullanıcının sağladığı kahve yolculuğu referansı,896 x 1195,RGB,875151,56327c0e9d64b4e606045a9f899d268e9015f342530c3aac1ca4c1e11067dbcf
+06-user-brand-photos/03-coffee-every-stop.jpg,Gemini_Generated_Image_bz1959bz1959bz19.jpg,Kullanıcının sağladığı kahve bardağı reklam referansı,1790 x 2400,RGB,2439718,cd00204195581d7aea04ea3dfb5a906fb03c277f45bef62d76eb002d900779ad
+07-new-swiss-references/01-swiss-red-poster-reference.png,Screenshot 2026-10-19 at 9.28.12 PM.png,Kullanıcının yeni Swiss tipografi / kırmızı / yerleşim referansı,492 x 764,RGBA,253639,e86ca5baf9bc3a7667c973bea28494614ee5382038f8e97edf994ccbe7e9bebf
+07-new-swiss-references/02-swiss-type-background-reference.png,Screenshot 2026-10-19 at 9.28.42 PM.png,Kullanıcının yeni büyük tipografi / hareketli zemin referansı,508 x 754,RGBA,438838,cdc28016168af3bee6068214715e3feebccff86be9b359e8175aad558a375c46
+07-new-swiss-references/03-brown-texture-preferred.jpg, -3.jpg,Yeni tercih: sakin koyu kahverengi dokulu arka plan,736 x 1591,RGB,55096,36fc52e990f514e72bb335b229ed9385ebdab804f3628a98123fa82daf10955b
+07-new-swiss-references/04-copper-particles-preferred.jpg, -4.jpg,Yeni tercih: siyah-kahverengi üzerinde bakır renkli ince parçacık akışı,675 x 1200,RGB,158491,2567e4e6fa56e9caad829c17c96eae31a26f5a6346d3097c3e36db41995c6628
+08-alternative-older-visuals/01-roaster-earlier-angle.png,roaster.png,Önceki tasarım alternatifi; güncel önden makine referansına tercih edilmez,1254 x 1254,RGBA,1548114,4f6c20b315cebafcb364f4272802586b15d6bdad7d355aabd922b538e27e0d1a
+08-alternative-older-visuals/02-three-machines-earlier-atlas.png,three-paths.png,Önceki tasarım alternatifi; güncel önden makine referansına tercih edilmez,1774 x 887,RGBA,1582879,5909ffe7458fb8b13ec476b691b55cc7273968ecfaa1770c4c22796d84597219

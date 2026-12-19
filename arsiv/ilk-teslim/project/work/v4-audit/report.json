@@ -1,0 +1,301 @@
+{
+  "sourceSha256": "fd6bd967f262b5f01e84765d6b74bcbe7284076c94c35334a00d67286251f3cc",
+  "sizes": [
+    {
+      "width": 1280,
+      "height": 640,
+      "deterministic": true,
+      "counts": [
+        {
+          "p": 0,
+          "landed": 0,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.155,
+          "landed": 0,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.215,
+          "landed": 0,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.315,
+          "landed": 12,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.355,
+          "landed": 30,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.415,
+          "landed": 30,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.458,
+          "landed": 30,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.521,
+          "landed": 30,
+          "received": 1,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.5555,
+          "landed": 30,
+          "received": 54,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.575,
+          "landed": 30,
+          "received": 54,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.595,
+          "landed": 30,
+          "received": 54,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.616,
+          "landed": 30,
+          "received": 54,
+          "packed": 3,
+          "seal": 0
+        },
+        {
+          "p": 0.663,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 0
+        },
+        {
+          "p": 0.677,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 0
+        },
+        {
+          "p": 0.69,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 0.422690557218415
+        },
+        {
+          "p": 0.706,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        },
+        {
+          "p": 0.745,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        },
+        {
+          "p": 0.85,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        },
+        {
+          "p": 0.96,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        }
+      ],
+      "floatingRoaster": [],
+      "floatingPreparers": [],
+      "disconnectedLandedBeanClusters": []
+    },
+    {
+      "width": 319,
+      "height": 786,
+      "deterministic": true,
+      "counts": [
+        {
+          "p": 0,
+          "landed": 0,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.155,
+          "landed": 0,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.215,
+          "landed": 0,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.315,
+          "landed": 12,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.355,
+          "landed": 30,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.415,
+          "landed": 30,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.458,
+          "landed": 30,
+          "received": 0,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.521,
+          "landed": 30,
+          "received": 1,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.5555,
+          "landed": 30,
+          "received": 54,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.575,
+          "landed": 30,
+          "received": 54,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.595,
+          "landed": 30,
+          "received": 54,
+          "packed": 0,
+          "seal": 0
+        },
+        {
+          "p": 0.616,
+          "landed": 30,
+          "received": 54,
+          "packed": 3,
+          "seal": 0
+        },
+        {
+          "p": 0.663,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 0
+        },
+        {
+          "p": 0.677,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 0
+        },
+        {
+          "p": 0.69,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 0.422690557218415
+        },
+        {
+          "p": 0.706,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        },
+        {
+          "p": 0.745,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        },
+        {
+          "p": 0.85,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        },
+        {
+          "p": 0.96,
+          "landed": 30,
+          "received": 54,
+          "packed": 168,
+          "seal": 1
+        }
+      ],
+      "floatingRoaster": [],
+      "floatingPreparers": [],
+      "disconnectedLandedBeanClusters": []
+    }
+  ],
+  "landingState": "departure/arrival/settled endpoints pass",
+  "timing": {
+    "gateOpen": 0.455,
+    "firstRoasterExit": 0.458,
+    "lastPreparerArrival": 0.55545,
+    "firstPackDeparture": 0.595,
+    "lastPackArrival": 0.6625104166666667,
+    "sealStart": 0.677,
+    "sealComplete": 0.706
+  }
+}
