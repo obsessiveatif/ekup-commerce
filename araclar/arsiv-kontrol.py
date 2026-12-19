@@ -6,7 +6,11 @@ from pathlib import Path
 def ad(s):
     return unicodedata.normalize("NFC", s)
 
-kayitlar = {ad(n): n for n in subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0") if n}
+if Path(".git").exists():
+    yollar = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
+else:
+    yollar = [str(p) for d in ["arsiv", "uretim", "public"] for p in Path(d).rglob("*") if p.is_file()]
+kayitlar = {ad(n): n for n in yollar if n}
 with open("arsiv/dosya-dizini.csv", encoding="utf-8-sig", newline="") as f:
     satirlar = list(csv.reader(f))[1:]
 sonuclar = {}

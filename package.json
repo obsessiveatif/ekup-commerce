@@ -13,7 +13,8 @@
     "satis:kontrol": "node araclar/satis-denetimi.mjs --satis",
     "arsiv:kontrol": "python3 araclar/arsiv-kontrol.py",
     "test:canli": "node tests/live.mjs",
-    "test:tarayici": "node tests/canta.cjs && node tests/magaza.cjs && node tests/kadraj.cjs && node tests/etkilesim.cjs && node tests/film.cjs"
+    "test:tarayici": "node tests/canta.cjs && node tests/magaza.cjs && node tests/kadraj.cjs && node tests/etkilesim.cjs && node tests/film.cjs",
+    "test:ayar": "node araclar/deneme-derlemesi.mjs"
   },
   "dependencies": {
     "@paper-design/shaders": "^0.0.82",
