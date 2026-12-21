@@ -1,0 +1,12 @@
+{
+  "name": "EKÜP Coffee",
+  "short_name": "EKÜP",
+  "start_url": "/ekup-commerce/",
+  "display": "browser",
+  "background_color": "#f3ece1",
+  "theme_color": "#f3ece1",
+  "icons": [
+    { "src": "/ekup-commerce/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/ekup-commerce/assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
