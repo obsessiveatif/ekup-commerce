@@ -6,18 +6,15 @@ const Heading = full ? "h1" : "h2";
 const stock = products;
 ---
 
-<section class:list={["range", { full }]} id="collection">
+<section class:list={["range", { full }]} id="collection" data-ambient>
   <img
     class="blossom"
     src="/assets/botanical/coffee-blossom-corner.webp"
     alt=""
     loading="lazy"
   />
-  <div class="micro">The EKÜP collection</div>
-  <Heading
-    >{full ? "Our" : "How do you"}{" "}<em>{full ? "coffees." : "brew?"}</em
-    ></Heading
-  >
+
+  <Heading>Our <em>coffees.</em></Heading>
   {
     (
       <div class="filters" role="group" aria-label="Coffee type">
@@ -49,7 +46,9 @@ const stock = products;
                 width="400"
                 height="600"
               />
-              <span class="glass circle">↗</span>
+              <span class="inspect" aria-hidden="true">
+                View <span>↗</span>
+              </span>
             </>
           </button>
           <div class="details">
@@ -75,7 +74,21 @@ const stock = products;
             >
               <>
                 <span>Add to bag</span>
-                <span aria-hidden="true">＋</span>
+                <svg
+                  aria-hidden="true"
+                  width="21"
+                  height="21"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                >
+                  <>
+                    <path d="M4 12h16M12 4v16" />
+                    <path d="m4 12 5 5L20 6" />
+                  </>
+                </svg>
               </>
             </button>
           </div>
@@ -88,6 +101,15 @@ const stock = products;
       <small class="sample">
         Store preview · Sample prices in USD. No payments are taken.
       </small>
+    )
+  }
+  {
+    full && (
+      <div>
+        <a href="/#finder" class="under">
+          Choose by brewer ↗
+        </a>
+      </div>
     )
   }
 </section>

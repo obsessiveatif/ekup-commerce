@@ -121,16 +121,20 @@ export function startFilm() {
   }
   function reveal(delay) {
     if (!motion.matches) {
-      for (const [i, el] of [...one(".caption").children].entries()) {
+      for (const [i, el] of [
+        ...stage.querySelectorAll(
+          "#chapter,.caption h1 span,.caption h1 em,.caption p,.caption .to-coffees",
+        ),
+      ].entries()) {
         el.getAnimations().forEach((a) => a.cancel());
         el.animate(
           [
-            { opacity: 0, transform: "translateY(15px)", filter: "blur(4px)" },
+            { opacity: 0, transform: "translateY(18px)", filter: "blur(4px)" },
             { opacity: 1, transform: "translateY(0)", filter: "blur(0px)" },
           ],
           {
-            duration: 740,
-            delay: delay + i * 115,
+            duration: 790,
+            delay: delay + i * 92,
             easing: "cubic-bezier(.2,.74,.23,1)",
             fill: "backwards",
           },
@@ -281,6 +285,9 @@ export function startFilm() {
     { passive: false },
   );
   let touch = null;
+  stage.addEventListener("touchcancel", () => {
+    touch = null;
+  });
   stage.addEventListener(
     "touchstart",
     (e) => {

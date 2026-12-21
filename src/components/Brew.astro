@@ -3,7 +3,7 @@ import { brewGuides } from "../scripts/brew-guides.js";
 const items = Object.entries(brewGuides);
 ---
 
-<section id="ritual">
+<section id="ritual" data-ambient>
   <picture
     ><source
       media="(max-width: 760px)"
@@ -15,8 +15,7 @@ const items = Object.entries(brewGuides);
     /></picture
   >
   <div class="lesson">
-    <div class="micro">Brew guide</div>
-    <h2>Bring its character <em>to the cup.</em></h2>
+    <h2>Brew <em>at home.</em></h2>
     <div class="filters" role="group" aria-label="Brewing method">
       {
         items.map(([id], i) => (
@@ -34,11 +33,14 @@ const items = Object.entries(brewGuides);
       items.map(([id, g], i) => (
         <article id={id} hidden={i !== 0}>
           <h3>{g.heading}</h3>
-          <p>{g.description}</p>
+
           <dl>
-            {g.steps.map(([l, v]) => (
+            {g.steps.map(([l, v], n) => (
               <div>
-                <dt>{l}</dt>
+                <dt>
+                  <span>0{n + 1}</span>
+                  {l}
+                </dt>
                 <dd>{v}</dd>
               </div>
             ))}

@@ -78,6 +78,19 @@
   background: url("/assets/film/amber.png") no-repeat;
   background-size: 1672px 941px;
 }
+.vessel .facet:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 37%,
+    #fff3c015 48%,
+    #ffe6a80d 53%,
+    transparent 61%
+  );
+  transform: translateX(var(--glint, 0%));
+}
 .vessel img {
   width: 100%;
   height: 100%;

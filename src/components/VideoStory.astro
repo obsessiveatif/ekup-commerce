@@ -6,6 +6,7 @@ const trio = [products[3], products[2], products[0]];
 
 <section
   id="story"
+  data-ambient
   class="stage"
   aria-label="From coffee cherry to cup"
   data-scene="0"
@@ -34,6 +35,25 @@ const trio = [products[3], products[2], products[0]];
       alt="A ripe coffee cherry hangs above a copper engraving of the hills."
     />
   </div>
+  <div class="sunlight" aria-hidden="true">
+    {
+      Array.from({ length: 16 }, (_, i) => (
+        <i
+          style={
+            "left:" +
+            (5 + ((i * 23) % 63)) +
+            "%;top:" +
+            (8 + ((i * 17) % 39)) +
+            "%;animation-duration:" +
+            (9 + (i % 5) * 2) +
+            "s;animation-delay:-" +
+            i * 0.94 +
+            "s"
+          }
+        />
+      ))
+    }
+  </div>
   <div class="finale" hidden>
     <img
       class="plate"
@@ -41,6 +61,25 @@ const trio = [products[3], products[2], products[0]];
       alt="Turkish coffee in a hammered copper cup"
       fetchpriority="low"
     />
+    <svg class="plate steam" viewBox="0 0 1672 941" aria-hidden="true">
+      <defs>
+        <linearGradient id="vapor" x1="0" x2="0" y1="1" y2="0">
+          <stop offset="0" stop-color="#ffe5c7" stop-opacity="0"></stop>
+          <stop offset=".28" stop-color="#ffebd2" stop-opacity=".68"></stop>
+          <stop offset="1" stop-color="#fff9ed" stop-opacity="0"></stop>
+        </linearGradient>
+      </defs>
+      <g
+        fill="none"
+        stroke="url(#vapor)"
+        stroke-width="6"
+        stroke-linecap="round"
+      >
+        <path d="M834 504C797 451 883 435 839 375S793 318 822 274"></path>
+        <path d="M864 506C892 463 814 428 864 391S904 317 864 286"></path>
+        <path d="M883 503C899 460 833 446 871 393Q921 348 879 308"></path>
+      </g>
+    </svg>
     <svg class="plate cutout" viewBox="0 0 1672 941" aria-hidden="true">
       <defs
         ><clipPath id="cup-rim"

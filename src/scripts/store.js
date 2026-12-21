@@ -1,5 +1,5 @@
 import { choice, saveChoice, KEY, regionAllowed } from "./privacy.js";
-import { flyToBag } from "./motion.js";
+import { flyToBag, filterShelf } from "./motion.js";
 import { products } from "./products.js";
 import {
   commerce,
@@ -50,6 +50,16 @@ function notice(msg) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => (n.hidden = true), 3400);
 }
+window
+  .matchMedia("(max-width: 900px)")
+  .addEventListener("change", () => menu(false));
+document.addEventListener("focusin", (e) => {
+  if (
+    document.body.classList.contains("menu-open") &&
+    !e.target.closest(".nav")
+  )
+    menu(false);
+});
 function menu(open) {
   document.body.classList.toggle("menu-open", open);
   $("#toggle").setAttribute("aria-expanded", String(open));
@@ -63,21 +73,72 @@ function show(d) {
     d.scrollTop = 0;
   }
 }
+// Dışarıya veya kapatma düğmesine dokunulduğunda panel geldiği yöne geri çekilir.
+// Escape ve hareket azaltma seçimi tarayıcının doğrudan kapatmasını kullanır.
+function dismiss(dialog) {
+  if (!dialog.open || dialog.hasAttribute("data-closing")) return;
+  if (reduced.matches) {
+    dialog.close();
+    return;
+  }
+  dialog.setAttribute("data-closing", "");
+  const exit = dialog.animate(
+    [
+      { opacity: 1, translate: "0 0" },
+      { opacity: 0, translate: dialog === cart ? "40px 0" : "0 16px" },
+    ],
+    { duration: 185, easing: "ease-in" },
+  );
+  const finish = () => {
+    if (dialog.open && dialog.hasAttribute("data-closing")) dialog.close();
+    dialog.removeAttribute("data-closing");
+  };
+  exit.finished.then(finish, finish);
+}
 function info(title, paragraphs) {
   text("#info-title", title);
   $("#info-body").replaceChildren(...paragraphs.map((p) => node("p", p)));
   show($("#info"));
 }
+const media = $(".product-media");
+media.addEventListener("click", (e) => {
+  const open = media.getAttribute("aria-pressed") !== "true";
+  const r = media.getBoundingClientRect();
+  const aim = open && e.detail && !e.target.closest("span");
+  media.style.setProperty(
+    "--mx",
+    aim ? (100 * (e.clientX - r.left)) / r.width + "%" : "50%",
+  );
+  media.style.setProperty(
+    "--my",
+    aim ? (100 * (e.clientY - r.top)) / r.height + "%" : "50%",
+  );
+  media.setAttribute("aria-pressed", String(open));
+});
 function details(p) {
   if (!p) return;
+  const change = selected?.id !== p.id;
   selected = p;
+  media.setAttribute("aria-pressed", "false");
+  media.dataset.coffee = p.id;
+  if (change && !reduced.matches)
+    $("#package").animate(
+      [
+        { opacity: 0, transform: "translateY(14px) rotate(-4deg) scale(.9)" },
+        { opacity: 1, transform: "none" },
+      ],
+      { duration: 530, easing: "cubic-bezier(.2,.76,.22,1)" },
+    );
   $("#package").src = p.image;
   $("#package").alt = p.name + " " + p.format;
   text("#category", p.category);
   text("#notes", p.notes);
   text("#product-name", p.name);
   text("#description", p.description);
-  text("#weight", p.format + " · " + p.weight);
+  text(
+    "#weight",
+    p.ritual === "filter" ? p.weight : p.format + " · " + p.weight,
+  );
   $("#formats").hidden = p.ritual !== "filter";
   all("#formats button").forEach((b) =>
     b.setAttribute("aria-pressed", String(b.dataset.product === p.id)),
@@ -86,15 +147,36 @@ function details(p) {
   text("#add span:last-child", money(p.price));
   show(product);
 }
-function redraw(added = false, persist = true) {
+function roll(el, value) {
+  const old = el.textContent;
+  el.textContent = value;
+  if (
+    !old ||
+    old === String(value) ||
+    reduced.matches ||
+    !el.getClientRects().length
+  )
+    return;
+  el.getAnimations().forEach((a) => a.cancel());
+  el.animate(
+    [
+      { opacity: 0.3, translate: "0 .45em" },
+      { opacity: 1, translate: "0 -.05em" },
+      { translate: "0 0" },
+    ],
+    { duration: 310, easing: "ease-out" },
+  );
+}
+function redraw(persist = true) {
   lines = normalize(lines);
   if (persist) saveLines(lines);
   const count = lines.reduce((s, l) => s + l.quantity, 0);
-  text("#count", count);
+  $("#count").hidden = !count;
+  roll($("#count"), count);
   $("#empty").hidden = !!count;
   $("#totals").hidden = $("#pocket").hidden = !count;
-  text(
-    "#amount",
+  roll(
+    $("#amount"),
     money(
       lines.reduce(
         (s, l) => s + Math.round(l.product.price * 100) * l.quantity,
@@ -103,9 +185,30 @@ function redraw(added = false, persist = true) {
     ),
   );
   text("#cart-status", "");
+  // Miktar değiştiğinde odaklı düğmeyi ve çantanın açık halini koru.
+  text("#items-label", count + (count === 1 ? " item" : " items"));
+  const rows = all("#lines .line");
+  if (
+    rows.length === lines.length &&
+    rows.every((row, i) => row.dataset.line === lines[i].id)
+  ) {
+    rows.forEach((row, i) => {
+      const { quantity, product: p } = lines[i];
+      roll(row.querySelector(".qty span"), quantity);
+      roll(row.querySelector("strong"), money(quantity * p.price));
+      row.querySelector('[data-change="1"]').disabled =
+        quantity >= commerce.maxQuantity;
+    });
+    if (!count) expand(false);
+    return;
+  }
+  const previous = new Map(
+    rows.map((r) => [r.dataset.line, r.getBoundingClientRect().top]),
+  );
   $("#lines").replaceChildren(
     ...lines.map(({ product: p, id, quantity }) => {
       const r = node("article", "", "line");
+      r.dataset.line = id;
       const img = new Image();
       img.src = p.image;
       img.alt = "";
@@ -154,8 +257,19 @@ function redraw(added = false, persist = true) {
       return b;
     }),
   );
-  text("#items-label", count + (count === 1 ? " item" : " items"));
-  expand(false);
+  expand(!!count && $(".tote").classList.contains("expanded"));
+  if (!reduced.matches && cart.open)
+    for (const row of all("#lines .line")) {
+      const y = previous.get(row.dataset.line);
+      if (y != null)
+        row.animate(
+          [
+            { translate: "0 " + (y - row.getBoundingClientRect().top) + "px" },
+            { translate: "0 0" },
+          ],
+          { duration: 380, easing: "cubic-bezier(.2,.76,.22,1)" },
+        );
+    }
 }
 function expand(open) {
   $(".tote").classList.toggle("expanded", open);
@@ -194,7 +308,7 @@ function add(id, b) {
   if (product.open) product.close();
   if (!limit) {
     lines.push({ id, quantity: 1 });
-    redraw(true);
+    redraw();
   }
   const open = () => {
     show(cart);
@@ -274,13 +388,6 @@ async function checkout() {
   }
 }
 $("#checkout").onclick = checkout;
-$("#market").onclick = () =>
-  info("United States", [
-    "English · Prices in US dollars.",
-    isDemoCheckout()
-      ? "You’re viewing a preview of the US store. Checkout is closed."
-      : "Shipping options are shown at checkout.",
-  ]);
 $("#toggle").onclick = () =>
   menu(!document.body.classList.contains("menu-open"));
 document.addEventListener("keydown", (e) => {
@@ -298,43 +405,25 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   const d = b.dataset;
-  if ("close" in d) b.closest("dialog").close();
-  if ("cartOpen" in d) show(cart);
-  if (d.product) details(find(d.product));
+  if ("close" in d) dismiss(b.closest("dialog"));
+  if ("cartOpen" in d) {
+    ++flight;
+    show(cart);
+  }
+  if (d.product) {
+    if (!product.open) b.focus({ preventScroll: true });
+    details(find(d.product));
+  }
   if (d.add) add(d.add, b);
   if (d.change) change(d.id, +d.change);
   if (d.remove) change(d.remove, -commerce.maxQuantity);
-  if (d.filter) {
+  if (d.filter && b.getAttribute("aria-pressed") !== "true") {
     all("[data-filter]").forEach((x) =>
       x.setAttribute("aria-pressed", String(x === b)),
     );
-    let count = 0;
-    for (const el of all("[data-category]")) {
-      el.hidden = d.filter !== "all" && el.dataset.category !== d.filter;
-      if (!el.hidden && !reduced.matches)
-        el.animate(
-          [
-            { opacity: 0.38, transform: "translateY(13px) scale(.97)" },
-            { opacity: 1, transform: "none" },
-          ],
-          {
-            duration: 480,
-            delay: count++ * 55,
-            easing: "ease-out",
-            fill: "backwards",
-          },
-        );
-    }
+    filterShelf(d.filter);
   }
   if (d.method) {
-    if (!reduced.matches)
-      $("#" + d.method).animate(
-        [
-          { opacity: 0.1, transform: "translateY(12px)" },
-          { opacity: 1, transform: "none" },
-        ],
-        { duration: 520 },
-      );
     all("[data-method]").forEach((x) => {
       x.setAttribute("aria-pressed", String(x === b));
       $("#" + x.dataset.method).hidden = x !== b;
@@ -352,17 +441,17 @@ all("dialog").forEach(
           e.clientY < r.top ||
           e.clientY > r.bottom
         )
-          d.close();
+          dismiss(d);
       }
     }),
 );
 addEventListener("storage", (e) => {
   if (e.key === CART_STORAGE_KEY || e.key === null) {
     lines = readStoredLines();
-    redraw(false, false);
+    redraw(false);
   }
 });
-redraw(false, false);
+redraw(false);
 if (commerce.endpoints.products)
   loadRemoteProducts().then((list) => {
     if (
@@ -382,7 +471,7 @@ if (commerce.endpoints.products)
       (el) => (el.textContent = money(find(el.dataset.price).price)),
     );
     catalogReady = true;
-    redraw(false, false);
+    redraw(false);
     if (product.open) details(selected);
   });
 all("form").forEach(
@@ -479,7 +568,7 @@ $("#erase-local").onclick = () => {
       localStorage.removeItem(key);
   } catch {}
   lines = [];
-  redraw(false, false);
+  redraw(false);
   updatePrivacy();
   text("#region-state", "Bag cleared. Only essentials are used.");
 };
@@ -489,7 +578,7 @@ window.addEventListener("storage", (e) => {
 window.addEventListener("pageshow", (e) => {
   if (e.persisted) {
     lines = readStoredLines();
-    redraw(false, false);
+    redraw(false);
     updatePrivacy();
   }
 });
@@ -536,24 +625,3 @@ if (features.activityNotice && commerce.endpoints.recentOrders) {
     if (e.persisted) schedule();
   });
 }
-function tint() {
-  document.body.classList.toggle("past", scrollY > 35);
-}
-addEventListener("scroll", tint, { passive: true });
-tint();
-if (matchMedia("(hover:hover)").matches && !reduced.matches)
-  all(".glass,.display").forEach((el) => {
-    el.onpointermove = (e) => {
-      const r = el.getBoundingClientRect(),
-        u = (e.clientX - r.left) / r.width,
-        v = (e.clientY - r.top) / r.height;
-      el.style.setProperty("--x", u * 100 + "%");
-      el.style.setProperty("--y", v * 100 + "%");
-      el.style.setProperty("--tilt", (u - 0.5) * 12 + "deg");
-    };
-    el.onpointerleave = () => {
-      el.style.removeProperty("--tilt");
-      el.style.removeProperty("--x");
-      el.style.removeProperty("--y");
-    };
-  });

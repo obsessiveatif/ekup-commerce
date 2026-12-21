@@ -1,6 +1,19 @@
-# Sürüm 3.0.0 · Test kaydı
+# Sürüm 3.1.0 · Test kaydı
 
-[Kontrol edilen site](https://ekup-coffee-studio.netlify.app/) · [Sabit yayın kopyası](https://6b265ea259c810dfd41ae17c--ekup-coffee-studio.netlify.app/)
+[Canlı mağaza](https://ekup-coffee-studio.netlify.app/) · [3.1.0 yayını](https://6b28db75d6d419b9bf020bbd--ekup-coffee-studio.netlify.app/) · [Tasarım notları](HAREKET.md)
+
+| Denetim | Sonuç |
+|---|---|
+| Derleme ve işlevler | 12 sayfa oluşturuldu. 15 birim ve hizmet testi geçti. Ayrı bir geçici klasörde örnek ticari ayarlarla derleme denendi. |
+| Mağaza ve erişim | Yayındaki 29 adres beklenen yanıtları verdi. 720p ve 1080p film isteklerinde istenen 40 baytlık bölümler alındı. |
+| Film | Yerel WebKit denemesinde 390 ve 1440 pikselde dört hareketle 30. saniyeye gelindi ve MİRAS açıldı. 320, 390, 768, 1024, 1366 ve 1440 pikselde beş sahnenin metin ve menü konumları kontrol edildi. |
+| Hareket ve seçim | Yerelde ve yayında 390 ve 1366 pikselde ışığı durdurma, kadran, dört ürün eşleşmesi, filtre, büyütme, adet ve tutar denetlendi. Mobil menü ve hareket azaltma seçimi de sınandı. |
+| Ürünler ve çanta | Yerelde ve yayında 320, 390, 768 ve 1366 pikselde on sayfa tarandı. Dört ürünü ekleme, açma, seçme, temizleme ve gizlilik tercihleri geçti. |
+| Klavye ve işaretçi | Yerelde film duraklatma, devam ettirme, birden çok tekerlek olayının tek adım sayılması ve paket sürükleme denendi. |
+
+## Önceki sürüm 3.0.0
+
+[Sabit yayın kopyası](https://6b265ea259c810dfd41ae17c--ekup-coffee-studio.netlify.app/)
 
 | Denetim | Sonuç |
 |---|---|

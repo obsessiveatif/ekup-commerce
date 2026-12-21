@@ -1,10 +1,10 @@
 // Cam yüzeyler, düğmeler ve çanta için hareketler. Hareket azaltılırsa geçişler atlanır.
-const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
-const finePointer = () =>
-  matchMedia("(hover: hover) and (pointer: fine)").matches;
+const motion = matchMedia("(prefers-reduced-motion: reduce)");
+const reduced = () => motion.matches;
+const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
 
 const GLOW =
-  ".bagButton,.buy,.filters button,.display,.under,.glass,.store-cta-link,.premium-point,.store-faq-item summary,#market";
+  ".bagButton,.buy,.filters button,.display,.under,.glass,.store-cta-link,.lens,.product-media,.options button";
 const MAGNETIC = ".bagButton,.buy,.store-cta-link,.glass-pill";
 function visibleBag() {
   return [...document.querySelectorAll(".nav [data-cart-open]")].find(
@@ -17,6 +17,7 @@ export function flyToBag(trigger, imageSrc, anchor) {
   const bag = visibleBag();
   if (!trigger || !bag || reduced()) {
     bag?.classList.remove("bag-catch");
+    confirmButton(trigger);
     return Promise.resolve();
   }
   const holder = trigger.closest(".vessel, dialog, article") || trigger;
@@ -73,7 +74,7 @@ export function flyToBag(trigger, imageSrc, anchor) {
       ghost.remove();
       trigger.classList.remove("is-sending");
       bag.classList.remove("bag-catch");
-      void bag.offsetWidth; // restart the catch animation
+      void bag.offsetWidth; // Hızlı ikinci dokunuşta yakalama hareketini tekrarla.
       bag.classList.add("bag-catch");
       setTimeout(() => bag.classList.remove("bag-catch"), 900);
       confirmButton(trigger);
@@ -90,53 +91,167 @@ function confirmButton(button) {
   setTimeout(() => button.classList.remove("is-added"), 1600);
 }
 
+// Çevresel ışık ve yansımalar sadece görünür bölümde çalışır.
+function ambience() {
+  const root = document.documentElement;
+  const toggle = document.querySelector("#ambience");
+  const blocks = document.querySelectorAll("[data-ambient]");
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries)
+      entry.target.classList.toggle("lit", entry.isIntersecting);
+  });
+  blocks.forEach((el) => observer.observe(el));
+  function sync() {
+    const off =
+      document.hidden ||
+      !!document.querySelector("dialog[open],.menu-open") ||
+      root.classList.contains("quiet") ||
+      reduced();
+    if (root.classList.contains("resting") === off) return;
+    root.classList.toggle("resting", off);
+    document.dispatchEvent(new Event("ekup:ambience"));
+  }
+  if (toggle)
+    toggle.addEventListener("click", () => {
+      const quiet = root.classList.toggle("quiet");
+      toggle.title = quiet
+        ? "Resume decorative motion"
+        : "Pause decorative motion";
+      toggle.setAttribute("aria-label", toggle.title);
+      sync();
+    });
+  const changes = new MutationObserver(sync);
+  document
+    .querySelectorAll("dialog")
+    .forEach((el) =>
+      changes.observe(el, { attributes: true, attributeFilter: ["open"] }),
+    );
+  changes.observe(document.body, {
+    attributes: true,
+    attributeFilter: ["class"],
+  });
+  document.addEventListener("visibilitychange", sync);
+  motion.addEventListener("change", sync);
+  sync();
+}
+
+// Seçili düğmenin gerçek boyutunu kullan. Yazı tipi, ekran veya görünürlük değişebilir.
+function trackSelectors() {
+  for (const bar of document.querySelectorAll(".filters")) {
+    const position = () => {
+      const chosen = bar.querySelector('[aria-pressed="true"]');
+      if (!chosen?.offsetWidth) return;
+      bar.style.setProperty("--left", chosen.offsetLeft + "px");
+      bar.style.setProperty("--top", chosen.offsetTop + "px");
+      bar.style.setProperty("--wide", chosen.offsetWidth + "px");
+      bar.style.setProperty("--high", chosen.offsetHeight + "px");
+      bar.classList.add("tracked");
+    };
+    const layout = new ResizeObserver(position);
+    layout.observe(bar);
+    bar.querySelectorAll("button").forEach((n) => layout.observe(n));
+    new MutationObserver(position).observe(bar, {
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["aria-pressed"],
+    });
+    position();
+  }
+}
+
+// Kalan ürünler yeni konumlarına kayar, yeniden görünenler hafifçe yükselir.
+export function filterShelf(value) {
+  const cards = [...document.querySelectorAll(".shelf article")];
+  const start = cards.map((card) =>
+    card.hidden ? null : card.getBoundingClientRect(),
+  );
+  cards.forEach((card) => {
+    card.getAnimations().forEach((anim) => anim.cancel());
+    card.classList.remove("reveal", "is-revealed");
+    card.hidden = value !== "all" && card.dataset.category !== value;
+  });
+  if (reduced()) return;
+  let delay = 0;
+  const end = cards.map((card) => card.getBoundingClientRect());
+  cards.forEach((card, i) => {
+    if (card.hidden) return;
+    const a = start[i],
+      b = end[i];
+    const from = a
+      ? { translate: a.left - b.left + "px " + (a.top - b.top) + "px" }
+      : { opacity: 0, translate: "0 16px", scale: 0.96 };
+    card.animate([from, { opacity: 1, translate: "0 0", scale: 1 }], {
+      duration: 500,
+      easing: "cubic-bezier(.2,.78,.2,1)",
+      fill: "backwards",
+      delay: a ? 0 : (delay += 45),
+    });
+  });
+}
+
 export function initMotion() {
+  ambience();
+  trackSelectors();
   const root = document.documentElement;
   root.classList.add("motion-ready");
 
   // Işık imleci takip eder. Her karede en fazla bir güncelleme yapılır.
+  const beam = document.querySelector(".sunlight");
   let frame = 0;
-  let pending = null;
+  let pending = null,
+    lastTarget = null,
+    lastMagnet = null;
   document.addEventListener(
     "pointermove",
     (event) => {
-      if (!finePointer()) return;
+      if (!finePointer.matches || reduced()) return;
       pending = event;
       if (frame) return;
       frame = requestAnimationFrame(() => {
         frame = 0;
         const e = pending;
+        if (
+          beam &&
+          !root.classList.contains("resting") &&
+          e.target instanceof Element &&
+          e.target.closest(".stage[data-scene='0']:not(.playing)")
+        ) {
+          beam.style.setProperty("--beam-x", e.clientX + "px");
+          beam.style.setProperty("--beam-y", e.clientY + scrollY + "px");
+        }
         const target =
           e.target instanceof Element ? e.target.closest(GLOW) : null;
+        if (lastTarget !== target) {
+          lastTarget?.style.removeProperty("--tilt");
+          lastTarget = target;
+        }
         if (target) {
           const r = target.getBoundingClientRect();
-          target.style.setProperty(
-            "--mx",
-            ((e.clientX - r.left) / r.width) * 100 + "%",
-          );
-          target.style.setProperty(
-            "--my",
-            ((e.clientY - r.top) / r.height) * 100 + "%",
-          );
+          if (!r.width || !r.height) return;
+          const u = (e.clientX - r.left) / r.width,
+            v = (e.clientY - r.top) / r.height;
+          target.style.setProperty("--mx", (100 * u).toFixed(2) + "%");
+          target.style.setProperty("--my", (100 * v).toFixed(2) + "%");
+          if (target.matches(".display"))
+            target.style.setProperty("--tilt", (12 * u - 6).toFixed(2) + "deg");
         }
         const magnet =
-          !reduced() && e.target instanceof Element
-            ? e.target.closest(MAGNETIC)
-            : null;
-        document.querySelectorAll(".is-magnet").forEach((n) => {
-          if (n !== magnet) {
-            n.classList.remove("is-magnet");
-            n.style.removeProperty("--pull-x");
-            n.style.removeProperty("--pull-y");
-          }
-        });
+          e.target instanceof Element ? e.target.closest(MAGNETIC) : null;
+        if (magnet !== lastMagnet) {
+          lastMagnet?.style.removeProperty("--pull-x");
+          lastMagnet?.style.removeProperty("--pull-y");
+          lastMagnet = magnet;
+        }
         if (magnet) {
           const r = magnet.getBoundingClientRect();
-          const dx = (e.clientX - (r.left + r.width / 2)) / r.width;
-          const dy = (e.clientY - (r.top + r.height / 2)) / r.height;
-          magnet.classList.add("is-magnet");
-          magnet.style.setProperty("--pull-x", (dx * 5).toFixed(2) + "px");
-          magnet.style.setProperty("--pull-y", (dy * 4).toFixed(2) + "px");
+          magnet.style.setProperty(
+            "--pull-x",
+            (((e.clientX - r.left) / r.width - 0.5) * 5).toFixed(2) + "px",
+          );
+          magnet.style.setProperty(
+            "--pull-y",
+            (((e.clientY - r.top) / r.height - 0.5) * 4).toFixed(2) + "px",
+          );
         }
       });
     },
@@ -144,28 +259,33 @@ export function initMotion() {
   );
 
   // Basılma hissi.
-  const press = (on) => (event) => {
-    const target =
-      event.target instanceof Element
-        ? event.target.closest("button, a, summary")
-        : null;
-    if (!target) return;
-    if (on) target.classList.add("is-pressed");
-    else
-      document
-        .querySelectorAll(".is-pressed")
-        .forEach((n) => n.classList.remove("is-pressed"));
+  let pressed;
+  const release = () => {
+    pressed?.classList.remove("is-pressed");
+    pressed = null;
   };
-  document.addEventListener("pointerdown", press(true), { passive: true });
-  ["pointerup", "pointercancel", "dragend"].forEach((t) =>
-    document.addEventListener(t, press(false), { passive: true }),
+  document.addEventListener(
+    "pointerdown",
+    (e) => {
+      release();
+      if (e.button !== 0 || !e.isPrimary) return;
+      pressed = e.target.closest("button,a,summary");
+      pressed?.classList.add("is-pressed");
+    },
+    { passive: true },
+  );
+  ["pointerup", "pointercancel", "dragend", "blur"].forEach((t) =>
+    window.addEventListener(t, release, { passive: true }),
   );
 
-  // Kaydırınca üst çubuğu koyulaştır.
+  // Filmden ayrıldığında üst çubuğu açık zemine geçir.
   const header = document.querySelector(".nav");
-  const onScroll = () =>
+  const onScroll = () => {
     header?.classList.toggle("is-scrolled", window.scrollY > 12);
+    document.body.classList.toggle("past", scrollY > innerHeight * 0.85);
+  };
   window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
   onScroll();
 
   // Bölümleri görünür olduklarında bir kez hareketlendir.
@@ -178,6 +298,7 @@ export function initMotion() {
     [".faq > div:first-child", 0],
     [".store-faq-item", 1],
     [".premium-point", 1],
+    [".lens, #premium-title", 0],
     [".paper > *", 0],
     ["#about article", 0],
     ["footer > *", 1],

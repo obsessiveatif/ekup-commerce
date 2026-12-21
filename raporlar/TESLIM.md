@@ -1,8 +1,10 @@
 # EKÜP · Teslim raporu
 
-**Sürüm 3.0.0** · [Mağaza önizlemesi](https://ekup-coffee-studio.netlify.app/) · [Özel depo](https://github.com/obsessiveatif/ekup-commerce)
+**Sürüm 3.1.0** · [Mağaza önizlemesi](https://ekup-coffee-studio.netlify.app/) · [Herkese açık depo](https://github.com/obsessiveatif/ekup-commerce)
 
-ABD ziyaretçisi İngilizce mağazada kahvenin yetiştiği yerden fincana kadar olan filmi izleyebilir, dört ürün arasında seçim yapabilir ve çantasını inceleyebilir. Fiyatlar örnektir. Sipariş, tahsilat, bülten ve iletişim gönderimi kapalıdır. Siteyi görüntülemek için giriş gerekmez. Kaynak kodu ve özel arşiv için GitHub erişimi gerekir.
+ABD ziyaretçisi İngilizce mağazada kahvenin yetiştiği yerden fincana kadar olan filmi izleyebilir, dört ürün arasında seçim yapabilir ve çantasını inceleyebilir. Fiyatlar örnektir. Sipariş, tahsilat, bülten ve iletişim gönderimi kapalıdır. Siteyi görüntülemek için giriş gerekmez. Kaynak kodu ve arşiv GitHub’da herkese açıktır.
+
+[Hareket ve etkileşim tasarımı](HAREKET.md) · [Kadran](https://ekup-coffee-studio.netlify.app/#why-ekup) · [Kahve seçimi](https://ekup-coffee-studio.netlify.app/#finder)
 
 ## Deneyim
 
@@ -13,6 +15,7 @@ ABD ziyaretçisi İngilizce mağazada kahvenin yetiştiği yerden fincana kadar 
 | Son kare | Bakır fincan etrafındaki üç kehribar camlı ürün, sürükleme, yön düğmeleri, duraklatma ve hızlı seçimle çalışır. |
 | Koleksiyon | Dört ürün, üç kahve türü ve filtre kahve için çekirdek veya öğütülmüş seçimi. |
 | Çanta | Bakır halkalı ve dikişli sap, logolu bordo gövde ve seçilen gerçek ürün görselleri. Çantaya basınca paketler ayrılır. Kullanıcı paketi açabilir, adedi değiştirebilir ya da çantayı boşaltabilir. |
+| İnteraktif bölümler | Film kareleriyle eşleşen bakır kadran, ekipmana göre kahve seçimi, ürün büyüteci ve dekoratif hareket kontrolü. |
 | Diğer sayfalar | Marka hikâyesi, demleme rehberi, dört kalite açıklaması, sık sorulan sorular, iletişim durumu ve altı politika sayfası. |
 | Gizlilik | Tercihi değiştirme, çantayı ve tercihi silme, isteğe bağlı bölge seçimi, reklam izleyicisiz önizleme. |
 

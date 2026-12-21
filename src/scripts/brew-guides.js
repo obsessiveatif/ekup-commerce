@@ -1,9 +1,7 @@
 // Ürün bilgileri ABD ambalajından, demleme önerileri genel kaynaklardan gelir.
 export const brewGuides = {
   espresso: {
-    heading: "Richness, in balance.",
-    description:
-      "Dark chocolate and dried fruit are this coffee’s tasting notes. Grind just before brewing to preserve aroma, then keep dose and output consistent while adjusting grind to explore the balance in your cup.",
+    heading: "Dial in your shot.",
     steps: [
       [
         "GRIND FRESH",
@@ -16,9 +14,7 @@ export const brewGuides = {
     label: "Explore Espresso",
   },
   filter: {
-    heading: "Let the finer notes come through.",
-    description:
-      "Forest-fruit and vanilla notes are a starting point for tasting. Brewing strength changes which qualities stand out. Keep your recipe consistent, then adjust one variable to find the balance you enjoy.",
+    heading: "Start with a steady pour.",
     steps: [
       [
         "YOUR FORMAT",
@@ -37,9 +33,7 @@ export const brewGuides = {
     label: "Explore Filter",
   },
   turkish: {
-    heading: "Fine texture. A fuller ritual.",
-    description:
-      "MİRAS is finely ground, 100% Arabica coffee. Its unfiltered preparation keeps the grounds in the cup, giving Turkish coffee its distinctive texture. Gentle heating brings the ritual together; the grounds settle before you sip.",
+    heading: "Watch for the foam.",
     steps: [
       ["READY TO BREW", "The fine grind is already prepared for your cezve."],
       [

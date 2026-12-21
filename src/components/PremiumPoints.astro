@@ -1,50 +1,376 @@
 ---
 import { scenes } from "../scripts/film-copy.js";
-const points = scenes
-  .slice(0, 4)
-  .map((scene, i) => ({
-    index: "0" + (i + 1),
-    title: scene.name,
-    body: scene.note,
-    glyph: ["cherry", "seed", "flame", "seal"][i],
-  }));
-const glyphs = {
-  cherry:
-    '<path d="M12 21a6 6 0 1 1 6-6" /><path d="M14 9c0-3 2-5 5-6" /><path d="M14 9c-2-1-4-1-6 0" />',
-  seed: '<ellipse cx="12" cy="12" rx="6" ry="8.5" /><path d="M12 4c-2 3 2 6 0 8s2 5 0 8" />',
-  flame:
-    '<path d="M12 21c-4 0-6.5-2.6-6.5-6.2C5.5 10 10 8 10 3c3 2 4.5 4.5 4 7.5 1.2-.6 2-1.8 2.2-3 1.6 1.7 2.3 4 2.3 6.3 0 4.2-2.5 7.2-6.5 7.2Z" />',
-  seal: '<path d="M6 3h12v18l-6-4-6 4Z" /><path d="M9 9h6M9 12h6" />',
-};
+const notes = [
+  "Follow the shade down the hillside. Just a little less sun gives the coffee cherries more time to ripen.",
+  "Look along one branch. We pick the ripe cherries and give the others time to catch up.",
+  "Listen for the first crack. We test how long to keep each coffee in the heat to bring out its character.",
+  "Compare the grounds. Coarser grains suit a drip filter. MİRAS is ground to a fine powder for the cezve.",
+];
+const points = scenes.slice(0, 4);
 ---
 
-<section class="premium-points" aria-labelledby="premium-title">
-  <div class="micro">Why EKÜP</div>
-  <h2 id="premium-title">What makes a coffee <em>premium?</em></h2>
-  <div class="premium-grid">
+<section
+  id="why-ekup"
+  class="premium-points"
+  aria-labelledby="premium-title"
+  data-ambient
+>
+  <h2 id="premium-title">Why <em>EKÜP?</em></h2>
+  <button
+    type="button"
+    class="lens"
+    aria-label="Next detail"
+    aria-controls="coffee-notes"
+    aria-describedby="lens-value"
+  >
+    <span class="glass-face" aria-hidden="true">
+      {
+        points.map((_, i) => (
+          <img
+            loading="lazy"
+            draggable="false"
+            src={"/assets/film/" + i + ".webp"}
+            class:list={{ active: i === 0 }}
+            alt=""
+          />
+        ))
+      }
+    </span>
+    <svg class="dial" viewBox="0 0 480 480" aria-hidden="true" fill="none">
+      <circle cx="240" cy="240" r="236" stroke="currentColor" opacity=".34"
+      ></circle>
+      {
+        Array.from({ length: 120 }, (_, i) => (
+          <path
+            d={
+              i % 10 === 0
+                ? "M240 14v16"
+                : i % 5 === 0
+                  ? "M240 14v10"
+                  : "M240 14v5"
+            }
+            stroke="currentColor"
+            opacity={i % 5 === 0 ? 0.9 : 0.45}
+            transform={"rotate(" + i * 3 + " 240 240)"}
+          />
+        ))
+      }
+      <g class="needle">
+        <path d="M154 20a236 236 0 0 1 172 0" stroke="#ffdbad" stroke-width="2"
+        ></path>
+        <circle cx="240" cy="4" r="6" fill="#ffe2b9"></circle>
+        <path d="m234 26 6 8 6-8Z" fill="#ffdfb3"></path>
+      </g>
+    </svg>
+    <span class="lens-tag" id="lens-value" aria-live="polite"
+      >01 / 04 · Origin</span
+    >
+  </button>
+  <div class="premium-grid" id="coffee-notes">
     {
       points.map((p, i) => (
-        <details name="reasons" class="premium-point glass" open={i === 0}>
+        <details name="reasons" class="premium-point" open={i === 0}>
           <summary>
-            <svg
-              viewBox="0 0 24 24"
-              width="30"
-              height="30"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              set:html={glyphs[p.glyph]}
-            />
             <>
-              <span class="step-no">{p.index}</span>
-              <span class="step-title">{p.title}</span>
+              <span class="step-no">0{i + 1}</span>
+              <span class="step-title">{p.name}</span>
             </>
           </summary>
-          <p>{p.body}</p>
+          <p>{notes[i]}</p>
         </details>
       ))
     }
   </div>
 </section>
+<script>
+  const lens = document.querySelector<HTMLButtonElement>(".lens");
+  if (lens) {
+    const images = lens.querySelectorAll("img");
+    const rows = [
+      ...document.querySelectorAll<HTMLDetailsElement>(".premium-point"),
+    ];
+    let active = 0,
+      turn = 0;
+    function select(i: number) {
+      if (active === i) return;
+      const delta = i - active;
+      turn += Math.abs(delta) > 2 ? -Math.sign(delta) : delta;
+      images[active].classList.remove("active");
+      images[i].classList.add("active");
+      lens!.style.setProperty("--angle", turn * 90 + "deg");
+      lens!.querySelector("#lens-value")!.textContent =
+        "0" +
+        (i + 1) +
+        " / 04 · " +
+        rows[i].querySelector(".step-title")!.textContent;
+      active = i;
+    }
+    function step(n: number) {
+      const next = (active + n + rows.length) % rows.length;
+      rows[next].open = true;
+      select(next);
+    }
+    for (const [i, row] of rows.entries()) {
+      row.addEventListener("toggle", () => {
+        if (row.open) select(i);
+      });
+    }
+    lens.addEventListener("keydown", (e) => {
+      if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+      e.preventDefault();
+      step(e.key === "ArrowLeft" ? -1 : 1);
+    });
+    let start = 0,
+      swipe = false;
+    lens.addEventListener("pointerdown", (e) => {
+      if (!e.isPrimary || e.button !== 0) return;
+      start = e.clientX;
+      swipe = false;
+      lens.setPointerCapture(e.pointerId);
+    });
+    lens.addEventListener("pointerup", (e) => {
+      if (
+        lens.hasPointerCapture(e.pointerId) &&
+        Math.abs(e.clientX - start) > 32
+      ) {
+        swipe = true;
+        step(e.clientX < start ? 1 : -1);
+      }
+    });
+    lens.addEventListener("click", (e) => {
+      if (!swipe || e.detail === 0) step(1);
+      swipe = false;
+    });
+  }
+</script>
+<style>
+  .premium-points {
+    background:
+      radial-gradient(ellipse at 12% 0%, #a74d2e80, transparent 54%),
+      radial-gradient(ellipse at 32% 65%, #6b2617, transparent 50%),
+      linear-gradient(138deg, #54160e, #320806 70%, #430e07);
+    display: grid;
+    grid-template-columns: 1.08fr 1fr;
+    gap: clamp(20px, 2.6vw, 52px) 8vw;
+    grid-template-rows: auto 1fr;
+    padding: clamp(58px, 7vw, 130px)
+      max(var(--edge), calc((100vw - 1500px) / 2));
+    color: #fff3e0;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .premium-points::before {
+    content: "";
+    inset: 0;
+    position: absolute;
+    z-index: -1;
+    background: linear-gradient(
+      118deg,
+      transparent 19%,
+      #f99f5124,
+      transparent 32%,
+      #ffbd7915 38%,
+      transparent 43%
+    );
+  }
+  .premium-points h2 {
+    grid-column: 2;
+    align-self: end;
+    font-size: clamp(54px, 6vw, 110px);
+    margin-top: 0.18em;
+  }
+  .premium-points em,
+  .step-no {
+    color: #ffc68d;
+  }
+  .lens {
+    grid-column: 1;
+    grid-row: 1/3;
+    align-self: center;
+    justify-self: center;
+    aspect-ratio: 1;
+    width: min(95%, 635px);
+    border-radius: 50%;
+    position: relative;
+    color: #efaf7c;
+    touch-action: pan-y pinch-zoom;
+    isolation: isolate;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: scale 0.45s;
+  }
+  .glass-face {
+    position: absolute;
+    inset: 8%;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #3b0e04;
+    box-shadow:
+      0 22px 49px #1b02049e,
+      0 0 0 3px #54250e,
+      0 0 0 5px #dc945f,
+      0 0 0 8px #5f250b,
+      0 0 0 9px #ffc38d4d;
+  }
+  .glass-face img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: scale(1.13);
+    transition:
+      opacity 0.65s,
+      transform 1.2s cubic-bezier(0.18, 0.7, 0.2, 1);
+  }
+  .glass-face img:first-child {
+    object-position: 100% 50%;
+  }
+  .glass-face img:nth-child(3) {
+    object-position: 0% 50%;
+  }
+  .glass-face img.active {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .glass-face:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    box-shadow:
+      inset 0 -22px 52px #210300a8,
+      inset 1px 2px 2px #ffdeab,
+      inset 0 0 0 2px #ffd49e5c;
+    background:
+      radial-gradient(
+        ellipse at var(--mx, 22%) var(--my, 4%),
+        #fff7d242,
+        transparent 48%
+      ),
+      linear-gradient(122deg, transparent 30%, #ffd89d16 37%, transparent 43%);
+    background-size:
+      100%,
+      160% 100%;
+  }
+  .dial {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    overflow: visible;
+  }
+  .needle {
+    transform-origin: 50% 50%;
+    transform: rotate(var(--angle, 0deg));
+    transition: transform 0.95s cubic-bezier(0.21, 0.84, 0.18, 1);
+    filter: drop-shadow(0 0 6px #ffac55);
+  }
+  .lens-tag {
+    font-size: clamp(10px, 0.85vw, 14px);
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    position: absolute;
+    bottom: 17%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #290700a6;
+    border: 1px solid #ffe0b965;
+    padding: 0.65em 1.3em;
+    border-radius: 2em;
+    white-space: nowrap;
+    color: #fff8ed;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .premium-point {
+    border-top: 1px solid #ffcb904a;
+  }
+  .premium-point:last-child {
+    border-bottom: 1px solid #ffcb904a;
+  }
+  .premium-point summary {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 3rem 1fr auto;
+    gap: 0;
+    padding: clamp(15px, 1.35vw, 32px) 0;
+  }
+  .step-title {
+    font: 500 clamp(29px, 3vw, 55px) / 1.1 var(--serif);
+    letter-spacing: -0.03em;
+    transition:
+      translate 0.42s,
+      color 0.35s;
+  }
+  .step-no {
+    font-size: 12px;
+    letter-spacing: 0.09em;
+  }
+  .premium-point p {
+    margin: 0;
+    padding: 0 1rem 1.6rem 3rem;
+    max-width: 48ch;
+    font-size: clamp(14px, 1.13vw, 20px);
+    line-height: 1.7;
+    color: #ffe2c7;
+  }
+  .premium-point[open] .step-title {
+    color: #ffd19b;
+    font-style: italic;
+  }
+  .premium-point summary:after {
+    font-size: 22px;
+    color: #ffc187;
+  }
+  @media (hover: hover) {
+    .premium-point summary:hover .step-title {
+      translate: 6px 0;
+      color: #ffc58c;
+    }
+    .lens:hover .glass-face img.active {
+      transform: scale(1.065);
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .glass-face:after {
+      animation: reflection 9s ease-in-out infinite alternate;
+      animation-play-state: var(--ambient, paused);
+    }
+    @keyframes reflection {
+      to {
+        background-position:
+          0 0,
+          100% 0;
+      }
+    }
+  }
+  @media (max-width: 760px) {
+    .premium-points {
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding-block: 36px;
+    }
+    .premium-points h2,
+    .lens {
+      grid-column: 1;
+      grid-row: auto;
+      margin-top: 0;
+      text-align: center;
+    }
+    .lens {
+      width: min(72%, 29svh, 340px);
+    }
+    .lens-tag {
+      font-size: 9px;
+    }
+    .premium-point p {
+      font-size: 14px;
+      padding: 0 0 20px 2.3rem;
+    }
+    .premium-point summary {
+      grid-template-columns: 2.3rem 1fr auto;
+    }
+  }
+</style>

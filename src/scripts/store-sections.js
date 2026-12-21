@@ -35,7 +35,14 @@ function initDithering(card, motion) {
   function sync() {
     if (disposed) return;
     const inView = visible && !document.hidden && !suspended;
-    const speed = inView && !motion.matches ? (hovered ? 0.6 : 0.2) : 0;
+    const speed =
+      inView &&
+      !motion.matches &&
+      !document.documentElement.classList.contains("resting")
+        ? hovered
+          ? 0.6
+          : 0.2
+        : 0;
     card.dataset.inView = String(inView);
     card.dataset.shaderSpeed = String(speed);
     shader?.setSpeed(speed);
@@ -71,6 +78,7 @@ function initDithering(card, motion) {
   card.addEventListener("pointerenter", pointerEnter);
   card.addEventListener("pointerleave", pointerLeave);
   document.addEventListener("visibilitychange", sync);
+  document.addEventListener("ekup:ambience", sync);
   window.addEventListener("pagehide", pageHide);
   window.addEventListener("pageshow", pageShow);
   motion.addEventListener("change", sync);
@@ -83,6 +91,7 @@ function initDithering(card, motion) {
     card.removeEventListener("pointerenter", pointerEnter);
     card.removeEventListener("pointerleave", pointerLeave);
     document.removeEventListener("visibilitychange", sync);
+    document.removeEventListener("ekup:ambience", sync);
     window.removeEventListener("pagehide", pageHide);
     window.removeEventListener("pageshow", pageShow);
     motion.removeEventListener("change", sync);

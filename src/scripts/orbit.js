@@ -86,6 +86,11 @@ export function makeOrbit(stage, motion) {
         Y,
         t,
       );
+      // Camın dar ışık çizgisi paketin açı değişimini izler.
+      item.style.setProperty(
+        "--glint",
+        (Math.sin(theta) * 105 * t).toFixed(1) + "%",
+      );
       item.style.transform =
         "translate3d(" +
         px +
@@ -103,6 +108,20 @@ export function makeOrbit(stage, motion) {
     if (!frame && visible && running && !document.hidden)
       frame = requestAnimationFrame(update);
   }
+  // İşaretçi paketteyken ya da pencere açıkken gereksiz kare hesaplama.
+  function canRotate() {
+    return (
+      !paused &&
+      !drag &&
+      !(pointer.matches && layer.querySelector(".vessel:hover")) &&
+      !layer.querySelector(":focus-visible") &&
+      !document.querySelector("dialog[open],.menu-open")
+    );
+  }
+  layer.addEventListener("pointerout", schedule);
+  layer.addEventListener("focusout", schedule);
+  document.addEventListener("ekup:ambience", schedule);
+  document.addEventListener("close", schedule, true);
   function update(now) {
     frame = 0;
     const dt = Math.max(0, Math.min(50, now - last));
@@ -117,17 +136,11 @@ export function makeOrbit(stage, motion) {
           : turn * (1 - Math.exp(-dt / 182));
       angle += d;
       turn -= d;
-    } else if (
-      !paused &&
-      !drag &&
-      !(pointer.matches && layer.querySelector(".vessel:hover")) &&
-      !layer.querySelector(":focus-visible") &&
-      !document.querySelector("dialog[open]")
-    ) {
+    } else if (canRotate()) {
       angle += dt * 0.0002 * t;
     }
     position(t);
-    if (turn || t < 1 || (!paused && !drag)) schedule();
+    if (turn || t < 1 || canRotate()) schedule();
   }
   function size() {
     width = stage.clientWidth;
@@ -163,7 +176,14 @@ export function makeOrbit(stage, motion) {
     if (!e.isPrimary || e.button !== 0) return;
     swiped = false;
     turn = 0;
-    drag = { id: e.pointerId, angle, x: e.clientX };
+    drag = {
+      id: e.pointerId,
+      angle,
+      x: e.clientX,
+      lastX: e.clientX,
+      time: e.timeStamp,
+      velocity: 0,
+    };
   });
   layer.addEventListener("pointermove", (e) => {
     if (!drag || e.pointerId !== drag.id) return;
@@ -171,11 +191,24 @@ export function makeOrbit(stage, motion) {
     if (!swiped && Math.abs(dx) < 7) return;
     if (!swiped) layer.setPointerCapture(e.pointerId);
     swiped = true;
+    const elapsed = Math.max(8, e.timeStamp - drag.time);
+    const speed = (((e.clientX - drag.lastX) / width) * 4.8) / elapsed;
+    drag.velocity = drag.velocity * 0.55 + speed * 0.45;
+    drag.lastX = e.clientX;
+    drag.time = e.timeStamp;
     angle = drag.angle + (dx / width) * 4.8;
     schedule();
   });
   const release = (e) => {
     if (e.pointerId !== drag?.id) return;
+    if (
+      swiped &&
+      !paused &&
+      !motion.matches &&
+      e.type === "pointerup" &&
+      e.timeStamp - drag.time < 90
+    )
+      turn = Math.max(-0.38, Math.min(0.38, drag.velocity * 65));
     drag = null;
     schedule();
   };

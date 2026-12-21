@@ -1,10 +1,12 @@
 # EKÜP · ABD kahve mağazası
 
-[Siteyi aç](https://ekup-coffee-studio.netlify.app/) · [Ürünleri gör](https://ekup-coffee-studio.netlify.app/products/) · [Fincan ve cam paketler](https://ekup-coffee-studio.netlify.app/#cup) · [Teslim raporu](raporlar/TESLIM.md) · [Tam paketi indir](https://github.com/obsessiveatif/ekup-commerce/releases/download/v3.0.0/EKUP-Commerce-v3.zip)
+[Siteyi aç](https://ekup-coffee-studio.netlify.app/) · [Ürünleri gör](https://ekup-coffee-studio.netlify.app/products/) · [Fincan ve cam paketler](https://ekup-coffee-studio.netlify.app/#cup) · [Teslim raporu](raporlar/TESLIM.md) · [Hareket tasarımı](raporlar/HAREKET.md) · [Önceki sürümün tam paketi (3.0.0)](https://github.com/obsessiveatif/ekup-commerce/releases/download/v3.0.0/EKUP-Commerce-v3.zip)
 
-**Sürüm 3.0.0 · Satış kapalı.** Tasarım ve mağaza deneyimi herkese açık önizlemede. Fiyatlar örnektir. Kurumsal bilgiler, kargo ve iade koşulları ile satış sağlayıcısı henüz belirlenmedi. Sepeti incelemek ödeme veya sipariş oluşturmaz.
+**Sürüm 3.1.0 · Satış kapalı.** Tasarım ve mağaza deneyimi herkese açık önizlemede. Fiyatlar örnektir. Kurumsal bilgiler, kargo ve iade koşulları ile satış sağlayıcısı henüz belirlenmedi. Sepeti incelemek ödeme veya sipariş oluşturmaz.
 
 ![EKÜP açılış sahnesi](raporlar/gorseller/dal.jpg)
+
+[Bakır kadranı dene](https://ekup-coffee-studio.netlify.app/#why-ekup) · [Ekipmanınla kahve seç](https://ekup-coffee-studio.netlify.app/#finder) · [Demleme rehberi](https://ekup-coffee-studio.netlify.app/#ritual)
 
 ## Aradığınızı bulun
 
@@ -44,6 +46,6 @@ npm run preview
 
 ## Teslim ve yayın
 
-Tam ZIP dosyasında LFS içeriği ve derlenmiş `dist` klasörü bulunur. GitHub’ın otomatik kaynak ZIP’i büyük dosya işaretçileri içerebilir. Yeniden paketlemek için Git kopyasının kökünde `npm run build` ardından `python3 araclar/paketle.py` çalıştırın. Sitede yalnızca `dist` içeriğini ve `netlify/functions` işlevlerini yayımlayın. Arşiv ve raporlar özel kalmalıdır.
+Tam ZIP dosyasında LFS içeriği ve derlenmiş `dist` klasörü bulunur. GitHub’ın otomatik kaynak ZIP’i büyük dosya işaretçileri içerebilir. Yeniden paketlemek için Git kopyasının kökünde `npm run build` ardından `python3 araclar/paketle.py EKUP-Commerce-v3.1.zip` çalıştırın. Sitede yalnızca `dist` içeriğini ve `netlify/functions` işlevlerini yayımlayın. Bu depo herkese açıktır. Arşiv ile raporlar mağazanın yayın dizinine dahil edilmez.
 
 Netlify yayını elle yapıldı. Bu depoya gönderim siteyi kendiliğinden güncellemez. Satış bilgilerini doğrulamadan mağazayı açmayın. Hesap erişim bilgileri, gerçek ortam dosyaları, önbellekler ve bağımlılık klasörleri teslim kapsamı dışındadır.

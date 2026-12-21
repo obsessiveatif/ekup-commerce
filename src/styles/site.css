@@ -243,10 +243,6 @@ footer .brand {
   font-size: 12px;
   font-weight: 500;
 }
-#market {
-  font-size: 11px;
-  letter-spacing: 0.07em;
-}
 #toggle {
   display: none;
 }
@@ -301,13 +297,7 @@ footer .brand {
   font-weight: 700;
 }
 .shelf {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(14px, 2.1vw, 48px);
   margin: clamp(28px, 4vw, 88px) 0 22px;
-}
-.full .shelf {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .shelf article {
   min-width: 0;
@@ -347,24 +337,12 @@ footer .brand {
   transform: perspective(750px) translateY(-3%) scale(1.045)
     rotateY(var(--tilt, 0deg));
 }
-[data-category="filter"] .display {
-  background-color: #b6b694;
-}
-[data-category="turkish"] .display {
-  background-color: #c78768;
-}
 .circle {
   width: 44px;
   height: 44px;
   display: inline-grid;
   place-items: center;
   border-radius: 50%;
-}
-.display .circle {
-  position: absolute;
-  right: 14px;
-  bottom: 14px;
-  font-size: 21px;
 }
 .details {
   padding-top: 18px;
@@ -753,14 +731,6 @@ dialog .under {
   padding: 19px 0 0;
   justify-content: space-between;
 }
-.flight {
-  position: fixed;
-  pointer-events: none;
-  inset: 0 auto auto 0;
-  width: 70px;
-  z-index: 100;
-  filter: drop-shadow(0 7px 10px #210a0666);
-}
 #toast {
   position: fixed;
   left: 18px;
@@ -785,9 +755,6 @@ dialog .under {
   }
 }
 @media (max-width: 1050px) {
-  .full .shelf {
-    grid-template-columns: repeat(2, 1fr);
-  }
   .nav nav {
     gap: 20px;
   }
@@ -871,9 +838,6 @@ dialog .under {
   .tools {
     gap: 9px;
   }
-  #market {
-    display: none;
-  }
   .bagButton {
     font-size: 13px;
     padding: 8px 13px;
@@ -895,10 +859,6 @@ dialog .under {
     right: -8%;
     top: -1%;
   }
-  .shelf {
-    grid-template-columns: 1fr;
-    row-gap: 34px;
-  }
   .display {
     aspect-ratio: 1.15;
   }
@@ -910,39 +870,6 @@ dialog .under {
   }
   .details .buy {
     margin-top: 12px;
-  }
-  .full .shelf h3 {
-    font-size: 24px;
-  }
-  .full .shelf .display {
-    aspect-ratio: 0.76;
-  }
-  .full .circle {
-    width: 30px;
-    height: 30px;
-    right: 6px;
-    bottom: 7px;
-    font-size: 16px;
-  }
-  .full article,
-  .full .details {
-    display: flex;
-    flex-direction: column;
-  }
-  .full .details {
-    flex: 1;
-  }
-  .full .details p {
-    margin-bottom: 12px;
-    font-size: 12px;
-  }
-  .full .details small {
-    min-height: 34px;
-  }
-  .full .buy {
-    margin-top: auto;
-    font-size: 12px;
-    padding: 12px 10px;
   }
   #ritual {
     display: block;
@@ -1014,22 +941,6 @@ dialog .under {
   }
 }
 @media (max-width: 400px) {
-  .full .shelf {
-    grid-template-columns: 1fr;
-  }
-  .full .shelf .display {
-    aspect-ratio: 1.2;
-  }
-  .full .details small {
-    min-height: 0;
-  }
-  .full .shelf h3 {
-    font-size: 32px;
-  }
-  .full .buy {
-    font-size: 14px;
-    padding: 12px 18px;
-  }
   .line {
     grid-template-columns: 42px 1fr auto;
     gap: 9px;
